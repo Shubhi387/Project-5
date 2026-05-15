@@ -1,0 +1,1501 @@
+Customer_Name,Aadhaar_Number,PAN_Number,City,Occupation,Age,Annual_Income,Vehicle_Type,Vehicle_Age,Medical_Condition,Driving_Experience,Previous_Claims,Claim_Probability,Premium_Amount,Risk_Level
+Pranit Kara,423594636776,IRETE4090S,Bangalore,Bank Employee,53,1328307,Bike,5,BP,35,4,0.45,32400,Medium
+Quincy Mann,906552517852,DIBNU4054V,Delhi,Sales Executive,52,503692,SUV,12,BP,34,0,0.35,24200,Medium
+Samarth D’Alia,353655640647,WVBCX2755U,Chandigarh,Teacher,21,984244,Hatchback,5,Diabetes,3,0,0.35,17200,Medium
+Kevin D’Alia,980811484338,ZPJIO4810C,Bangalore,Student,36,2133038,Bike,5,None,18,3,0.3,27100,Medium
+David Ramachandran,672419738263,TKCGL2839M,Lucknow,Business Owner,59,548813,Sedan,9,Heart Disease,41,3,0.6,34700,High
+Akshay Mukhopadhyay,268219058386,UIMGV9954W,Hyderabad,Bank Employee,61,2295688,SUV,10,Diabetes,43,4,0.65,39800,High
+Indira Sinha,632394391035,JQBGH4211Q,Lucknow,Business Owner,34,816752,Bike,0,None,16,2,0.3,18600,Medium
+Chaaya Chahal,577629748003,NJUFF1443E,Lucknow,Driver,26,1107371,Bike,12,Heart Disease,8,0,0.3,23600,Medium
+Sachi Bhargava,861561653059,THPIQ9826H,Chandigarh,Doctor,63,490997,Hatchback,10,BP,45,2,0.6,32200,High
+Chameli Behl,970252821159,UZOTP5649M,Mumbai,Business Owner,60,1681391,SUV,2,BP,42,2,0.5,23000,High
+Laban Singh,841331768479,PWLNK1372H,Chandigarh,Driver,52,1726973,Bike,11,BP,34,2,0.6,33200,High
+Logan Sodhi,881502713292,SJBVA5505W,Lucknow,Driver,65,953793,Bike,3,BP,47,0,0.15,12800,Low
+Rishi Shere,987365485380,FFYYI2108V,Lucknow,Bank Employee,57,335968,Sedan,7,Heart Disease,39,3,0.55,32100,High
+Isaiah Dyal,894472871313,JOHMY3506Q,Lucknow,Driver,61,2037777,Bike,8,Diabetes,43,0,0.3,19600,Medium
+Nitesh Raj,793002333537,HURID5251W,Jaipur,Teacher,26,985026,Bike,8,BP,8,1,0.3,23100,Medium
+Yatan Banerjee,709106324489,CQVNW2945N,Jaipur,Driver,53,1691906,Bike,1,BP,35,3,0.45,24900,Medium
+Yatan Sachar,924439769582,BUKUJ9315Q,Delhi,Teacher,39,1166583,Sedan,5,Heart Disease,21,4,0.45,32400,Medium
+Yash Vaidya,080717042683,FSOVM1477T,Hyderabad,Driver,59,1152236,SUV,11,Diabetes,41,3,0.65,37300,High
+Yatin Dalal,859033863995,GBUWG9236E,Hyderabad,Business Owner,55,1011359,Sedan,4,None,37,0,0.0,12000,Low
+Deepa Anne,483577071324,GKIQH5804U,Chandigarh,Student,52,1699007,Sedan,9,Diabetes,34,4,0.6,38200,High
+Radha Sethi,930597730651,EJXGC4078L,Mumbai,Software Engineer,60,903892,Sedan,4,None,42,1,0.0,15500,Low
+Kamya Pai,872609758918,GXHDG4115H,Chandigarh,Bank Employee,64,1263152,Sedan,4,Diabetes,46,4,0.45,31400,Medium
+Kabir Chand,271427736692,BBUJG8505Z,Pune,Doctor,64,2436780,Sedan,11,None,46,0,0.15,20800,Low
+Chavvi Kuruvilla,857994827721,MCKCK1229M,Hyderabad,Business Owner,56,1465105,Hatchback,4,Diabetes,38,2,0.45,24400,Medium
+Bakhshi Deshmukh,455469213935,UKWEV5645G,Lucknow,Bank Employee,30,1280545,Sedan,5,Heart Disease,12,4,0.45,32400,Medium
+Eta Mohanty,623390657032,NYWBL1487F,Jaipur,Business Owner,59,389075,Bike,8,Diabetes,41,0,0.4,20800,Medium
+Jyoti Bandi,250401342532,XVXDQ8423N,Mumbai,Bank Employee,52,931564,Hatchback,0,None,34,1,0.0,11500,Low
+Amaira Sachar,999346523006,PEHJB3033L,Delhi,Teacher,32,289690,Sedan,3,Heart Disease,14,2,0.55,24600,High
+Elijah Raju,987543964793,WCFSZ1498X,Bangalore,Teacher,63,1374338,Hatchback,0,None,45,1,0.0,11500,Low
+Wakeeta Banerjee,089702703413,BSIUR4369V,Lucknow,Doctor,29,1288994,Hatchback,12,None,11,4,0.45,39400,Medium
+Ishaan Gulati,150420996719,HZLUW1595F,Jaipur,Business Owner,56,1892114,Bike,0,BP,38,0,0.15,9800,Low
+Mekhala Dash,480513731649,QFKJV8300P,Bangalore,Bank Employee,57,323823,Bike,2,Heart Disease,39,1,0.25,16500,Medium
+Jai Pingle,171860863734,UBXNR7167V,Hyderabad,Doctor,55,1388277,SUV,5,None,37,1,0.05,17100,Low
+Rayaan Raj,491520767836,LDGYP2667N,Lucknow,Driver,58,1521611,Bike,4,None,40,4,0.3,29600,Medium
+Balvan Sharaf,776713182817,MFUGP0004X,Mumbai,Sales Executive,35,1088304,SUV,0,None,17,0,0.05,8600,Low
+Vansha Lad,299323617164,BUNYN9564B,Lucknow,Teacher,24,1086289,Hatchback,7,BP,6,0,0.35,19200,Medium
+Amol Jayaraman,954258286632,GQCSI6583J,Jaipur,Sales Executive,41,2194906,Bike,2,Diabetes,23,3,0.45,25900,Medium
+Nicholas Rajagopal,093787375699,LSXIJ9040B,Bangalore,Doctor,32,1833214,Sedan,5,BP,14,4,0.45,32400,Medium
+Akshay Rajagopal,131460876288,QALRC9318G,Hyderabad,Business Owner,31,2120344,Hatchback,9,None,13,3,0.45,32900,Medium
+Zayan Sha,139454473626,HAXRV3586Y,Bangalore,Student,36,2187828,Bike,7,BP,18,1,0.15,20300,Low
+Yamini Deol,907982648187,GNUTY8284W,Chandigarh,Business Owner,44,2499931,Sedan,9,None,26,4,0.45,36400,Medium
+Falak Gulati,210727457249,VXXZM6742A,Jaipur,Driver,32,1953965,SUV,9,Diabetes,14,4,0.65,38800,High
+Ekavir Chand,874106804530,PKGYU6280T,Hyderabad,Business Owner,22,1734674,Bike,12,Heart Disease,4,1,0.5,29500,High
+Chaitaly Bhat,313485080027,SOMDX7349U,Delhi,Sales Executive,60,1435441,Sedan,3,BP,42,3,0.45,26900,Medium
+Hardik Nanda,564430226088,PHOZD5651P,Hyderabad,Doctor,42,399705,Sedan,1,BP,24,4,0.55,29600,High
+Chaman Borde,604014972442,PAGXI0371T,Bangalore,Driver,34,585449,Sedan,6,Heart Disease,16,0,0.15,15800,Low
+Pranav Bhandari,754961409489,QRQUG5283E,Chandigarh,Student,22,605261,Sedan,11,Diabetes,4,0,0.5,25000,High
+Frederick Bhakta,464742086923,CRAUD3269Q,Mumbai,Software Engineer,45,1748003,Hatchback,7,BP,27,0,0.15,16800,Low
+Sara Viswanathan,765324608664,VKTQS4717S,Pune,Business Owner,32,1652952,Hatchback,7,Heart Disease,14,0,0.15,16800,Low
+Tanvi Pant,029392100629,YXXBI5241X,Pune,Software Engineer,53,2346838,Hatchback,9,BP,35,2,0.6,31200,High
+Megha Gola,562950279461,VZGXS9357N,Delhi,Student,36,1119724,Bike,12,BP,18,0,0.3,23600,Medium
+Balhaar Cherian,929334696066,DPGRX6717S,Mumbai,Bank Employee,63,797184,SUV,12,Heart Disease,45,3,0.65,38300,High
+Teerth D’Alia,456436714300,MTLFV7597I,Jaipur,Doctor,50,428096,Hatchback,8,Heart Disease,32,3,0.6,33700,High
+Atharv Swaminathan,360097098563,DZBEV5899M,Pune,Bank Employee,39,1982446,Hatchback,1,Heart Disease,21,2,0.45,21400,Medium
+Ishwar Sabharwal,775248337194,BDOJP9032J,Hyderabad,Teacher,25,2499546,Hatchback,1,BP,7,4,0.45,28400,Medium
+Dayamai Sidhu,240105901942,GFMVL2587Q,Chandigarh,Business Owner,52,1293794,Hatchback,8,Heart Disease,34,4,0.6,37200,High
+Yutika Dash,306338161500,QFZBL5567K,Chandigarh,Teacher,44,980512,Sedan,7,None,26,4,0.3,32600,Medium
+Jagat Kothari,217757175209,FBUAR0001F,Hyderabad,Teacher,28,1947794,SUV,12,None,10,1,0.2,25900,Low
+Jeet More,198865723020,LOPAG5640J,Hyderabad,Bank Employee,30,2493493,SUV,12,Diabetes,12,0,0.35,24200,Medium
+Dev Yogi,454210232483,EITFY3242H,Pune,Teacher,37,2095304,Sedan,0,Heart Disease,19,4,0.45,27400,Medium
+Sachi Misra,324266986355,PKYLG9790X,Pune,Business Owner,45,642680,Bike,12,Diabetes,27,1,0.3,27100,Medium
+Tanish Chandran,040515939928,WYORB2720F,Chandigarh,Bank Employee,43,2404990,Hatchback,5,None,25,0,0.0,13000,Low
+Aryan Sibal,250542673581,BZCGC7671M,Chandigarh,Business Owner,40,1741391,Hatchback,0,Diabetes,22,4,0.45,27400,Medium
+Yachana Joshi,451808679878,VCSQQ2246I,Lucknow,Bank Employee,40,2218547,Bike,0,Heart Disease,22,1,0.15,13300,Low
+Aachal Shetty,779657467777,ROGND9852K,Lucknow,Teacher,57,2016367,Sedan,4,None,39,2,0.3,22600,Medium
+Mitali Golla,510152026467,ESLYO7208R,Mumbai,Teacher,48,939767,Sedan,4,None,30,4,0.3,29600,Medium
+Udyati Handa,283817135029,GAFLQ3410P,Delhi,Business Owner,36,936220,Bike,4,None,18,4,0.3,29600,Medium
+Hemal Padmanabhan,847509765380,BPSMY2025D,Pune,Driver,49,1242664,Sedan,11,Diabetes,31,2,0.6,33200,High
+Gaurangi Yadav,033253489103,ZVJHZ1231X,Pune,Student,43,991757,SUV,1,Heart Disease,25,0,0.2,11400,Low
+Theodore Ranganathan,394117407655,LXEZQ6076F,Pune,Driver,35,545533,Sedan,9,Heart Disease,17,3,0.6,34700,High
+Reva Muni,746741212574,MHOYL8943M,Delhi,Student,41,1857708,Bike,8,None,23,4,0.45,35400,Medium
+Yahvi Sunder,319854759931,FMTCA3539P,Pune,Business Owner,30,1493426,Sedan,11,Heart Disease,12,3,0.6,36700,High
+Warda Ramesh,465130048957,DJAJR5858V,Pune,Doctor,55,1245965,Bike,11,BP,37,1,0.3,26100,Medium
+Hredhaan Venkatesh,478194052906,GGEAC6992D,Pune,Teacher,62,2076278,SUV,11,BP,44,4,0.65,40800,High
+Prisha Walia,537725345940,JKQAN5594M,Lucknow,Sales Executive,58,1349026,Bike,7,None,40,3,0.3,29100,Medium
+Jalsa Kashyap,957816634917,VBYOQ8462F,Bangalore,Teacher,30,2309682,SUV,11,Diabetes,12,4,0.65,40800,High
+Advika Arya,273315159752,SAOKE4235I,Pune,Teacher,61,2008815,Sedan,5,Heart Disease,43,2,0.45,25400,Medium
+Udyati Patil,761816776389,EURWB6384S,Bangalore,Student,59,1370756,Bike,7,BP,41,4,0.45,34400,Medium
+Hredhaan Buch,028351344330,NZBDF5062Z,Chandigarh,Sales Executive,35,2288361,Sedan,8,Heart Disease,17,2,0.6,30200,High
+Sara Kata,955222847793,NZFAU1656J,Chandigarh,Sales Executive,37,494903,Hatchback,11,Heart Disease,19,1,0.3,26100,Medium
+Yachana Gade,105271545491,NXMJQ7152V,Jaipur,Sales Executive,44,659391,SUV,4,None,26,4,0.35,30200,Medium
+Forum Dutt,593057591849,SPWWQ7363C,Bangalore,Doctor,57,2301367,Hatchback,5,Diabetes,39,4,0.45,32400,Medium
+Qasim Sampath,994637113458,QWBHY6277Z,Chandigarh,Doctor,37,1141225,Bike,9,Heart Disease,19,1,0.3,24100,Medium
+Zansi Kata,447618739596,IAFAP2198D,Jaipur,Teacher,34,524576,Bike,11,Diabetes,16,2,0.6,33200,High
+Arya Pillai,780822054803,SGMQE0667Y,Jaipur,Business Owner,47,915559,Bike,10,Diabetes,29,2,0.6,32200,High
+Upkaar Bala,405294663893,OKHQY3474B,Hyderabad,Sales Executive,33,635782,Hatchback,9,None,15,3,0.45,32900,Medium
+Tanish Khatri,277003348500,VOAPJ8298H,Lucknow,Software Engineer,26,381875,Bike,11,Heart Disease,8,1,0.4,27300,Medium
+Aadi Shenoy,214950470976,PSLTX9948U,Jaipur,Software Engineer,62,2268760,Sedan,1,Diabetes,44,3,0.45,24900,Medium
+Chandani Sani,090594828323,BSOXG6073M,Chandigarh,Sales Executive,30,620866,SUV,12,Heart Disease,12,2,0.65,34800,High
+Chandresh Kashyap,171200682606,UPYHG2476N,Delhi,Bank Employee,25,1803703,Sedan,12,None,7,1,0.15,25300,Low
+Krishna Sood,846547451507,LOPPG3788R,Bangalore,Software Engineer,30,2231073,SUV,4,None,12,3,0.35,26700,Medium
+Meghana Sathe,220238808102,JQSHF5798L,Bangalore,Driver,38,499677,Bike,8,BP,20,1,0.3,23100,Medium
+Farhan Prabhu,742632474886,QLPTX3984Q,Chandigarh,Teacher,44,2483150,Sedan,2,None,26,2,0.3,20600,Medium
+Yuvraj Dutta,043077069885,KDWJJ2933K,Lucknow,Teacher,60,1385191,Sedan,7,None,42,2,0.3,25600,Medium
+Victor Dubey,319184606196,ETDZF5375B,Delhi,Driver,61,1831715,Bike,8,None,43,0,0.15,17800,Low
+Aashi Dara,821841784314,TAJQS2763S,Bangalore,Bank Employee,29,1157041,Hatchback,5,Diabetes,11,2,0.45,25400,Medium
+Lopa Balay,758909558073,HABDF8049Y,Jaipur,Sales Executive,56,829659,Bike,8,Heart Disease,38,2,0.6,30200,High
+Benjamin Anne,924774606803,QQMAP8519K,Hyderabad,Student,24,1886906,SUV,10,None,6,1,0.4,26300,Medium
+Hemang Rastogi,475620579189,XXRWU6502H,Lucknow,Software Engineer,21,344567,SUV,4,None,3,0,0.35,16200,Medium
+Jagat Borde,689683800503,ZZQXJ9480B,Chandigarh,Teacher,24,1052434,Bike,4,None,6,2,0.5,25000,High
+Aarush Sami,956523500675,FAWHY6421A,Delhi,Doctor,49,484810,SUV,12,Diabetes,31,0,0.35,24200,Medium
+Jagat Sheth,820296734070,VLBWR2935M,Delhi,Doctor,64,1132475,Hatchback,8,BP,46,2,0.6,30200,High
+Januja Rai,149401252676,HHDYJ9962T,Delhi,Teacher,57,1283206,Bike,11,None,39,2,0.45,31400,Medium
+Yochana Bava,094067091820,HBUPO9839K,Lucknow,Student,65,1745497,Bike,10,Diabetes,47,4,0.6,39200,High
+Udarsh Khosla,796588124248,YYEKP7509Q,Mumbai,Doctor,62,354402,Bike,2,None,44,2,0.4,21800,Medium
+Bishakha Gade,166979175291,DSQCX3472M,Bangalore,Student,57,2244252,Hatchback,1,BP,39,4,0.45,28400,Medium
+Lila Hayer,491188795669,NWRWU6407N,Jaipur,Bank Employee,32,1762366,Sedan,11,Diabetes,14,4,0.6,40200,High
+Xiti Devi,988522275265,GGVGO3676P,Delhi,Bank Employee,60,1513103,SUV,3,None,42,3,0.35,25700,Medium
+Zilmil Dara,297063561282,DNYSI1025N,Mumbai,Bank Employee,26,1288590,Sedan,5,None,8,2,0.3,23600,Medium
+Quincy Ravi,095611746496,SXZHG1750I,Delhi,Bank Employee,46,2397166,Sedan,9,Diabetes,28,1,0.3,24100,Medium
+Manya Gupta,647126590217,FHHNX5569T,Delhi,Teacher,44,1116488,Sedan,3,BP,26,3,0.45,26900,Medium
+Christopher Edwin,951656067260,YVHZF8117Z,Jaipur,Doctor,52,567087,SUV,12,Diabetes,34,2,0.65,34800,High
+Guneet Narasimhan,672812563586,EHBKK4922L,Bangalore,Doctor,39,1054958,SUV,5,None,21,4,0.35,31200,Medium
+Pallavi Kaur,997625243709,ZQNQZ8278U,Pune,Student,56,1415588,Bike,8,Heart Disease,38,2,0.6,30200,High
+Vrishti Cheema,712328305850,PLQIP5441T,Lucknow,Student,25,260074,SUV,11,None,7,2,0.6,33200,High
+Devansh Bal,193769650759,FSNUO7097N,Bangalore,Teacher,43,1652466,SUV,5,BP,25,3,0.5,29500,High
+Nirja Dass,071537987676,IQHKB6343H,Pune,Teacher,33,1109416,SUV,6,None,15,3,0.35,28700,Medium
+Anmol Mishra,884324956385,SLHOE7697V,Lucknow,Student,35,264534,Sedan,0,Heart Disease,17,0,0.25,11000,Medium
+Hredhaan Bala,383559750532,VTCCV0429S,Bangalore,Driver,58,1184711,Bike,4,BP,40,1,0.15,17300,Low
+Onkar Koshy,547376014992,MZZOE7998H,Lucknow,Bank Employee,49,973052,SUV,5,None,31,1,0.05,17100,Low
+Radha Bhasin,799966377296,UDCSC6909E,Lucknow,Bank Employee,24,1607115,Sedan,5,None,6,4,0.5,33000,High
+Meghana Kapoor,780118454049,XVEKU9224W,Chandigarh,Business Owner,51,1486539,SUV,9,Diabetes,33,1,0.35,24700,Medium
+Vasana Nath,716164573481,FWXZT1260B,Mumbai,Student,58,1039131,Hatchback,1,None,40,2,0.3,19600,Medium
+Madhav Bandi,615864406981,IDBVX2254O,Hyderabad,Doctor,38,2278250,Bike,5,Diabetes,20,3,0.45,28900,Medium
+Tejas Lad,656665657784,ZVYEG2326W,Chandigarh,Software Engineer,65,2434723,Hatchback,10,BP,47,4,0.6,39200,High
+Yatan Bhatnagar,522382361477,NXLKG9468U,Lucknow,Sales Executive,29,572880,SUV,5,Diabetes,11,1,0.2,18900,Low
+Deepa Singh,746159663065,SIFUB1543F,Mumbai,Teacher,57,2311251,Sedan,1,BP,39,1,0.15,14300,Low
+Dipta Palla,426891608757,BGGCR6418X,Hyderabad,Driver,47,477196,Hatchback,5,None,29,1,0.0,16500,Low
+Baljiwan Nayar,410563321738,SXHHK6591V,Hyderabad,Bank Employee,32,2008755,Bike,12,BP,14,3,0.6,37700,High
+Chaman Modi,795038742148,BYGWV7623U,Jaipur,Teacher,31,1103813,Bike,3,BP,13,2,0.45,23400,Medium
+Keya Solanki,113166508593,DCGHN7335N,Mumbai,Doctor,41,988296,Bike,3,BP,23,0,0.15,12800,Low
+Dayita Bala,386092122988,QZGQJ4510Z,Mumbai,Software Engineer,65,361799,Hatchback,4,Diabetes,47,3,0.55,29100,High
+Lekha Goswami,643178428595,IWLAI7152E,Bangalore,Software Engineer,44,708002,SUV,7,BP,26,1,0.2,20900,Low
+Reva Pillai,506450914063,FBZSA7719H,Jaipur,Teacher,43,486259,Sedan,8,Heart Disease,25,2,0.6,30200,High
+Yachana Ramakrishnan,741933127788,DBUYL5158A,Jaipur,Driver,29,2010806,SUV,2,None,11,1,0.05,14100,Low
+Hitesh Chandran,719880335550,ZDRUF3127T,Delhi,Doctor,52,1879658,SUV,5,Diabetes,34,4,0.5,33000,High
+Thomas Ganesh,851122512235,FLHKH8985L,Bangalore,Driver,45,1779416,SUV,9,Heart Disease,27,4,0.65,38800,High
+Samarth Grewal,571759498639,VLLYD0284V,Mumbai,Doctor,61,2325126,SUV,8,BP,43,4,0.65,37800,High
+Wishi Subramaniam,604129756395,UITYX4605A,Bangalore,Teacher,38,398466,Hatchback,8,Diabetes,20,0,0.4,20800,Medium
+Caleb Sani,549979304867,IKQDA0277D,Mumbai,Software Engineer,54,848424,Hatchback,9,Diabetes,36,0,0.3,20600,Medium
+Samuel Sachdeva,022739422977,NRWQS2370P,Chandigarh,Sales Executive,38,1394934,Sedan,2,BP,20,2,0.45,22400,Medium
+Nathaniel Bandi,649911568565,KQWGI8154M,Mumbai,Teacher,33,715869,Hatchback,5,Diabetes,15,2,0.45,25400,Medium
+Ucchal Chad,179798771110,VYZNU3273F,Delhi,Business Owner,43,763862,Hatchback,10,Heart Disease,25,1,0.3,25100,Medium
+Dipta Ravel,145823094618,JPTAK8086R,Bangalore,Software Engineer,33,819031,Sedan,2,BP,15,3,0.45,25900,Medium
+Victor Pandit,238166502440,BWQOZ8875X,Lucknow,Sales Executive,23,1705219,Hatchback,4,BP,5,0,0.35,16200,Medium
+Udyati Dutta,843856162351,VDBEO8297Y,Delhi,Sales Executive,44,359779,Hatchback,12,BP,26,1,0.4,28300,Medium
+Anjali Zacharia,292152744399,PVXAA4733D,Pune,Sales Executive,45,1211055,Sedan,10,Heart Disease,27,3,0.6,35700,High
+Mekhala Kurian,765274794022,OVYKC7350V,Pune,Doctor,39,915124,Bike,3,BP,21,1,0.15,16300,Low
+Ishwar Bala,567300200162,KCKDZ6774M,Mumbai,Driver,40,1973828,Bike,1,Heart Disease,22,2,0.45,21400,Medium
+Deepa Devan,962610845906,DBILG8692T,Pune,Software Engineer,49,1039808,Sedan,0,Diabetes,31,3,0.45,23900,Medium
+Shravya Palla,232128664847,ESAXW4137X,Lucknow,Bank Employee,48,874422,Bike,9,BP,30,2,0.6,31200,High
+Kritika Chand,646301811407,DRDLR2290Y,Chandigarh,Student,29,2095044,Bike,11,Heart Disease,11,1,0.3,26100,Medium
+Atharv Gulati,555448757973,FPKUH8385W,Chandigarh,Teacher,65,307331,Bike,0,Diabetes,47,2,0.55,21600,High
+Ira Rao,297774064615,VXWSW6517K,Hyderabad,Student,21,2413294,Bike,7,Diabetes,3,0,0.35,19200,Medium
+Lipika Chandran,570657778977,FKUON6643P,Chandigarh,Teacher,38,602142,Bike,9,Diabetes,20,1,0.3,24100,Medium
+Samesh Shroff,055489521318,WFPNR6250Z,Lucknow,Driver,35,1599821,Bike,12,Diabetes,17,2,0.6,34200,High
+Anirudh Sridhar,046371496318,QKSTR6580U,Pune,Sales Executive,41,1464440,Hatchback,9,Diabetes,23,2,0.6,31200,High
+Brijesh Mander,208065310062,RKHML7276H,Pune,Student,44,348103,SUV,2,Heart Disease,26,3,0.6,27700,High
+Rayaan Gole,397463289816,MAVXN3221K,Bangalore,Student,61,322372,Sedan,0,Diabetes,43,4,0.55,28600,High
+Liam Desai,465114807504,DMDND6905D,Jaipur,Teacher,38,2275522,SUV,10,Diabetes,20,0,0.35,22200,Medium
+Janaki Ramesh,038756386957,BNZGM9636B,Hyderabad,Doctor,43,1549354,Hatchback,7,Heart Disease,25,3,0.45,30900,Medium
+Hamsini Samra,824005198854,BUOBL0992Z,Mumbai,Teacher,47,1080027,Hatchback,0,Diabetes,29,1,0.15,13300,Low
+Wakeeta Madan,486525665892,DXKTI1653B,Chandigarh,Student,30,2239512,Sedan,10,None,12,4,0.45,37400,Medium
+Gautam Kara,943162277001,IXDNG2349N,Lucknow,Student,56,434411,Hatchback,9,None,38,0,0.15,18800,Low
+Yashica Yohannan,005589783719,ZJGOJ7041E,Jaipur,Bank Employee,35,967657,SUV,1,Heart Disease,17,0,0.2,11400,Low
+Bahadurjit Kala,113894871725,WOOBU1308M,Pune,Software Engineer,24,1455825,Hatchback,6,BP,6,1,0.35,21700,Medium
+Ekavir Korpal,611260485125,EGVWE1484D,Bangalore,Software Engineer,43,1502069,Bike,11,None,25,0,0.15,20800,Low
+Anay Bose,706785665728,KBXBV1863I,Bangalore,Teacher,50,2234045,SUV,3,BP,32,2,0.5,24000,High
+Chanchal Mane,613411871202,RTNHC1543T,Pune,Bank Employee,50,2075716,Bike,4,Diabetes,32,1,0.15,17300,Low
+Rayaan Rajan,483686205292,LPTRZ9889C,Bangalore,Business Owner,50,1756689,SUV,6,BP,32,1,0.2,19900,Low
+Leena Tella,437707031251,DTGPD0495V,Chandigarh,Sales Executive,58,1084109,Sedan,9,None,40,1,0.15,22300,Low
+Bhavini Date,426052925042,XGJPJ0408W,Lucknow,Doctor,50,1791961,SUV,4,None,32,3,0.35,26700,Medium
+Brinda Gokhale,216885884005,JKMGV6870D,Mumbai,Bank Employee,61,1500758,Bike,10,None,43,1,0.15,23300,Low
+Bhanumati Bhardwaj,658490484101,GYQEK3140Q,Hyderabad,Teacher,38,848816,SUV,12,Heart Disease,20,1,0.35,27700,Medium
+Chatura Deep,006536655513,HSTUK1539I,Delhi,Bank Employee,33,1990356,SUV,5,Heart Disease,15,2,0.5,26000,High
+Pahal Shah,332937716679,OXKMT4047J,Hyderabad,Driver,63,707424,Bike,2,None,45,4,0.3,27600,Medium
+Lucky Dubey,363075762016,WLHNU6606A,Delhi,Bank Employee,40,2435187,Sedan,2,BP,22,0,0.15,11800,Low
+Oliver Chacko,059981782924,NXCZS3982O,Jaipur,Sales Executive,48,1566745,SUV,0,Heart Disease,30,2,0.5,21000,High
+Vinaya Sehgal,384681294023,EMIUD6390Q,Jaipur,Teacher,61,510103,SUV,10,BP,43,0,0.35,22200,Medium
+Upma Bhandari,364037073192,UUWWH0953V,Delhi,Driver,57,522155,Bike,9,Diabetes,39,1,0.3,24100,Medium
+Dhriti Bhattacharyya,111488971850,NEYRT0535W,Chandigarh,Bank Employee,24,2319453,Sedan,12,None,6,3,0.65,38300,High
+Vinaya Lanka,222597762144,GOXKO5747J,Mumbai,Sales Executive,45,1292415,Bike,2,None,27,2,0.3,20600,Medium
+Nilima Rastogi,807967277020,DFOIF1362Q,Jaipur,Doctor,45,2133715,Bike,9,Heart Disease,27,1,0.3,24100,Medium
+Zaid Mohan,807192245546,UVRLF0392D,Bangalore,Student,52,2076408,SUV,5,Heart Disease,34,4,0.5,33000,High
+Deepa Virk,731835238946,SUHVQ4513T,Bangalore,Teacher,57,2279765,Sedan,11,Heart Disease,39,2,0.6,33200,High
+Indali Nadig,502918676692,AJKRK1517X,Pune,Teacher,35,1453635,Sedan,5,BP,17,2,0.45,25400,Medium
+Ansh Apte,925589587147,YLJVB4152L,Delhi,Bank Employee,33,511992,SUV,8,Diabetes,15,3,0.65,34300,High
+Dominic Sarin,552651516610,IFZIL4550Z,Bangalore,Business Owner,63,2253255,SUV,0,Heart Disease,45,3,0.5,24500,High
+Nirja Dasgupta,286485182043,IAELJ9492J,Chandigarh,Doctor,42,639518,Bike,8,None,24,4,0.45,35400,Medium
+Fitan Balay,471545300636,YIZZZ0039P,Delhi,Doctor,36,1473024,Hatchback,10,None,18,4,0.45,37400,Medium
+Jai Kanda,138637132225,KHEYG5126X,Lucknow,Business Owner,53,1856960,Bike,11,None,35,0,0.15,20800,Low
+Ethan Baria,485389410170,INDBC2504H,Chandigarh,Sales Executive,44,1469630,Hatchback,10,Heart Disease,26,0,0.3,21600,Medium
+Deepa Handa,871909081769,LCSIT8159X,Bangalore,Teacher,28,1639469,Bike,4,Heart Disease,10,2,0.45,24400,Medium
+Aarini Doshi,791799887993,GARPX5654Z,Bangalore,Doctor,32,2428631,SUV,8,Heart Disease,14,4,0.65,37800,High
+Jasmit Ramesh,056400375239,WAESI6084J,Delhi,Driver,32,400503,Sedan,1,Heart Disease,14,1,0.15,14300,Low
+Nandini Sanghvi,765203171040,ESSWD9094Q,Chandigarh,Driver,42,2147199,Hatchback,10,Heart Disease,24,3,0.6,35700,High
+Darsh Roy,454337398092,KRXRW4660H,Bangalore,Doctor,48,2090610,Hatchback,1,Heart Disease,30,0,0.15,10800,Low
+Nitara Bose,399897887942,GYNKD2923I,Bangalore,Business Owner,51,971519,Sedan,8,Heart Disease,33,0,0.3,19600,Medium
+Dayita Jha,013884010855,YZPEC7343Z,Jaipur,Teacher,34,353809,Sedan,9,BP,16,1,0.4,25300,Medium
+Chaman Swaminathan,449583174277,ASUXR8353C,Hyderabad,Driver,56,1001355,Hatchback,10,Heart Disease,38,4,0.6,39200,High
+Yagnesh Chand,456678356312,DMRGC0260E,Pune,Software Engineer,61,639003,Hatchback,2,BP,43,4,0.45,29400,Medium
+Irya Lanka,536185326589,UWNSX4780O,Lucknow,Sales Executive,46,670062,SUV,10,Heart Disease,28,4,0.65,39800,High
+Eesha Loke,169094593938,SASWI2084Z,Jaipur,Business Owner,60,259637,Bike,12,BP,42,1,0.4,28300,Medium
+Zaitra Bora,269153597727,VPANP2682G,Pune,Sales Executive,26,688337,Bike,6,Diabetes,8,2,0.45,26400,Medium
+Pahal Deep,108348477850,JCNBX8676W,Mumbai,Student,57,1684177,Bike,11,BP,39,0,0.3,22600,Medium
+Naveen Parikh,208088018898,IULKQ0022F,Hyderabad,Business Owner,61,2185802,Hatchback,12,None,43,3,0.45,35900,Medium
+Divya Chacko,766784545699,KZNGA4245P,Delhi,Sales Executive,58,1579523,Sedan,6,BP,40,1,0.15,19300,Low
+Ekavir Joshi,423522198455,ITVMA5984C,Lucknow,Student,24,1406326,Sedan,9,Heart Disease,6,2,0.8,33600,High
+Victor Parikh,759417025536,ZCJWF6393H,Lucknow,Business Owner,29,1209995,Bike,10,BP,11,2,0.6,32200,High
+Daksha Manne,190166784925,TBIUR3811Z,Jaipur,Doctor,34,2249691,Sedan,2,None,16,0,0.0,10000,Low
+Urmi Varughese,119870722709,EYGLJ0280N,Bangalore,Business Owner,58,944451,Hatchback,12,None,40,4,0.45,39400,Medium
+Nimrat Sawhney,974306119455,NKIEU1119H,Mumbai,Sales Executive,31,1811253,Hatchback,7,BP,13,0,0.15,16800,Low
+Chandran Ravi,072657064615,QHBLW1594V,Lucknow,Software Engineer,31,2399814,Hatchback,2,Diabetes,13,0,0.15,11800,Low
+Vritti Raja,339557538641,JTZUC2655H,Bangalore,Business Owner,48,2157318,Sedan,2,Diabetes,30,2,0.45,22400,Medium
+Jack Lanka,191546459897,TWAAI4989S,Lucknow,Driver,43,1531577,Bike,12,Heart Disease,25,2,0.6,34200,High
+Saksham Sengupta,820715665954,OVFND1877V,Jaipur,Bank Employee,39,380878,Hatchback,3,Diabetes,21,3,0.55,28100,High
+Sara Bumb,505183453143,LRKRO9710Z,Jaipur,Bank Employee,27,2008187,Hatchback,5,None,9,3,0.3,27100,Medium
+Balhaar Wadhwa,196375367200,HUUSO3883N,Chandigarh,Bank Employee,61,2273121,Sedan,12,Heart Disease,43,4,0.6,41200,High
+Simon Kalla,551313150392,PKGBK8358F,Bangalore,Sales Executive,32,485623,Sedan,7,BP,14,4,0.45,34400,Medium
+Oliver Pandey,488801933395,ZBXTR3098Q,Chandigarh,Doctor,59,919878,SUV,3,None,41,4,0.35,29200,Medium
+Leela Bhardwaj,701386507217,CORAJ7958F,Delhi,Business Owner,46,2251205,Bike,2,None,28,2,0.3,20600,Medium
+Yug Garde,988771700144,MVTCB3678J,Bangalore,Software Engineer,40,649532,Sedan,9,Diabetes,22,2,0.6,31200,High
+Hitesh Gala,417944790697,VQXUE0556T,Pune,Bank Employee,46,583720,Hatchback,12,Heart Disease,28,3,0.6,37700,High
+Oscar Saran,163424166683,EMQPY2705D,Bangalore,Business Owner,51,483978,Bike,8,Diabetes,33,0,0.3,19600,Medium
+Indira Kota,852794980930,BMADA0864K,Hyderabad,Teacher,58,2430244,SUV,4,None,40,4,0.35,30200,Medium
+Rachana Kalita,306050520703,UUPLW1706A,Delhi,Teacher,53,1326293,Bike,2,BP,35,3,0.45,25900,Medium
+Arjun Tata,357910391413,OSPTS1349I,Lucknow,Business Owner,48,324125,Sedan,2,Heart Disease,30,4,0.55,30600,High
+Nathan Chowdhury,703470982673,LXUGB5966J,Mumbai,Teacher,51,1341640,SUV,6,BP,33,3,0.5,30500,High
+Meghana De,876982754991,XBDTW9295V,Chandigarh,Business Owner,63,1905023,SUV,0,Heart Disease,45,1,0.2,13900,Low
+Aishani Barman,682883357005,UGVDT2537L,Chandigarh,Teacher,47,1612521,Sedan,9,None,29,0,0.15,18800,Low
+Rajeshri Dyal,848673766573,CCELL7949X,Jaipur,Doctor,36,1918553,Bike,2,Heart Disease,18,1,0.15,15300,Low
+Ekaja Choudhury,381510634668,BJXUD3687K,Chandigarh,Student,27,1021720,Hatchback,11,BP,9,4,0.6,40200,High
+Arjun Rama,881581365681,PDXLL7389Z,Mumbai,Bank Employee,28,1781407,Sedan,7,BP,10,1,0.15,20300,Low
+Neelima Date,673447474338,RXWLR0905J,Mumbai,Student,34,2021151,Bike,3,Heart Disease,16,2,0.45,23400,Medium
+Kabir Shetty,750979231752,LZJQR3402L,Chandigarh,Business Owner,21,853441,SUV,11,BP,3,4,0.85,43200,High
+Gabriel Ghose,173060175931,WRKWJ0947R,Jaipur,Doctor,25,1944129,Hatchback,9,Heart Disease,7,1,0.3,24100,Medium
+Inaya Kumer,890579231899,JQUKO9236P,Jaipur,Sales Executive,64,1481153,Sedan,4,Diabetes,46,0,0.15,13800,Low
+Anmol Mitter,282829781887,FFILL9445R,Delhi,Teacher,60,2015063,Bike,3,Heart Disease,42,1,0.15,16300,Low
+Yashasvi Mangat,078466894099,CTWHE3377J,Lucknow,Business Owner,34,1089804,SUV,10,Diabetes,16,4,0.65,39800,High
+Anika Gopal,281767652656,IAGEZ2732X,Hyderabad,Sales Executive,25,1279436,Sedan,5,None,7,4,0.3,30600,Medium
+Eshana Vala,258337934425,IDXAU5524V,Delhi,Business Owner,26,685506,Sedan,6,BP,8,1,0.15,19300,Low
+Ira Minhas,100280922797,QQCFD2278R,Bangalore,Teacher,22,1387143,Bike,4,Diabetes,4,0,0.35,16200,Medium
+Amaira Patla,651673247811,GJFZQ8634J,Pune,Sales Executive,45,2072435,SUV,5,Diabetes,27,4,0.5,33000,High
+Warda Zachariah,589707874102,PSVIO6720U,Lucknow,Student,33,2455313,Hatchback,1,Heart Disease,15,1,0.15,14300,Low
+Anmol Sandal,482968057558,BNXGL3199G,Hyderabad,Driver,57,1515880,Hatchback,8,None,39,1,0.15,21300,Low
+Qabil Apte,620098713975,XKTAO7821Y,Pune,Software Engineer,34,1294451,Hatchback,9,Heart Disease,16,1,0.3,24100,Medium
+Abeer Soni,415701176371,WCEID0990M,Bangalore,Teacher,50,1825868,Bike,4,Diabetes,32,1,0.15,17300,Low
+Kevin Ravi,582011436203,RMYWX9401O,Jaipur,Bank Employee,28,1807970,SUV,3,None,10,4,0.35,29200,Medium
+Vihaan Saran,797741224143,XCIRW0682K,Mumbai,Sales Executive,64,749571,SUV,1,BP,46,4,0.5,29000,High
+Zayan Kapur,300388759843,YPEKA6712J,Jaipur,Bank Employee,56,2357476,SUV,5,BP,38,1,0.2,18900,Low
+Akshay Chana,837911034119,RJIUL8021Z,Jaipur,Doctor,34,1759465,Bike,7,Diabetes,16,2,0.45,27400,Medium
+Jagrati Hegde,124399009004,JXYOR6139X,Lucknow,Business Owner,35,290634,Bike,8,None,17,1,0.25,22500,Medium
+Anvi Gera,011216096587,XZLDH1503W,Chandigarh,Student,40,1304156,Sedan,10,Heart Disease,22,1,0.3,25100,Medium
+Pushti Krishnamurthy,743444320255,JXTRP0845H,Pune,Bank Employee,61,1416093,Bike,4,Diabetes,43,2,0.45,24400,Medium
+Ekiya Chatterjee,319047986271,HHABL1800S,Chandigarh,Business Owner,39,339078,Sedan,2,None,21,3,0.4,25300,Medium
+Ati Varughese,227612940208,YYNBD3634A,Delhi,Bank Employee,54,1843251,Sedan,0,Heart Disease,36,4,0.45,27400,Medium
+Chanakya Chatterjee,110239144565,LAKHE5381W,Bangalore,Software Engineer,60,324471,SUV,4,Diabetes,42,2,0.6,26200,High
+Urmi Grewal,381950834440,CVWVJ2530Q,Lucknow,Sales Executive,49,252664,Sedan,8,None,31,0,0.25,19000,Medium
+Ekaraj Misra,806507037627,TRTVK8675E,Lucknow,Doctor,62,844416,Sedan,9,None,44,4,0.45,36400,Medium
+Jackson Garde,066571826029,EYQFA6501E,Pune,Business Owner,53,1117453,SUV,6,Heart Disease,35,2,0.5,27000,High
+Daksha Sunder,591979393119,SGGXV5642F,Delhi,Business Owner,48,1382466,Sedan,2,None,30,3,0.3,24100,Medium
+Radha Seth,557237133043,SFZXT8086E,Chandigarh,Bank Employee,35,1630704,Bike,3,Heart Disease,17,3,0.45,26900,Medium
+Aahana Varghese,568151422884,SMRVW0025T,Mumbai,Software Engineer,44,2433019,SUV,2,Diabetes,26,4,0.5,30000,High
+Dev Barad,066968787790,GAOVG5318E,Pune,Business Owner,41,2477290,Sedan,1,Diabetes,23,3,0.45,24900,Medium
+Anika Pau,014282438726,GHONH8967W,Lucknow,Bank Employee,29,444354,Sedan,3,Diabetes,11,0,0.15,12800,Low
+Nicholas Nagi,213545537938,FLEDS7689C,Pune,Teacher,64,764544,SUV,7,Heart Disease,46,3,0.5,31500,High
+Keya Kapoor,183678699900,ASUQL0681E,Lucknow,Doctor,56,2385127,Bike,2,BP,38,4,0.45,29400,Medium
+Jatin Dhar,960214299696,SUYXI3853L,Mumbai,Driver,26,1766819,Bike,9,BP,8,0,0.3,20600,Medium
+Zayyan Master,831285698647,WZVOZ2389Z,Chandigarh,Software Engineer,49,1576429,SUV,3,Diabetes,31,4,0.5,31000,High
+Faris Bhatti,451698962285,CLTAY8588R,Bangalore,Business Owner,34,1982818,SUV,8,Diabetes,16,2,0.65,30800,High
+Rohan Krishnamurthy,266889408137,ZCBXW6258J,Bangalore,Sales Executive,24,1639338,SUV,11,Diabetes,6,1,0.55,29100,High
+Saumya Bahl,807188101492,JDDDP4045W,Bangalore,Teacher,24,405613,Hatchback,4,Diabetes,6,0,0.35,16200,Medium
+Diya Radhakrishnan,486070640857,MAZBI7505A,Mumbai,Software Engineer,41,1094504,Hatchback,7,None,23,1,0.0,18500,Low
+Sarthak Ben,777589775875,IKHGI8604Q,Hyderabad,Driver,49,683626,Bike,3,Diabetes,31,1,0.15,16300,Low
+Aayush Dhingra,655658016779,KMRNY5797Z,Chandigarh,Driver,63,1933639,SUV,10,Heart Disease,45,2,0.65,32800,High
+Yachana Dar,283990294095,NOEDH3340H,Mumbai,Sales Executive,63,1187813,Hatchback,12,BP,45,2,0.6,34200,High
+Kala Sridhar,280476574768,RUSAF4060P,Delhi,Student,58,1809307,Hatchback,9,None,40,3,0.45,32900,Medium
+Wakeeta Kala,803045656963,GRZWU6177G,Jaipur,Bank Employee,49,310342,Sedan,4,Heart Disease,31,0,0.25,15000,Medium
+Chandran Dar,852337083249,UJSMJ4800A,Chandigarh,Doctor,46,2097319,Bike,0,BP,28,3,0.45,23900,Medium
+Balvan Dhillon,506018409273,VTLUC0889Y,Hyderabad,Business Owner,46,1278977,SUV,9,Heart Disease,28,4,0.65,38800,High
+Edhitha Kant,726294375672,UKYDT0183O,Delhi,Business Owner,50,2123990,Hatchback,6,BP,32,3,0.45,29900,Medium
+Bakhshi Raval,318235858183,HHJED1714E,Chandigarh,Student,60,1261639,Sedan,8,None,42,3,0.45,31900,Medium
+Upkaar Lal,346770843430,AYPEV8353Z,Pune,Sales Executive,33,1396021,Hatchback,12,None,15,1,0.15,25300,Low
+Atharv Lad,188674787331,YEJOR3332B,Mumbai,Student,63,2042682,SUV,11,None,45,0,0.2,21400,Low
+Yashvi Oza,999705511148,SLQAH6289O,Jaipur,Student,42,1966341,Hatchback,0,None,24,3,0.3,22100,Medium
+Pallavi Sawhney,927618295500,EKFFM9109N,Chandigarh,Student,27,681609,Hatchback,6,Diabetes,9,4,0.45,33400,Medium
+Aditya Deep,679618051123,ORMDQ1977Q,Jaipur,Student,37,660494,Hatchback,7,BP,19,0,0.15,16800,Low
+Radhika Bhavsar,891646290422,KOOCA8667L,Chandigarh,Business Owner,43,635458,SUV,9,BP,25,3,0.65,35300,High
+Kai Pillai,816396707142,SAPOD8537S,Hyderabad,Business Owner,29,2083107,Sedan,0,Heart Disease,11,3,0.45,23900,Medium
+Michael Sheth,136156900320,DGFAG5778E,Hyderabad,Business Owner,31,2130533,SUV,5,BP,13,2,0.5,26000,High
+Siddharth Sagar,914487078362,TGLSW5528S,Jaipur,Driver,40,1747464,SUV,3,None,22,2,0.35,22200,Medium
+Bahadurjit Sarna,242373691594,YZQKI4213Y,Lucknow,Bank Employee,36,2070280,SUV,11,BP,18,4,0.65,40800,High
+Mitali Walla,265520379485,JNBWV0792G,Bangalore,Teacher,38,2013168,Bike,6,Heart Disease,20,0,0.15,15800,Low
+Veer Thaker,060547485026,MDTFA0597V,Lucknow,Student,45,736209,Hatchback,3,BP,27,1,0.15,16300,Low
+Fitan Gandhi,723413289907,EUOAL9454U,Hyderabad,Sales Executive,52,280716,Bike,0,None,34,1,0.1,12700,Low
+Pallavi Kapoor,766921987131,XODJG7319J,Hyderabad,Software Engineer,29,399678,Hatchback,1,Heart Disease,11,0,0.25,12000,Medium
+Finn Zacharia,985204751425,HELPV5875Q,Mumbai,Teacher,51,286362,Sedan,7,Heart Disease,33,0,0.25,18000,Medium
+Ishaan Walla,091816397793,UNZJL1785S,Delhi,Driver,49,463813,Sedan,2,None,31,0,0.0,10000,Low
+Umang Tella,459202795359,MLFPT9711Q,Jaipur,Student,24,379677,Sedan,12,Diabetes,6,1,0.6,30700,High
+Sachi Singhal,559372546277,MZEXV8879X,Jaipur,Sales Executive,41,1194997,SUV,2,Diabetes,23,0,0.2,12400,Low
+Nidra Dhillon,949803456757,VXNKW1963D,Chandigarh,Sales Executive,62,950030,Sedan,7,Diabetes,44,1,0.15,20300,Low
+Aadhya Gulati,864741279041,TAHCS3046K,Jaipur,Software Engineer,55,1396391,Sedan,5,Heart Disease,37,3,0.45,28900,Medium
+Garima Soni,390655036274,CBXEH8029G,Delhi,Doctor,61,564241,Hatchback,9,Diabetes,43,1,0.3,24100,Medium
+Benjamin Khosla,480830573394,XMWUH7413H,Jaipur,Student,21,1151379,Bike,2,None,3,0,0.2,12400,Low
+Anjali Dutta,128263676400,IWWMF3892R,Pune,Teacher,37,463086,SUV,8,None,19,1,0.2,21900,Low
+Meera Shere,310200069986,ALEUO6656W,Lucknow,Teacher,57,1898957,SUV,5,Diabetes,39,2,0.5,26000,High
+Panini Pall,807594643552,LLRJI2009E,Lucknow,Student,56,968045,Hatchback,1,BP,38,2,0.45,21400,Medium
+Umang Kar,604534055574,OVFQQ8646B,Lucknow,Bank Employee,63,1207540,Bike,4,None,45,1,0.0,15500,Low
+Leela Karpe,420572529230,HAALA3334G,Lucknow,Sales Executive,35,2203874,Sedan,0,Heart Disease,17,0,0.15,9800,Low
+Yatin Golla,226235852088,VHJRH5709T,Pune,Doctor,32,1938543,SUV,7,Heart Disease,14,2,0.5,28000,High
+Chakradhar Chahal,171754607397,JMDED9444M,Lucknow,Business Owner,27,1925828,Sedan,6,Heart Disease,9,1,0.15,19300,Low
+Naveen Wadhwa,236293941360,KWDHH7631L,Lucknow,Software Engineer,46,1807564,SUV,11,None,28,1,0.2,24900,Low
+Nitesh Bhandari,455254080322,AREPB0683I,Delhi,Software Engineer,42,830161,SUV,8,Diabetes,24,1,0.35,23700,Medium
+Manan Pillay,333701182811,UUIXV1364O,Jaipur,Bank Employee,52,524215,SUV,9,Diabetes,34,4,0.65,38800,High
+Janani Mallick,714955386544,QAOUV2728L,Jaipur,Doctor,28,1285387,SUV,12,BP,10,1,0.35,27700,Medium
+Bachittar Arora,329801507733,EOMNZ8429C,Jaipur,Sales Executive,51,2243773,Hatchback,1,None,33,1,0.0,12500,Low
+Pranit Bose,134035126239,JMLGQ7621E,Delhi,Teacher,27,2471196,Sedan,2,Diabetes,9,4,0.45,29400,Medium
+Saksham Comar,878245338091,FBWJY9484X,Pune,Bank Employee,62,1210336,Sedan,6,Heart Disease,44,4,0.45,33400,Medium
+Tarak Parsa,574920570238,KPTKN7217W,Hyderabad,Bank Employee,48,628441,Hatchback,5,BP,30,4,0.45,32400,Medium
+Ishwar Sura,423676718375,ZRJOM9656L,Mumbai,Business Owner,38,2105664,Hatchback,6,Diabetes,20,1,0.15,19300,Low
+Rishi Shere,933173142715,CNGJD1179Q,Mumbai,Student,37,448593,Sedan,10,Diabetes,19,4,0.6,39200,High
+Manthan Vala,785751932250,HECPJ0336U,Chandigarh,Teacher,34,2436058,Hatchback,7,Diabetes,16,3,0.45,30900,Medium
+Sai Muni,669879900862,AYQTX9406K,Pune,Bank Employee,41,1079014,Bike,8,BP,23,0,0.3,19600,Medium
+Kavya Sarin,271260007283,MCQKC2974B,Jaipur,Business Owner,47,1387983,Sedan,8,BP,29,0,0.3,19600,Medium
+Upasna Sengupta,949418135151,FRZPD0984H,Delhi,Driver,60,2213828,Sedan,3,Diabetes,42,1,0.15,16300,Low
+Bhavya Bir,739861261492,DAGCX7326A,Pune,Business Owner,46,660353,Sedan,9,BP,28,0,0.3,20600,Medium
+Gayathri Sule,025432491095,NDCOM7475F,Jaipur,Business Owner,54,1680557,Sedan,12,Diabetes,36,2,0.6,34200,High
+Michael Biswas,805860417826,QOJTQ1050B,Delhi,Doctor,55,1196057,Bike,3,Diabetes,37,3,0.45,26900,Medium
+Upma Nagi,319496104293,KWAMQ4107U,Hyderabad,Bank Employee,52,2389466,Hatchback,1,Diabetes,34,2,0.45,21400,Medium
+Rachita Ganesan,800306243978,EOIGQ3835Q,Delhi,Teacher,38,1225955,Bike,8,BP,20,3,0.6,33700,High
+Darika Sundaram,645620366765,KDROD9935B,Lucknow,Sales Executive,53,374808,Bike,0,BP,35,1,0.25,14500,Medium
+Vedhika Kuruvilla,884508322499,SHMHC2772V,Lucknow,Driver,63,2120762,Sedan,1,None,45,1,0.0,12500,Low
+Ekavir Dara,389139478486,BOZYX2647E,Chandigarh,Business Owner,57,327246,Sedan,2,Diabetes,39,3,0.55,27100,High
+Teerth Barad,976719664790,DCOUB4008F,Pune,Student,38,1734547,SUV,0,Diabetes,20,3,0.5,24500,High
+Xalak Chaudhary,124586528190,EBYCS5794L,Delhi,Software Engineer,61,2226145,SUV,2,Heart Disease,43,4,0.5,30000,High
+Ekaja Bhatnagar,516753497696,JZJRC6037O,Bangalore,Student,23,2301107,Hatchback,9,Heart Disease,5,3,0.8,37100,High
+Pranit Dar,821799499607,EPZZW5698N,Hyderabad,Teacher,61,1061455,SUV,12,Diabetes,43,0,0.35,24200,Medium
+Aishani Misra,957248479384,QMHOP7323E,Hyderabad,Sales Executive,41,622396,Hatchback,11,Diabetes,23,4,0.6,40200,High
+Nitara Rajan,603435344461,KMHPR0085M,Chandigarh,Doctor,30,1102149,Sedan,12,BP,12,3,0.6,37700,High
+Bina Ramachandran,877547595908,TCZHZ9132E,Pune,Bank Employee,41,944338,Bike,9,BP,23,1,0.3,24100,Medium
+Balvan Chada,027397024865,WQFAS5292R,Chandigarh,Sales Executive,58,1027872,SUV,0,Diabetes,40,4,0.5,28000,High
+Qushi Kurian,934077340164,MZUVE7716R,Mumbai,Bank Employee,62,554218,Hatchback,9,Diabetes,44,3,0.6,34700,High
+Peter Doctor,338240397000,QJDZI2882L,Lucknow,Sales Executive,24,2019229,Bike,2,Heart Disease,6,4,0.65,31800,High
+Elijah Pradhan,979261924942,DSMUU3443A,Bangalore,Student,57,1718163,Bike,3,Diabetes,39,4,0.45,30400,Medium
+Wyatt Chawla,852174955777,KBKZM0436H,Delhi,Teacher,42,1895107,Bike,2,BP,24,2,0.45,22400,Medium
+Watika Dua,707060665128,QFAIL7238F,Mumbai,Sales Executive,52,1132756,Bike,5,Heart Disease,34,0,0.15,14800,Low
+Kevin Bava,604064174551,KUQTG0760C,Chandigarh,Software Engineer,60,653712,SUV,5,None,42,4,0.35,31200,Medium
+Champak Nagarajan,698502210632,ALARE9972H,Chandigarh,Bank Employee,53,522632,SUV,10,None,35,4,0.5,38000,High
+Laban Chaudhuri,629719747093,FCGJM6825V,Pune,Teacher,53,289963,Bike,7,Heart Disease,35,0,0.25,18000,Medium
+Panini Bansal,721217145187,RTVEA8869H,Bangalore,Doctor,41,2225309,Bike,4,Heart Disease,23,1,0.15,17300,Low
+Upadhriti Mane,556934483202,GPVZH1273W,Pune,Student,31,346068,Hatchback,9,None,13,2,0.55,30600,High
+Ekavir Saxena,757175004331,MPMUZ3116G,Chandigarh,Driver,26,1299875,Hatchback,0,BP,8,0,0.15,9800,Low
+Daksh Sandal,639126633371,ZFYWF4124J,Chandigarh,Driver,29,999100,SUV,7,None,11,2,0.35,26200,Medium
+Samuel Patla,122299174511,BSNCR5989Y,Delhi,Sales Executive,26,1801914,SUV,12,Diabetes,8,3,0.65,38300,High
+Pranit Bajwa,998441645330,LGGQH4789Z,Lucknow,Software Engineer,41,693513,Hatchback,5,Diabetes,23,1,0.15,18300,Low
+Zaid Dhaliwal,905061946215,MXMWS9695W,Lucknow,Student,59,460891,Hatchback,12,Diabetes,41,4,0.6,41200,High
+Tristan Aggarwal,316262318085,UEAXC4076J,Chandigarh,Driver,58,822814,SUV,7,Diabetes,40,0,0.2,17400,Low
+Lucky Parmar,110933148176,BHMAE3183N,Mumbai,Student,52,1783583,Bike,10,None,34,4,0.45,37400,Medium
+Arjun Kurian,400710222964,SWMHC9490P,Pune,Business Owner,23,1864888,SUV,9,None,5,0,0.4,21800,Medium
+Balhaar Sami,614136691548,GIEMQ9990P,Lucknow,Bank Employee,55,2064617,Bike,2,Heart Disease,37,1,0.15,15300,Low
+Ridhi Bera,995665722056,XQYTH9402Z,Lucknow,Business Owner,56,1539533,SUV,5,Diabetes,38,2,0.5,26000,High
+Nakul Salvi,593683670461,TKZRK4039E,Hyderabad,Sales Executive,62,911747,SUV,4,None,44,2,0.35,23200,Medium
+Lajita Borra,595981219890,VCQCP7862F,Mumbai,Business Owner,54,1137957,SUV,6,None,36,0,0.05,14600,Low
+Wahab Kala,818418194156,TSWLW8321G,Delhi,Teacher,55,926896,SUV,6,BP,37,3,0.5,30500,High
+Indrajit Purohit,073631673086,JJNVF8163R,Mumbai,Sales Executive,61,1125897,Bike,11,Heart Disease,43,1,0.3,26100,Medium
+Utkarsh Bal,372589904851,ZDNHI3943U,Jaipur,Bank Employee,23,755319,SUV,5,None,5,1,0.25,19500,Medium
+Gaurangi Manne,522819660315,BLJFS6549W,Delhi,Teacher,47,1712069,Bike,0,None,29,0,0.0,8000,Low
+Ayush Bhasin,972012190316,ZOJSQ1815C,Hyderabad,Bank Employee,60,1195892,Bike,2,Diabetes,42,1,0.15,15300,Low
+Henry Chawla,846244157394,WTUCD1738L,Mumbai,Teacher,59,2477431,Hatchback,8,Diabetes,41,2,0.6,30200,High
+Advaith Brar,755146626613,VUZUJ2919G,Delhi,Software Engineer,52,859606,Hatchback,10,Heart Disease,34,0,0.3,21600,Medium
+Zansi Ram,311717465801,SPEFG8466R,Hyderabad,Software Engineer,59,658454,Bike,11,BP,41,4,0.6,40200,High
+Aayush Chopra,665322610410,LNIBG5339G,Pune,Student,44,442946,Hatchback,3,None,26,0,0.0,11000,Low
+Manan Parekh,201012738808,JHEVU9152A,Hyderabad,Doctor,21,2033521,Hatchback,11,Heart Disease,3,1,0.5,28500,High
+Nandini Arora,047075826678,ZTBKD6521N,Pune,Software Engineer,55,2313016,Hatchback,12,Heart Disease,37,0,0.3,23600,Medium
+Krishna Bali,838614666397,SBCUA8847Q,Delhi,Driver,39,796326,Bike,5,Heart Disease,21,0,0.15,14800,Low
+Shaurya Deshmukh,149229923110,HVZMA2064Z,Delhi,Teacher,23,1444153,Bike,10,BP,5,0,0.5,24000,High
+Samar Date,809882571681,MHSYA0779N,Delhi,Student,32,1310504,Hatchback,11,None,14,2,0.45,31400,Medium
+Deepa Deshpande,421608564448,UXZKR8691Y,Delhi,Teacher,63,259441,Hatchback,12,Diabetes,45,0,0.4,24800,Medium
+Guneet Deshpande,278022876905,JKGPF3865Q,Pune,Teacher,51,1519539,Hatchback,2,Heart Disease,33,2,0.45,22400,Medium
+Gaurav Subramaniam,813073823761,THQKA8024Q,Chandigarh,Teacher,39,266794,Hatchback,11,None,21,3,0.55,36100,High
+Umang Mammen,365040176591,SMMAP4687W,Mumbai,Software Engineer,38,1919193,SUV,10,Heart Disease,20,2,0.65,32800,High
+Kritika Borah,584778264949,AGOZH4565X,Bangalore,Business Owner,60,896044,Hatchback,1,None,42,2,0.3,19600,Medium
+Mugdha Pall,645636290506,AYKMT0757Z,Lucknow,Driver,27,1122251,Bike,0,Heart Disease,9,1,0.15,13300,Low
+Anthony Chahal,678567733566,JSGVD2317F,Mumbai,Business Owner,34,2496712,Bike,3,Heart Disease,16,0,0.15,12800,Low
+Chakrika Dash,114913996202,ZDUAM5017A,Hyderabad,Driver,24,2140409,SUV,6,Diabetes,6,0,0.4,18800,Medium
+Fiyaz Dubey,104083714269,AAWUS7868C,Chandigarh,Teacher,25,1182659,SUV,11,None,7,4,0.5,39000,High
+Naksh Viswanathan,271119211089,SCRUH7514Y,Chandigarh,Software Engineer,43,1498883,Hatchback,11,None,25,3,0.45,34900,Medium
+Varenya Panchal,747346426425,KAVSZ1345B,Hyderabad,Teacher,38,1336163,Sedan,7,None,20,4,0.3,32600,Medium
+Qadim Garg,640446466564,SLJVQ6375S,Jaipur,Sales Executive,22,517430,Hatchback,11,Diabetes,4,3,0.8,39100,High
+Niharika Rattan,596397152510,PZELH9185W,Chandigarh,Student,63,2346479,Sedan,1,Heart Disease,45,0,0.15,10800,Low
+Falak Vohra,740754661188,QYEWU6474P,Jaipur,Teacher,28,2312212,Bike,7,None,10,0,0.0,15000,Low
+Vinaya Raman,772433219481,SOZKT9833W,Jaipur,Bank Employee,60,777673,Hatchback,1,Heart Disease,42,0,0.15,10800,Low
+Abhiram Bansal,297268521807,ARRKF4632W,Delhi,Student,45,1262107,Bike,5,BP,27,1,0.15,18300,Low
+Omaja Grover,161439667302,LWASP2286X,Mumbai,Bank Employee,24,858384,Sedan,11,BP,6,3,0.8,39100,High
+Harita Butala,752709441345,OTVFW8119H,Lucknow,Driver,65,711898,Sedan,7,Heart Disease,47,4,0.45,34400,Medium
+Chavvi Sanghvi,845756722726,FCODH7036A,Lucknow,Teacher,57,855368,Sedan,9,Diabetes,39,3,0.6,34700,High
+Udant Soni,296954207847,BZKMM1551Z,Lucknow,Student,37,1248369,SUV,7,Heart Disease,19,1,0.2,20900,Low
+Yauvani Soni,995426078642,NFLNC5704M,Jaipur,Doctor,25,1775273,Bike,3,None,7,3,0.3,25100,Medium
+Zayyan Sabharwal,832848820947,HELGU7890N,Pune,Driver,37,457699,Bike,8,BP,19,2,0.6,30200,High
+Onveer Gara,617014849349,XRNMM5424R,Pune,Bank Employee,44,1208078,SUV,3,None,26,1,0.05,15100,Low
+Benjamin Dixit,781867914519,KYSYS6952Z,Lucknow,Doctor,39,458613,SUV,5,Heart Disease,21,2,0.5,26000,High
+Isaiah Doctor,123579408472,UGUXX7235I,Delhi,Sales Executive,47,430208,Sedan,12,None,29,2,0.45,32400,Medium
+Rushil Agrawal,178416532502,BUQNA4969O,Mumbai,Teacher,65,609286,Bike,2,BP,47,0,0.15,11800,Low
+Avi Thakur,781150690830,UGREW7007F,Lucknow,Student,39,1222402,SUV,9,Diabetes,21,4,0.65,38800,High
+Joshua Goel,838737440304,UULJV9568S,Delhi,Doctor,36,460256,Sedan,9,Heart Disease,18,2,0.6,31200,High
+Jagvi Nagar,418061388263,XXRMW0866O,Hyderabad,Software Engineer,22,1597054,Sedan,9,BP,4,3,0.8,37100,High
+Lila Som,077862736270,TAVDR1283B,Hyderabad,Business Owner,38,1865859,Hatchback,5,None,20,3,0.3,27100,Medium
+William Zacharia,887159573686,QARIO9148T,Lucknow,Doctor,43,1836454,Hatchback,11,Heart Disease,25,4,0.6,40200,High
+Vasatika Goel,154590307018,YJQMN6639D,Lucknow,Student,21,534042,Sedan,10,Diabetes,3,2,0.8,34600,High
+Jairaj Tak,039382711205,QGLAA9871T,Lucknow,Student,43,730023,Sedan,8,BP,25,1,0.3,23100,Medium
+Omisha Borah,471134065016,RXNSN4375E,Hyderabad,Business Owner,62,1359184,Hatchback,6,None,44,3,0.3,28100,Medium
+Falan Mohanty,574367249834,LZDNM1877T,Pune,Software Engineer,31,1726371,Sedan,2,None,13,0,0.0,10000,Low
+Kavya Bandi,536892576056,AAUOP4995F,Mumbai,Doctor,42,2003256,SUV,2,Heart Disease,24,4,0.5,30000,High
+Lakshit Krishnamurthy,366639891217,WSRLT4525J,Mumbai,Doctor,32,2472382,Bike,5,None,14,3,0.3,27100,Medium
+Gunbir Kunda,772393554702,DPFCM9000X,Pune,Sales Executive,40,397454,Bike,3,BP,22,2,0.55,24600,High
+Leena Ahuja,812168899207,CZUPQ7911L,Delhi,Student,65,2357894,Sedan,7,BP,47,0,0.15,16800,Low
+Raghav Thakkar,984965447154,PENHK5237R,Delhi,Software Engineer,45,678834,Bike,6,BP,27,1,0.15,19300,Low
+Abdul Gola,779203986056,WVQEW6853Y,Bangalore,Software Engineer,32,253426,Sedan,1,None,14,1,0.1,13700,Low
+Upma Sharaf,455759799503,CCQIJ6330N,Lucknow,Sales Executive,45,253761,Sedan,3,None,27,3,0.4,26300,Medium
+Mekhala Samra,811431704156,IFKQK4461I,Mumbai,Software Engineer,34,1579194,Bike,12,None,16,4,0.45,39400,Medium
+Vedhika Amble,512553365209,CUDNY5256D,Bangalore,Driver,54,1811055,Hatchback,11,Diabetes,36,0,0.3,22600,Medium
+Bhanumati Seth,277966120408,WWBMI0010J,Chandigarh,Student,47,2400356,Bike,7,Heart Disease,29,1,0.15,20300,Low
+Aarna Gade,847991880137,IOHBI8015O,Bangalore,Doctor,59,2298392,Bike,11,BP,41,3,0.6,36700,High
+Ikbal Bava,353176358518,TMZFV9683F,Bangalore,Business Owner,46,405161,Bike,2,None,28,1,0.0,13500,Low
+Balhaar Kanda,224314219408,FVNGF3483E,Jaipur,Student,53,435621,Bike,1,Diabetes,35,2,0.45,21400,Medium
+Vihaan Yohannan,713566817549,IEWFZ4604S,Bangalore,Sales Executive,47,1034661,SUV,0,Diabetes,29,4,0.5,28000,High
+Krishna Vasa,187224044774,VRBJJ2498S,Delhi,Business Owner,42,253091,Bike,0,Heart Disease,24,3,0.55,25100,High
+Zaid Korpal,140985188094,QGMLK3126U,Chandigarh,Bank Employee,39,564993,Hatchback,10,BP,21,4,0.6,39200,High
+Rohan Baral,901151470880,JQNXB2956E,Jaipur,Bank Employee,25,1516718,SUV,8,Diabetes,7,3,0.65,34300,High
+Yash Krishnamurthy,892550326847,IDXCY2631H,Lucknow,Bank Employee,56,439100,SUV,2,Heart Disease,38,3,0.5,26500,High
+Nandini Ram,515030763993,RGJFY4605J,Delhi,Driver,63,1366055,Bike,11,Diabetes,45,1,0.3,26100,Medium
+Ekantika Kota,611823221893,VNBLG4074D,Chandigarh,Sales Executive,43,2120444,Hatchback,4,Diabetes,25,4,0.45,31400,Medium
+Fitan Yohannan,140683146343,RZYXY0235B,Mumbai,Business Owner,50,1861881,SUV,10,BP,32,1,0.35,25700,Medium
+Yashoda Ramesh,669920465376,WNWCB4276W,Delhi,Teacher,43,876575,Sedan,11,Diabetes,25,2,0.6,33200,High
+Nisha Goel,234339230568,ZUDNB0084A,Bangalore,Driver,29,1822858,SUV,11,Heart Disease,11,4,0.65,40800,High
+Krishna Borah,964567417782,YLGQQ0719M,Hyderabad,Bank Employee,35,952787,Hatchback,5,None,17,0,0.0,13000,Low
+Gaurika Bora,650407128584,NPXNM7491X,Bangalore,Student,33,2465802,Hatchback,6,None,15,3,0.3,28100,Medium
+Bakhshi Narula,396208895490,JNLPA9350E,Lucknow,Teacher,32,1863282,Sedan,3,Heart Disease,14,0,0.15,12800,Low
+Anay Bhattacharyya,677904490128,ZVTLE8624H,Mumbai,Business Owner,51,379518,Bike,4,None,33,4,0.4,30800,Medium
+Alka Cherian,652229612216,HTLHE8129Z,Mumbai,Bank Employee,64,1633881,Bike,11,Heart Disease,46,0,0.3,22600,Medium
+Darika Anand,569484076425,WWGXP4700B,Chandigarh,Software Engineer,63,2206730,Bike,7,Diabetes,45,1,0.15,20300,Low
+Zilmil Rama,027868974334,ERYTL7342D,Lucknow,Teacher,23,587214,Hatchback,6,Heart Disease,5,0,0.35,18200,Medium
+Vasana Bahl,485411626669,FALHY7737I,Hyderabad,Software Engineer,57,831883,SUV,7,Diabetes,39,0,0.2,17400,Low
+Balhaar Wagle,318365329452,MZUIJ5101U,Chandigarh,Business Owner,40,2258883,Hatchback,2,None,22,1,0.0,13500,Low
+Yashasvi Sidhu,944730666056,UPFMV5371W,Lucknow,Doctor,41,1469865,Hatchback,6,Heart Disease,23,2,0.45,26400,Medium
+Orinder Sagar,407186743623,WSMYE1151Z,Mumbai,Sales Executive,55,403317,Sedan,3,Heart Disease,37,0,0.15,12800,Low
+Ishaan Ganesan,221782996358,PPTDA8754U,Delhi,Doctor,33,2327112,Hatchback,5,Heart Disease,15,1,0.15,18300,Low
+Udyati Ranganathan,487536206527,EFRVG4640L,Bangalore,Sales Executive,25,373066,Sedan,0,Diabetes,7,2,0.55,21600,High
+Ekta Deshpande,871902493003,RLEXY9573A,Pune,Bank Employee,54,2467802,Bike,2,None,36,1,0.0,13500,Low
+Aahana Narasimhan,504805228236,IRKTD0304Z,Hyderabad,Student,27,1780109,Hatchback,4,Heart Disease,9,2,0.45,24400,Medium
+Keya Karnik,397257417634,UFJZT6644F,Bangalore,Driver,27,1872002,Sedan,5,Diabetes,9,3,0.45,28900,Medium
+Rehaan Gopal,906900577130,QZYUA6680K,Jaipur,Software Engineer,61,544845,Sedan,10,BP,43,3,0.6,35700,High
+Avni Dhaliwal,569103748891,CNIQW3358C,Mumbai,Doctor,64,1590453,Sedan,10,BP,46,0,0.3,21600,Medium
+Isaiah Garde,067473860661,BGMOL2165H,Bangalore,Sales Executive,40,1106099,SUV,4,None,22,4,0.35,30200,Medium
+Rachana Hora,787392632339,LQNPP9100L,Mumbai,Driver,38,2450753,Sedan,9,BP,20,2,0.6,31200,High
+Netra Kunda,318483718970,VYDTC4261H,Hyderabad,Teacher,27,957874,SUV,6,Diabetes,9,4,0.5,34000,High
+Vincent Thaman,639776661030,GBPFB3676S,Delhi,Doctor,59,1144897,Bike,7,BP,41,1,0.15,20300,Low
+Aadi Grewal,612191907334,UCQCY3447T,Mumbai,Driver,41,1648084,Hatchback,6,BP,23,3,0.45,29900,Medium
+Kiaan Joshi,122789521898,MJHWY7179S,Chandigarh,Doctor,28,726996,Hatchback,4,Diabetes,10,0,0.15,13800,Low
+Hema Borah,662423874952,JGTOD9879D,Mumbai,Doctor,38,433214,Hatchback,6,None,20,3,0.3,28100,Medium
+Mohammed Barad,179525366059,ZELHI5248Y,Pune,Student,33,1033064,Hatchback,12,BP,15,1,0.3,27100,Medium
+Ekanta Munshi,684793769400,JZYLI0076D,Lucknow,Software Engineer,28,615229,Bike,5,None,10,4,0.3,30600,Medium
+Azad Sethi,994179937921,YUYRS4966I,Chandigarh,Bank Employee,24,1685683,Sedan,2,Diabetes,6,4,0.65,31800,High
+Gopal Ganesan,243257260815,MFQRO7368Y,Chandigarh,Business Owner,60,521500,Hatchback,5,None,42,1,0.0,16500,Low
+Tristan Master,484097772668,WGFVQ7094Q,Chandigarh,Bank Employee,28,989760,Sedan,2,Heart Disease,10,4,0.45,29400,Medium
+Faris Devi,552094756157,WHABS8914P,Bangalore,Doctor,51,851076,Sedan,0,Diabetes,33,3,0.45,23900,Medium
+Banjeet Sur,134093746603,HUTMH3768K,Pune,Student,52,1457999,Hatchback,9,BP,34,3,0.6,34700,High
+Kashish Badal,958430288071,TCEAI8124V,Chandigarh,Driver,34,2279386,Sedan,7,Diabetes,16,0,0.15,16800,Low
+Gautami Rajan,284301168943,VPIVW6920R,Lucknow,Sales Executive,56,1185415,Bike,11,Heart Disease,38,1,0.3,26100,Medium
+Prisha Sagar,748926545644,DVAOC3505D,Chandigarh,Doctor,32,927497,Hatchback,2,None,14,2,0.3,20600,Medium
+Bimala Tata,936386602666,ADUIZ1785Z,Lucknow,Teacher,29,1817274,Sedan,1,None,11,1,0.0,12500,Low
+Janani Dhar,553938345492,SNFXL3062A,Jaipur,Doctor,31,584405,SUV,9,None,13,4,0.5,37000,High
+Laksh Chauhan,223685397846,LOTYU8695F,Mumbai,Business Owner,25,1751759,Bike,2,None,7,3,0.3,24100,Medium
+Amol Anne,164909881529,FACEF0096Q,Jaipur,Driver,63,1223981,SUV,6,None,45,1,0.05,18100,Low
+Mugdha Sant,414624503274,EOULE0143G,Mumbai,Business Owner,48,259269,Sedan,9,Heart Disease,30,0,0.4,21800,Medium
+Nidhi Sama,149604727934,XWSAT5998Q,Delhi,Sales Executive,38,1083190,Bike,11,BP,20,2,0.6,33200,High
+Finn Bora,343131286547,VQGTA7595R,Pune,Sales Executive,46,1497049,Bike,9,Heart Disease,28,1,0.3,24100,Medium
+Zaitra Parsa,444880062916,BSRTW7726C,Jaipur,Sales Executive,49,1664201,Sedan,10,Diabetes,31,0,0.3,21600,Medium
+Jason Gupta,650626189732,KCNFZ2529D,Pune,Sales Executive,60,2413498,Sedan,5,BP,42,2,0.45,25400,Medium
+Geetika Deshpande,752784714885,LBBMH1959E,Jaipur,Student,26,1398303,Bike,11,None,8,1,0.15,24300,Low
+Abdul Ramachandran,003941389255,ODKSI6236T,Lucknow,Software Engineer,33,1243581,Sedan,12,Heart Disease,15,4,0.6,41200,High
+Jason Kata,898399416203,DDFQR0949K,Bangalore,Doctor,29,1993950,Bike,0,Heart Disease,11,0,0.15,9800,Low
+Ekapad Jaggi,484368236025,RYJSO6937N,Chandigarh,Student,26,1146928,Hatchback,3,None,8,2,0.3,21600,Medium
+Pahal Batra,479715153918,PRTXS4473S,Bangalore,Bank Employee,60,1250072,Bike,0,Heart Disease,42,3,0.45,23900,Medium
+Gaurav Saraf,706122690262,VAOWG6555X,Jaipur,Student,27,2128235,SUV,4,Heart Disease,9,1,0.2,17900,Low
+Warinder Sharma,561702714533,TNVPZ0025P,Pune,Teacher,45,871478,Sedan,9,None,27,1,0.15,22300,Low
+Onkar Choudhry,107007704997,NREMF5106E,Chandigarh,Doctor,59,727862,Bike,11,BP,41,4,0.6,40200,High
+Janya Gola,980548508752,GRXWK7868Q,Mumbai,Bank Employee,51,1224636,SUV,7,Diabetes,33,2,0.5,28000,High
+Varsha Walia,555607352925,IHXTA5698N,Chandigarh,Software Engineer,58,362702,Bike,6,Heart Disease,40,1,0.25,20500,Medium
+Amol Rege,014541566580,NXXHP5629C,Pune,Business Owner,33,1285495,SUV,0,None,15,2,0.35,19200,Medium
+Gabriel Subramanian,498261919135,YKCZA1833R,Hyderabad,Software Engineer,63,1237260,Bike,7,BP,45,0,0.15,16800,Low
+Faqid Mody,216107680881,FKXTN9042V,Bangalore,Doctor,30,1316933,Hatchback,1,Diabetes,12,1,0.15,14300,Low
+Dayamai Lad,414572774658,BMUHS1670T,Jaipur,Teacher,48,2150114,SUV,11,BP,30,3,0.65,37300,High
+Timothy Raval,219597657064,WQSAM8276P,Delhi,Driver,64,931378,Bike,1,Heart Disease,46,3,0.45,24900,Medium
+Sachi Khurana,310742632936,IIEQP7673E,Jaipur,Sales Executive,50,1195739,Sedan,9,Diabetes,32,3,0.6,34700,High
+Robert Varghese,268971839041,WVWIK0908J,Chandigarh,Driver,64,1346447,Hatchback,4,Heart Disease,46,3,0.45,27900,Medium
+Omisha Mohan,366257398071,RNLRY1704Y,Mumbai,Driver,23,1722186,Bike,10,None,5,2,0.65,32800,High
+Advika Parsa,204497254696,KPMMA1868G,Delhi,Business Owner,27,1214887,Hatchback,6,Diabetes,9,1,0.15,19300,Low
+Anjali Karan,921606769041,LUCAY4812D,Lucknow,Teacher,44,1805267,Hatchback,7,Diabetes,26,1,0.15,20300,Low
+Isha Palla,528557722391,MVZCU5434T,Jaipur,Business Owner,46,646231,Bike,0,Diabetes,28,4,0.45,27400,Medium
+Xiti Bhavsar,240229431923,HTOCH1826Q,Bangalore,Business Owner,57,1012177,Hatchback,0,Heart Disease,39,1,0.15,13300,Low
+Irya Sarin,582513349120,HOHIZ1573J,Pune,Sales Executive,50,896393,Bike,1,Diabetes,32,2,0.45,21400,Medium
+Chandani Patil,790532781564,KJUGC2313O,Chandigarh,Teacher,62,2388812,Sedan,9,Heart Disease,44,2,0.6,31200,High
+Rachit Lad,226235799421,NSFTN9656E,Lucknow,Sales Executive,23,1243650,Hatchback,11,Heart Disease,5,4,0.8,42600,High
+Oviya Pillay,555186027011,WLKRW0661Z,Chandigarh,Doctor,23,2356958,Bike,9,BP,5,1,0.5,26500,High
+Yoshita De,916955083595,UUAVY0175M,Pune,Student,64,1198465,Bike,10,Heart Disease,46,4,0.6,39200,High
+Nimrat Bhat,259855504371,QIUEA3764O,Bangalore,Teacher,35,1537801,SUV,11,Diabetes,17,4,0.65,40800,High
+Zaid Kunda,234690536772,ZADZD7421T,Chandigarh,Teacher,22,871429,Sedan,5,Diabetes,4,3,0.65,31300,High
+Charvi Sekhon,990402862113,YWCGD1829T,Lucknow,Business Owner,49,1388078,Bike,4,Heart Disease,31,0,0.15,13800,Low
+Gabriel Joshi,366893979645,TDXKU6630B,Delhi,Bank Employee,61,1891398,Bike,12,BP,43,0,0.3,23600,Medium
+Devansh Ahluwalia,281919673023,TMGFA5348Y,Chandigarh,Teacher,36,1157772,SUV,3,None,18,4,0.35,29200,Medium
+Shivansh Pandey,874366908451,MRNLG6810X,Chandigarh,Teacher,22,1571191,Hatchback,8,Diabetes,4,4,0.8,39600,High
+Pooja Deol,553983051085,WCZUT1919G,Pune,Bank Employee,40,585441,Bike,2,BP,22,3,0.45,25900,Medium
+Harinakshi Bora,330509460313,ABFIH2167P,Bangalore,Bank Employee,35,1051941,Sedan,5,BP,17,2,0.45,25400,Medium
+Ayaan Mammen,136603282235,NPQKZ3100K,Chandigarh,Sales Executive,61,1464405,Bike,1,Diabetes,43,3,0.45,24900,Medium
+Vinaya Tata,659149507035,BLSVK5907Q,Pune,Student,27,2351664,Hatchback,3,BP,9,4,0.45,30400,Medium
+Guneet Sen,239165478226,OMGZA2767U,Pune,Student,44,2352808,SUV,4,Diabetes,26,2,0.5,25000,High
+Elijah Oak,325542944734,INOKC6448V,Bangalore,Driver,35,2398892,Hatchback,12,Diabetes,17,3,0.6,37700,High
+Kavya Venkataraman,603037696533,OBNUF4273T,Delhi,Business Owner,32,1099013,Hatchback,0,BP,14,0,0.15,9800,Low
+Januja Sethi,353631035019,MVQEK4125F,Pune,Bank Employee,31,2451298,Sedan,5,Heart Disease,13,1,0.15,18300,Low
+Falguni Sem,542709795814,MOCGZ6972M,Jaipur,Student,57,1123385,SUV,4,None,39,1,0.05,16100,Low
+Gaurangi Bhattacharyya,127599660661,WIZSA7401M,Delhi,Bank Employee,45,1616346,Hatchback,4,Diabetes,27,4,0.45,31400,Medium
+Geetika Ravi,745571554797,FTFPP0353J,Chandigarh,Software Engineer,21,2433183,Sedan,6,BP,3,4,0.65,35800,High
+Zayyan Warrior,062984587244,DYKYV1605D,Delhi,Sales Executive,32,2124624,Hatchback,3,BP,14,1,0.15,16300,Low
+Rayaan Panchal,195056676415,XPHBU7029I,Delhi,Software Engineer,32,1647805,Sedan,9,BP,14,2,0.6,31200,High
+Yachana Sagar,318913865485,EYWWF8468P,Mumbai,Doctor,49,1654169,Bike,11,None,31,3,0.45,34900,Medium
+Nirja Kala,401239163903,KKYMO5184W,Bangalore,Sales Executive,55,2071760,Hatchback,4,Diabetes,37,0,0.15,13800,Low
+Maanav Dugar,965369675931,QCAXF8649J,Lucknow,Teacher,48,498094,Bike,8,None,30,3,0.45,31900,Medium
+Girik Deo,840024250964,LNTKP5333K,Delhi,Driver,28,1650035,Hatchback,8,None,10,2,0.45,28400,Medium
+Tanveer Ahuja,824104937445,YESXT4272U,Pune,Teacher,47,1262800,Hatchback,3,None,29,1,0.0,14500,Low
+Jack Thaman,632452488327,PPWEB9704N,Pune,Sales Executive,56,1132043,Bike,11,None,38,3,0.45,34900,Medium
+Raksha Barman,608105923363,HWQQT6124T,Jaipur,Software Engineer,64,1365056,Bike,12,Diabetes,46,0,0.3,23600,Medium
+Pushti Subramanian,994795914505,PZHYB4175V,Bangalore,Doctor,30,972775,Bike,4,None,12,3,0.3,26100,Medium
+Robert Chanda,423706849129,YVIPO9893G,Lucknow,Doctor,28,1711985,Hatchback,0,None,10,0,0.0,8000,Low
+Ayaan Ravi,391358585710,KWQKN6519B,Mumbai,Bank Employee,36,1439113,Hatchback,0,BP,18,2,0.45,20400,Medium
+Chandran Handa,080367462180,MNLIL6710Z,Jaipur,Bank Employee,58,1926717,Bike,1,Heart Disease,40,3,0.45,24900,Medium
+Chaaya Khalsa,332158231278,WVXKX7679C,Jaipur,Doctor,36,1378837,SUV,10,Diabetes,18,2,0.65,32800,High
+Amara Devi,568083925891,VSPMT9437Y,Chandigarh,Driver,28,561720,SUV,11,Diabetes,10,4,0.65,40800,High
+Zayyan Mangal,046600760122,QDKPD1104K,Chandigarh,Sales Executive,36,770046,Bike,1,Diabetes,18,2,0.45,21400,Medium
+Kamya Atwal,588542591812,BINKK9287P,Lucknow,Sales Executive,59,1099309,Bike,2,Heart Disease,41,3,0.45,25900,Medium
+Yashodhara Puri,901273941053,OVECX3046R,Lucknow,Doctor,51,1050635,Sedan,11,Diabetes,33,3,0.6,36700,High
+Hema Chaudhry,204086344384,PCCWR3099K,Lucknow,Sales Executive,28,1278685,Sedan,0,Heart Disease,10,4,0.45,27400,Medium
+Abdul Hora,915039029489,AYDPM2489I,Chandigarh,Teacher,23,1838096,SUV,3,Diabetes,5,3,0.7,29900,High
+Zilmil Pandey,588569822548,RIUZY5567W,Bangalore,Sales Executive,55,655470,Sedan,11,Heart Disease,37,4,0.6,40200,High
+Zaitra Sastry,819040407394,OQEWE7094F,Delhi,Bank Employee,46,2261536,Bike,3,None,28,2,0.3,21600,Medium
+Vrishti Handa,805065690930,GFKOY6969E,Delhi,Sales Executive,30,2384949,Sedan,3,BP,12,3,0.45,26900,Medium
+Vedika Patla,323408870670,ZVRXI5655Z,Hyderabad,Driver,50,2142353,Bike,6,Diabetes,32,3,0.45,29900,Medium
+Ubika Comar,800145150176,VYVZY2426L,Hyderabad,Doctor,51,1456760,SUV,1,BP,33,3,0.5,25500,High
+Wazir Ratta,687760023198,GGLBW0030X,Delhi,Software Engineer,53,1517839,Sedan,8,BP,35,4,0.6,37200,High
+Gagan Dewan,312285491144,SRTXS1647W,Jaipur,Student,28,2439129,Hatchback,1,Heart Disease,10,2,0.45,21400,Medium
+Benjamin Chandran,366868367513,XOAEG1483U,Lucknow,Software Engineer,51,1797209,Sedan,10,Diabetes,33,2,0.6,32200,High
+Samesh Mitra,944102415748,KENXY7557W,Mumbai,Student,51,401041,SUV,12,Heart Disease,33,3,0.65,38300,High
+Dalaja Nagi,920242051953,CAKIA8951P,Mumbai,Business Owner,39,338738,Hatchback,0,None,21,0,0.1,9200,Low
+Benjamin Gulati,698487649494,APSNK0150H,Lucknow,Sales Executive,26,2039065,Bike,7,Diabetes,8,0,0.15,16800,Low
+Naksh Vala,993072926490,QSVUP8514W,Hyderabad,Business Owner,27,1691087,Bike,6,None,9,0,0.0,14000,Low
+Gavin Manne,816202375432,WUNWF8658M,Pune,Student,25,1558834,Sedan,12,Diabetes,7,2,0.6,34200,High
+Dhruv Muni,308610609653,DXCKS9500F,Lucknow,Student,24,533360,SUV,2,Diabetes,6,1,0.4,18300,Medium
+Ekavir Gokhale,112446570068,FUFVC5096J,Chandigarh,Driver,31,1349476,Bike,11,Diabetes,13,2,0.6,33200,High
+Janya Mammen,925704749166,NDYDQ8606V,Delhi,Software Engineer,24,786725,Bike,0,BP,6,1,0.35,15700,Medium
+Shravya Lall,055587836616,IDUYM9677M,Delhi,Business Owner,57,429448,Bike,4,BP,39,4,0.45,31400,Medium
+Elijah Gupta,634617065418,WCQMM8778Q,Lucknow,Business Owner,31,2455137,Hatchback,4,BP,13,1,0.15,17300,Low
+Charles Halder,883213448809,VGCCY3339T,Bangalore,Driver,61,1647379,SUV,2,Heart Disease,43,0,0.2,12400,Low
+Yoshita Chhabra,565392419508,TLDET3400Q,Lucknow,Teacher,27,1735231,Hatchback,10,None,9,1,0.15,23300,Low
+Aishani Bhatnagar,539759342468,UWFAA6761X,Chandigarh,Software Engineer,48,1332232,Sedan,0,None,30,4,0.3,25600,Medium
+Chaaya Gole,460886716083,SPXUK9268K,Hyderabad,Bank Employee,47,2460074,SUV,12,None,29,3,0.5,36500,High
+Falguni Agate,568741418121,CNMDR2800N,Bangalore,Doctor,62,847126,SUV,7,Heart Disease,44,1,0.2,20900,Low
+Advay Gala,501201712978,KSUCJ1129Z,Lucknow,Student,39,1853372,SUV,0,Diabetes,21,2,0.5,21000,High
+Peter Borra,770863039306,UAOVI6441C,Delhi,Sales Executive,46,2211667,Sedan,1,None,28,1,0.0,12500,Low
+Barkha Dubey,753683074562,LLHCK3932Y,Bangalore,Teacher,30,2089342,Hatchback,3,Diabetes,12,4,0.45,30400,Medium
+Kai Srinivasan,558807515930,MPRZM7677J,Mumbai,Teacher,61,559445,SUV,3,BP,43,3,0.5,27500,High
+Varsha Lad,486725833609,SIFXE3574W,Mumbai,Business Owner,59,1806935,Hatchback,4,BP,41,2,0.45,24400,Medium
+Leela Dixit,581208251237,HXXET3834Z,Lucknow,Student,39,1967559,SUV,12,BP,21,4,0.65,41800,High
+Deepa Kaur,167269567997,NPTCZ7361G,Mumbai,Software Engineer,44,1932282,Bike,3,Heart Disease,26,2,0.45,23400,Medium
+Omisha Bakshi,585374971972,FRJTI4786J,Chandigarh,Sales Executive,41,2302541,Hatchback,10,BP,23,0,0.3,21600,Medium
+Fiyaz Bawa,295336078105,IUKKI2421Y,Delhi,Software Engineer,47,1185494,Bike,10,None,29,4,0.45,37400,Medium
+Harsh Solanki,379594300828,VYIGO4788G,Hyderabad,Business Owner,52,1743297,SUV,4,Heart Disease,34,1,0.2,17900,Low
+Darika Char,552198026078,SCAPH5442K,Chandigarh,Driver,60,860898,SUV,12,Heart Disease,42,2,0.65,34800,High
+Owen Gokhale,407174360780,BMZRQ4902G,Delhi,Sales Executive,45,2347014,Hatchback,0,Diabetes,27,0,0.15,9800,Low
+Kamala Mander,858428348343,WKSYR9071E,Pune,Business Owner,39,656541,SUV,5,Diabetes,21,3,0.5,29500,High
+Edhitha Agarwal,587403444702,UEWEI4237V,Delhi,Driver,25,968166,SUV,0,None,7,1,0.05,12100,Low
+Lakshmi Wali,987558606907,SFWJW2496X,Delhi,Driver,35,888607,SUV,9,None,17,4,0.5,37000,High
+Harinakshi Apte,922495630419,PKTGN5642Y,Lucknow,Software Engineer,54,385063,SUV,11,Diabetes,36,2,0.75,35000,High
+Pavani Kar,123955043623,VCYQU4657N,Lucknow,Sales Executive,36,1398872,SUV,8,BP,18,2,0.65,30800,High
+Dakshesh Prakash,011916553556,VBYXN4826M,Jaipur,Teacher,32,1617261,Bike,2,None,14,3,0.3,24100,Medium
+Manbir Bakshi,205651656255,CURTG4931Z,Bangalore,Student,36,1217131,Bike,9,None,18,2,0.45,29400,Medium
+Vrishti Sur,635860661658,IVKWY5164J,Delhi,Software Engineer,29,891484,Sedan,3,Heart Disease,11,4,0.45,30400,Medium
+Qasim Rout,398400819306,PYDQQ4434V,Hyderabad,Sales Executive,36,1612817,Sedan,8,BP,18,2,0.6,30200,High
+Harinakshi Issac,313063188840,VTEDM9261G,Delhi,Teacher,46,1940159,Hatchback,2,None,28,1,0.0,13500,Low
+Panini Mital,610282588205,YQBWC4556N,Hyderabad,Student,57,1497915,Hatchback,4,Diabetes,39,1,0.15,17300,Low
+Kavya Munshi,083023688651,PLHPS6021T,Chandigarh,Sales Executive,21,619177,Hatchback,6,Heart Disease,3,3,0.65,32300,High
+Udant Doctor,260786582314,QIRQL1213U,Hyderabad,Business Owner,55,657879,Sedan,10,Diabetes,37,1,0.3,25100,Medium
+Dhriti Narula,044062192554,QPBNT8342O,Bangalore,Software Engineer,21,370336,SUV,5,BP,3,4,0.8,36600,High
+Jagrati Arya,494926573851,QXEFT9642J,Chandigarh,Teacher,42,910661,Sedan,4,Diabetes,24,1,0.15,17300,Low
+Vasudha Tella,474462703819,EZTQU3617U,Jaipur,Business Owner,47,2251476,Sedan,3,BP,29,4,0.45,30400,Medium
+Edhitha Dar,901389644565,ULIXX1322I,Chandigarh,Teacher,63,287351,Sedan,1,None,45,4,0.4,27800,Medium
+Tejas Koshy,325573996884,HJWQE0493W,Pune,Driver,23,838972,Sedan,7,Diabetes,5,3,0.65,33300,High
+Amol Devan,429606854793,XRDMP3754G,Lucknow,Software Engineer,22,2403539,Hatchback,1,Heart Disease,4,0,0.35,13200,Medium
+Gaurav Mitra,884324410039,ISXTP5721Z,Mumbai,Bank Employee,45,2468700,SUV,5,None,27,2,0.35,24200,Medium
+Rushil Soman,737715714184,AOFEQ5557Q,Delhi,Driver,38,1782153,Hatchback,2,Diabetes,20,3,0.45,25900,Medium
+Sai Lala,916206521208,XNSKN7531J,Pune,Doctor,65,1195939,SUV,12,BP,47,0,0.35,24200,Medium
+Amaira Sodhi,159825667159,RPJPZ5182M,Hyderabad,Doctor,55,2180438,SUV,5,Diabetes,37,4,0.5,33000,High
+Kala Pandya,875454035479,EKXGF3362Z,Mumbai,Student,47,2252911,Bike,7,Diabetes,29,4,0.45,34400,Medium
+Shravya Shroff,197701315589,CMBUF2058E,Hyderabad,Bank Employee,33,744662,Bike,8,None,15,0,0.15,17800,Low
+Vansha Dar,934101381748,QCUPL2257W,Chandigarh,Teacher,47,1998641,Hatchback,11,None,29,3,0.45,34900,Medium
+Chaitaly Varghese,778501707144,RVRMD1853K,Jaipur,Sales Executive,62,1900307,SUV,9,Diabetes,44,4,0.65,38800,High
+Sanya Arya,596984664917,XSZZN7749Z,Pune,Sales Executive,36,1491130,Hatchback,12,None,18,3,0.45,35900,Medium
+Ekapad Baral,671870788677,FSCXQ5970U,Pune,Student,59,1468776,Sedan,8,Diabetes,41,3,0.6,33700,High
+Samuel Ahuja,211923200196,RNBWP7762R,Hyderabad,Software Engineer,41,1965645,Sedan,5,BP,23,2,0.45,25400,Medium
+Girish Badami,709610030638,ZSAWU0022T,Lucknow,Business Owner,62,621248,Bike,0,None,44,3,0.3,22100,Medium
+Ekapad Swaminathan,834831929729,GWDJJ4154M,Lucknow,Business Owner,65,1194216,Bike,3,Diabetes,47,2,0.45,23400,Medium
+Divya Dhillon,685950820523,VZXEG4637I,Mumbai,Student,64,1983210,SUV,0,None,46,3,0.35,22700,Medium
+Panini Dyal,790207658955,QAZDM4940P,Pune,Sales Executive,23,2468043,Sedan,8,BP,5,1,0.5,25500,High
+Ishani Dugar,301569451943,NDCOD6747S,Lucknow,Business Owner,46,1138792,Hatchback,5,Diabetes,28,3,0.45,28900,Medium
+Aayush Bumb,323408682941,NRGZB1326K,Lucknow,Student,49,1375530,Bike,10,Diabetes,31,2,0.6,32200,High
+Bhavya Vohra,574295852999,XFGEU4379G,Hyderabad,Business Owner,27,1781260,SUV,0,None,9,4,0.35,26200,Medium
+Ekta Taneja,514714286188,HZFDF7781U,Bangalore,Driver,35,2376649,Sedan,6,Heart Disease,17,3,0.45,29900,Medium
+Wishi Sabharwal,120020897978,BTRZF2949P,Chandigarh,Bank Employee,23,1663797,SUV,7,Heart Disease,5,0,0.4,19800,Medium
+Hemal Chokshi,400003287862,JHYLX1904Z,Pune,Sales Executive,44,777647,Sedan,2,None,26,4,0.3,27600,Medium
+Nicholas Shroff,253037703478,CDGOR6157F,Hyderabad,Bank Employee,44,450151,Sedan,10,None,26,2,0.45,30400,Medium
+Gaurav Nadkarni,867012691679,VASMX5625W,Chandigarh,Bank Employee,47,1803532,Sedan,6,None,29,4,0.3,31600,Medium
+Rachit Jani,012638117887,YDFXQ0977W,Delhi,Software Engineer,27,2346602,Bike,10,Diabetes,9,1,0.3,25100,Medium
+Ronith Gandhi,301084823691,FYKET5510P,Bangalore,Business Owner,48,806374,Sedan,0,Diabetes,30,0,0.15,9800,Low
+Aishani Rana,485010839925,QPKHF9888E,Mumbai,Driver,30,1470903,Bike,12,Diabetes,12,0,0.3,23600,Medium
+Sai Boase,644716030475,KOLVV3344N,Bangalore,Teacher,61,1140027,Bike,5,Heart Disease,43,0,0.15,14800,Low
+Gauri Ramesh,734415227895,DRFKI3890A,Hyderabad,Sales Executive,30,1945866,Bike,0,Diabetes,12,0,0.15,9800,Low
+Faraj Master,007898920035,LBNIE7780A,Chandigarh,Software Engineer,34,1376526,Sedan,0,None,16,0,0.0,8000,Low
+Triya Bhasin,339088060417,KVJCY6558G,Pune,Software Engineer,54,955384,Hatchback,7,BP,36,3,0.45,30900,Medium
+Edhitha Sethi,576935100174,EKFXY2988L,Jaipur,Software Engineer,38,469269,Bike,8,None,20,4,0.45,35400,Medium
+Hamsini Kanda,725655995407,RXXHU2371T,Mumbai,Sales Executive,49,738197,SUV,5,None,31,2,0.35,24200,Medium
+Meghana Prakash,486278413479,UARZW0017L,Hyderabad,Teacher,46,1824158,SUV,9,Diabetes,28,4,0.65,38800,High
+Yauvani Saran,379978590265,XOKAW1998I,Delhi,Doctor,58,1949048,Bike,8,Diabetes,40,3,0.6,33700,High
+Peter Vig,019876769387,QIENG2799M,Pune,Student,49,2087164,Hatchback,12,BP,31,4,0.6,41200,High
+Omisha Lad,670419064785,BBSNK0075P,Delhi,Driver,37,727143,Hatchback,4,Heart Disease,19,3,0.45,27900,Medium
+Qarin Gaba,269594078425,YPIOC7316N,Hyderabad,Teacher,59,693180,Bike,1,None,41,3,0.3,23100,Medium
+Balendra Goyal,528630268291,LHDAX5294O,Pune,Teacher,51,2018657,Sedan,11,Diabetes,33,2,0.6,33200,High
+Urmi Jha,127016779381,DOJZG6103E,Mumbai,Teacher,55,2077590,Sedan,11,Diabetes,37,1,0.3,26100,Medium
+Hitesh Kata,052221971871,CQIVN2843Q,Pune,Student,59,1105428,SUV,6,Heart Disease,41,3,0.5,30500,High
+Vansha Tata,527005131811,TCJBU6814I,Mumbai,Student,45,1596032,Hatchback,12,BP,27,3,0.6,37700,High
+Amol Mishra,166551213206,FOKTC0053W,Hyderabad,Bank Employee,40,1488737,Bike,8,Heart Disease,22,2,0.6,30200,High
+Caleb Goda,504841441144,XSZLV5063D,Delhi,Business Owner,22,2408522,Sedan,7,BP,4,1,0.35,22700,Medium
+Ekani Tata,336667768869,MCZXC9936L,Lucknow,Business Owner,51,445774,SUV,4,Heart Disease,33,2,0.5,25000,High
+Forum Deshpande,574980833337,WWAJC2264R,Pune,Driver,50,1873690,Sedan,7,BP,32,3,0.45,30900,Medium
+Kalpit Shere,525775118139,NTOLI7265L,Bangalore,Sales Executive,38,571450,Bike,8,None,20,4,0.45,35400,Medium
+Anthony Dash,338081528761,EJEJS5952R,Pune,Doctor,30,292122,Hatchback,12,None,12,4,0.55,40600,High
+Ayushman Kashyap,978959435645,OVYXM8286F,Pune,Software Engineer,42,1401245,Sedan,5,Heart Disease,24,2,0.45,25400,Medium
+Qadim Dua,162633089821,SOBVL9621C,Lucknow,Student,64,783366,Hatchback,11,None,46,1,0.15,24300,Low
+Kavya Banerjee,356693940122,MQUVK2406P,Chandigarh,Student,50,1783456,Bike,6,Diabetes,32,2,0.45,26400,Medium
+Yatin Chakrabarti,210187035432,WMVFH4364D,Hyderabad,Business Owner,48,1514510,Sedan,9,Diabetes,30,0,0.3,20600,Medium
+Gautami Sachar,943458060220,SSFKW6108R,Mumbai,Business Owner,21,2019039,Bike,3,Heart Disease,3,4,0.65,32800,High
+Chakradev Karan,741004833761,SWHXM5114D,Chandigarh,Doctor,44,853411,SUV,8,Diabetes,26,1,0.35,23700,Medium
+Upkaar Sangha,071161835150,CLRGX5346D,Chandigarh,Doctor,28,614360,SUV,4,BP,10,2,0.5,25000,High
+Barkha Hayer,186093597146,PLXQT9444O,Lucknow,Software Engineer,58,1605338,SUV,0,BP,40,4,0.5,28000,High
+Mitali Bhat,812536493020,DDEFR7128C,Hyderabad,Business Owner,23,1980073,Sedan,5,BP,5,2,0.65,27800,High
+Radhika Bakshi,362223841590,LXEMJ0104N,Delhi,Business Owner,56,576810,Bike,7,BP,38,2,0.45,27400,Medium
+Veer Kata,145203691939,TJOHG8942Y,Chandigarh,Student,42,1173923,Sedan,8,BP,24,4,0.6,37200,High
+Gavin Cherian,404557323668,UIRRZ3680T,Pune,Teacher,59,1836296,Hatchback,3,BP,41,0,0.15,12800,Low
+Tamanna Lanka,694923369920,LXIOV8411N,Bangalore,Bank Employee,52,2386315,Bike,10,BP,34,1,0.3,25100,Medium
+Hemani Gala,396609910013,GCMIT0578I,Pune,Teacher,22,942080,Hatchback,5,None,4,2,0.5,26000,High
+Yutika Khosla,105695692577,AEUEZ6390X,Chandigarh,Driver,59,1422325,Bike,9,Heart Disease,41,0,0.3,20600,Medium
+Thomas Saran,432773388700,MMUWS5460Z,Pune,Software Engineer,44,1179313,SUV,11,Diabetes,26,4,0.65,40800,High
+Udyati Narasimhan,648492413411,SULWY3654A,Chandigarh,Software Engineer,30,2002513,SUV,0,BP,12,0,0.2,10400,Low
+Aarnav Pillay,184911214527,TZPPX5057Y,Lucknow,Driver,32,1787256,SUV,7,BP,14,1,0.2,20900,Low
+Oscar Bhatnagar,215416293786,GEHFL8366D,Bangalore,Sales Executive,62,1924347,Hatchback,1,Diabetes,44,2,0.45,21400,Medium
+Niharika Bumb,477783703117,CEPBX7676M,Pune,Bank Employee,35,2187517,Hatchback,5,Diabetes,17,2,0.45,25400,Medium
+Jatin Borra,758501794161,XWYIY5871S,Lucknow,Sales Executive,42,1249744,Bike,5,Heart Disease,24,3,0.45,28900,Medium
+Yutika Sem,922933734077,JFSVB8192E,Jaipur,Software Engineer,34,541190,Sedan,1,Heart Disease,16,0,0.15,10800,Low
+Anvi Buch,761426148811,YCEYM1583A,Lucknow,Teacher,46,2174498,Sedan,12,None,28,0,0.15,21800,Low
+Ranbir Bora,846543367674,WLMQT5601F,Bangalore,Driver,63,648373,Hatchback,7,Diabetes,45,0,0.15,16800,Low
+Daksha Khosla,726868804023,NHGJP8271U,Chandigarh,Student,34,1410940,Hatchback,1,Heart Disease,16,3,0.45,24900,Medium
+Ekavir Deep,941939636104,VFUYI6552U,Pune,Software Engineer,29,2400074,Sedan,10,Heart Disease,11,3,0.6,35700,High
+Rachit Madan,356659828450,DFEYC3810X,Bangalore,Teacher,37,1996155,Bike,10,Diabetes,19,2,0.6,32200,High
+Abhimanyu Natt,320168633880,VXAFU5426G,Bangalore,Driver,47,841097,Bike,12,Heart Disease,29,3,0.6,37700,High
+Karan Palan,231215487457,DKANK8853T,Chandigarh,Bank Employee,24,1034808,Hatchback,12,Heart Disease,6,3,0.8,40100,High
+Rushil Shan,114539511851,TXTWE2159P,Delhi,Software Engineer,26,1838942,Bike,1,BP,8,2,0.45,21400,Medium
+Logan Uppal,427417924810,WFDCH8275R,Delhi,Student,58,946690,Sedan,5,Heart Disease,40,3,0.45,28900,Medium
+Hemani Merchant,362983779240,EUDJU2451L,Jaipur,Business Owner,65,1667796,SUV,2,Diabetes,47,1,0.2,15900,Low
+Qasim Jani,835211811866,FNTNO8887Y,Chandigarh,Doctor,41,1649025,Hatchback,0,BP,23,1,0.15,13300,Low
+Vidhi Bahri,620734651121,UKHXZ3110P,Lucknow,Teacher,24,1894516,Bike,11,Heart Disease,6,3,0.8,39100,High
+Chakradhar Manne,601700434380,IYQWZ8642U,Bangalore,Business Owner,34,2020191,Bike,8,Heart Disease,16,3,0.6,33700,High
+Mitesh Sodhi,681659515404,CHXLK0943D,Pune,Doctor,21,2244574,Bike,9,BP,3,0,0.5,23000,High
+Eta Shankar,913271150924,LCMIU2203O,Mumbai,Driver,48,1197311,SUV,7,BP,30,4,0.5,35000,High
+Aradhana Warrior,324363795205,DZXTD3520J,Jaipur,Software Engineer,54,304557,Hatchback,3,BP,36,0,0.25,14000,Medium
+Lavanya Mutti,649691170139,ZKLRA8673U,Jaipur,Driver,45,2066227,Hatchback,9,Diabetes,27,3,0.6,34700,High
+Akshay Chakrabarti,308031512997,YKWDH0147X,Pune,Doctor,37,1540744,Bike,0,Diabetes,19,4,0.45,27400,Medium
+Orinder Ramesh,478166476762,RNASS7613C,Lucknow,Teacher,25,934353,Sedan,3,Heart Disease,7,2,0.45,23400,Medium
+Lajita Lall,446679080334,YAIAZ5041T,Chandigarh,Bank Employee,31,1876206,Sedan,5,BP,13,2,0.45,25400,Medium
+Isha Butala,311802374975,ZBFPT8558T,Chandigarh,Driver,61,1645085,Hatchback,4,Heart Disease,43,1,0.15,17300,Low
+Omya Rajagopal,447214435615,BXETM3630X,Hyderabad,Sales Executive,51,1251093,Bike,1,BP,33,4,0.45,28400,Medium
+Jacob Kar,035484859251,BJZUH6385J,Lucknow,Business Owner,55,624084,Hatchback,5,Diabetes,37,0,0.15,14800,Low
+Idika Dasgupta,534915902365,AGRZM4680Y,Delhi,Doctor,38,1603218,Sedan,4,Diabetes,20,0,0.15,13800,Low
+Aadhya Krishna,018368962258,ERHAM0937T,Pune,Student,23,1139105,Sedan,0,Heart Disease,5,1,0.35,15700,Medium
+Yashvi Bali,189620538069,EODZX6604A,Delhi,Sales Executive,40,1421637,Sedan,5,Diabetes,22,3,0.45,28900,Medium
+Ekanta Hayre,846008130783,VEHYH9129L,Delhi,Bank Employee,46,1692334,Hatchback,3,BP,28,1,0.15,16300,Low
+Bhavna Seshadri,849380430923,QPBFV7935E,Mumbai,Driver,41,629657,Bike,4,Heart Disease,23,2,0.45,24400,Medium
+Saanvi Venkatesh,202761963462,EOHTO6965C,Jaipur,Student,57,1153013,Sedan,6,None,39,3,0.3,28100,Medium
+Bachittar Sastry,219453154108,WMMFV2173J,Mumbai,Driver,42,1422861,SUV,8,None,24,2,0.5,29000,High
+Rajata Gole,955632186850,GCAGI9919B,Jaipur,Bank Employee,50,815841,Hatchback,11,Heart Disease,32,4,0.6,40200,High
+Gaurav Bora,537367329167,AUGHY7804B,Hyderabad,Student,52,2297791,Bike,4,BP,34,3,0.45,27900,Medium
+Kashish Muni,107312051971,QWXRM9172M,Pune,Sales Executive,48,778929,Bike,7,None,30,1,0.0,18500,Low
+Zaid Lad,429573982513,PWPPL2183B,Jaipur,Bank Employee,55,2225855,Hatchback,12,None,37,0,0.15,21800,Low
+Lohit Mital,618412595245,RVZCD2652N,Chandigarh,Business Owner,52,1072524,Bike,9,Heart Disease,34,2,0.6,31200,High
+Gautam Andra,223559584773,KFFGG5704M,Pune,Student,57,979519,Sedan,10,BP,39,4,0.6,39200,High
+Rishi Sood,068698126657,EEVGP0442Z,Delhi,Bank Employee,44,489712,Bike,12,Heart Disease,26,1,0.3,27100,Medium
+Caleb Andra,065406202515,SSZHR0117R,Bangalore,Teacher,49,2200418,Sedan,5,Heart Disease,31,1,0.15,18300,Low
+Rajata Mander,305582109872,VMXJX0328F,Hyderabad,Driver,32,1289781,Bike,4,Diabetes,14,4,0.45,31400,Medium
+Devika Bora,318722270921,NAXKI8012J,Mumbai,Student,46,1118222,Hatchback,9,None,28,4,0.45,36400,Medium
+Qasim Vyas,965405915247,VBVHY7579A,Hyderabad,Software Engineer,64,2477521,Bike,5,Diabetes,46,3,0.45,28900,Medium
+Dipta Mital,214820505059,ZODXH1390B,Bangalore,Bank Employee,63,1130448,SUV,2,Heart Disease,45,4,0.5,30000,High
+Nimrat Bir,195752789793,KMUEP6773B,Chandigarh,Sales Executive,59,716494,Hatchback,6,BP,41,3,0.45,29900,Medium
+Fariq Loke,818787758138,FPYVO6396U,Bangalore,Software Engineer,30,1963158,SUV,2,BP,12,0,0.2,12400,Low
+Eta Doctor,571595778890,CZZLC3100B,Bangalore,Sales Executive,43,873761,SUV,2,None,25,4,0.35,28200,Medium
+Aashi Rajagopalan,133663745984,HGNSH8335I,Lucknow,Driver,24,966884,Hatchback,5,None,6,3,0.5,29500,High
+Chandresh Agrawal,302129777066,NWURQ4438K,Lucknow,Teacher,57,1112912,Sedan,7,Heart Disease,39,0,0.15,16800,Low
+Ekavir Sood,956354547595,LOPLT3646R,Pune,Teacher,64,980922,Bike,3,None,46,0,0.0,11000,Low
+Vihaan Lalla,074480133133,HNLPS4413C,Hyderabad,Driver,23,2314978,SUV,12,None,5,3,0.7,38900,High
+Wakeeta Swamy,557647525741,KRUZP4038U,Jaipur,Software Engineer,37,1760769,Sedan,3,BP,19,3,0.45,26900,Medium
+Lucky Prabhakar,535358062639,JEJLO6829E,Bangalore,Doctor,23,2217470,SUV,7,None,5,1,0.25,21500,Medium
+Ati Palan,122989485013,JODUK9039Q,Pune,Software Engineer,24,439090,SUV,3,None,6,2,0.55,24600,High
+Abha Bhakta,096173507324,GWUKG0377O,Mumbai,Sales Executive,39,526785,Hatchback,4,BP,21,2,0.45,24400,Medium
+Yashasvi Kuruvilla,402330428169,TKUMK0958Q,Hyderabad,Student,43,1374841,Sedan,8,BP,25,2,0.6,30200,High
+Kavya Babu,211964558589,WLYEV1250Y,Hyderabad,Software Engineer,51,1451045,Bike,7,Diabetes,33,1,0.15,20300,Low
+Fiyaz Anne,589391071953,EPZSA4713Z,Hyderabad,Doctor,26,2383218,Bike,10,None,8,0,0.15,19800,Low
+Samarth Boase,639252667173,HXBXJ4650M,Bangalore,Sales Executive,29,1177439,SUV,0,None,11,1,0.05,12100,Low
+Gaurika Dutt,322687321695,XRLVK9507D,Chandigarh,Doctor,64,2448830,Hatchback,3,None,46,2,0.3,21600,Medium
+Maanas Bassi,517424289680,ZIXJP3116S,Lucknow,Software Engineer,45,1612985,Bike,7,None,27,4,0.3,32600,Medium
+Omisha Narayanan,330215612892,IDDWH3612L,Mumbai,Bank Employee,28,685180,Hatchback,2,None,10,2,0.3,20600,Medium
+Jagat Bava,430682765740,BRFVP9431H,Hyderabad,Student,63,2400107,Bike,4,Diabetes,45,0,0.15,13800,Low
+Varsha Misra,603161089356,FODDK9229P,Chandigarh,Bank Employee,44,837366,Bike,6,Heart Disease,26,0,0.15,15800,Low
+Neel Nadig,186878693496,SXXOV1114E,Mumbai,Sales Executive,41,493546,Hatchback,6,Diabetes,23,3,0.45,29900,Medium
+Ekaja Pai,767570851815,JKBMU5745R,Pune,Sales Executive,28,1387696,Hatchback,0,None,10,2,0.3,18600,Medium
+Jackson Lal,764041486158,NXRJT7936K,Delhi,Business Owner,57,1028003,Sedan,8,Heart Disease,39,1,0.3,23100,Medium
+Anirudh Bora,030743334773,RIEQQ3025S,Jaipur,Doctor,53,1948966,Bike,7,BP,35,2,0.45,27400,Medium
+Varenya Deshmukh,179353591881,ZPYUZ9536R,Lucknow,Doctor,29,2239212,SUV,7,Heart Disease,11,0,0.2,17400,Low
+Ikbal Bhattacharyya,327197376944,YWUFF6931S,Pune,Software Engineer,26,1873407,Hatchback,0,Diabetes,8,4,0.45,27400,Medium
+Chakradhar Kumar,950230654222,ZWXHV9361Z,Lucknow,Teacher,39,957798,Sedan,12,None,21,0,0.15,21800,Low
+Ranbir Chahal,811758884111,TKTYF4260M,Pune,Doctor,21,2037674,Hatchback,8,Diabetes,3,2,0.8,32600,High
+Raagini Randhawa,247292445824,FHQVE6719Q,Mumbai,Sales Executive,23,871872,Bike,5,Diabetes,5,3,0.65,31300,High
+Barkha Jayaraman,296237619584,DSPZS2929F,Bangalore,Sales Executive,49,1560285,Bike,10,BP,31,4,0.6,39200,High
+Yash Rattan,558216206332,ZTUBR5894H,Jaipur,Teacher,31,1952631,SUV,1,BP,13,0,0.2,11400,Low
+Prisha Kannan,169434043677,SBTCK8584W,Delhi,Sales Executive,21,2269727,SUV,4,None,3,0,0.25,15000,Medium
+Onveer Bhandari,539243711822,VUCKY4743C,Delhi,Teacher,59,1204716,Hatchback,10,Diabetes,41,3,0.6,35700,High
+Sai Nayak,800545076746,KBLDV5661S,Pune,Sales Executive,24,1957963,Hatchback,6,Diabetes,6,4,0.65,35800,High
+Benjamin Goda,294712947235,PZHLD5638L,Jaipur,Software Engineer,43,859827,Hatchback,10,BP,25,4,0.6,39200,High
+Laban Gopal,061703661556,IWTTE8000M,Hyderabad,Student,45,1318588,Hatchback,4,Heart Disease,27,4,0.45,31400,Medium
+Zarna Oommen,687072731671,JSWJR1379V,Jaipur,Driver,45,2467925,Bike,2,Heart Disease,27,4,0.45,29400,Medium
+Yuvraj Dugar,382969876264,HGLOB5290F,Pune,Teacher,35,1059636,Hatchback,9,None,17,3,0.45,32900,Medium
+Bhavani Rajagopal,158567384965,YYFSV7221R,Mumbai,Teacher,42,1214877,Bike,12,None,24,2,0.45,32400,Medium
+Qadim Bhalla,941750117504,LGOXD6054J,Lucknow,Software Engineer,31,1460215,Bike,9,Heart Disease,13,1,0.3,24100,Medium
+Januja Gopal,342031839466,BAWKU2889U,Delhi,Teacher,60,648413,SUV,4,BP,42,1,0.2,17900,Low
+Jasmit Bawa,365606580825,FQCAX8524T,Pune,Doctor,65,2122820,Hatchback,12,Diabetes,47,4,0.6,41200,High
+Fiyaz Agrawal,032128301441,EKJMS5180G,Hyderabad,Sales Executive,27,972769,Bike,6,BP,9,1,0.15,19300,Low
+Turvi Ghosh,020648250460,ABVYJ3118V,Lucknow,Doctor,26,648789,Sedan,7,Heart Disease,8,4,0.45,34400,Medium
+Yoshita Krishnamurthy,759561281403,DMABZ2397C,Jaipur,Teacher,35,824489,SUV,8,Diabetes,17,1,0.35,23700,Medium
+Sathvik Khurana,479245547523,VPWVC3815P,Hyderabad,Teacher,33,395380,SUV,3,None,15,4,0.45,30400,Medium
+Wishi Narasimhan,061464275151,XPFBD0364C,Hyderabad,Doctor,29,2376257,SUV,12,None,11,1,0.2,25900,Low
+Christopher Amble,731956527679,SQDAA9372O,Pune,Driver,40,728624,Bike,11,Diabetes,22,3,0.6,36700,High
+Ishita Pall,547082458619,DDRYZ9378M,Mumbai,Driver,55,1308700,Bike,10,Diabetes,37,1,0.3,25100,Medium
+Ekbal Lad,352451972881,ZDPLZ8753H,Mumbai,Driver,41,1681111,Hatchback,12,Heart Disease,23,2,0.6,34200,High
+Victor Bava,718645296803,KBTOE6901U,Chandigarh,Software Engineer,54,2425969,Hatchback,5,BP,36,4,0.45,32400,Medium
+Vedhika Kalla,157465636471,UBPFA8313T,Chandigarh,Bank Employee,49,567750,Bike,9,Heart Disease,31,2,0.6,31200,High
+Niharika Sami,714946459497,VWGJC8125Y,Lucknow,Software Engineer,50,1157983,SUV,6,Heart Disease,32,2,0.5,27000,High
+Yasti Rout,120935434843,XRKTM0157W,Hyderabad,Sales Executive,48,784500,Sedan,3,Heart Disease,30,2,0.45,23400,Medium
+Jack Biswas,531989356619,OEMQQ4010X,Hyderabad,Software Engineer,28,964847,Sedan,5,None,10,1,0.0,16500,Low
+Lucky Jain,656122306435,AGAPJ6018Z,Chandigarh,Driver,28,767584,Hatchback,1,None,10,1,0.0,12500,Low
+Vanya Ray,628444374864,CVUHD9817W,Chandigarh,Business Owner,38,2055411,Sedan,1,Heart Disease,20,3,0.45,24900,Medium
+Triveni Wason,584718938695,CUEXO9662M,Bangalore,Bank Employee,48,1801190,Hatchback,10,None,30,2,0.45,30400,Medium
+Eta Raju,075408447236,ERTCY8633C,Chandigarh,Bank Employee,32,1614162,SUV,10,Diabetes,14,2,0.65,32800,High
+Udarsh Amble,621753344467,VHHFZ1340S,Pune,Sales Executive,35,681761,Bike,8,BP,17,2,0.6,30200,High
+Atharv Manne,218689440090,DCTVB6963E,Delhi,Teacher,65,1343355,Sedan,8,Heart Disease,47,3,0.6,33700,High
+Charita Ben,050599929167,LSBPC5590H,Lucknow,Doctor,38,2037164,Bike,0,Heart Disease,20,0,0.15,9800,Low
+Meghana Verma,974513772705,ZOLNY7203N,Pune,Teacher,31,879026,Sedan,11,BP,13,0,0.3,22600,Medium
+Leena Karnik,851641453353,YOTRC0830Y,Chandigarh,Sales Executive,56,1137826,Sedan,1,Diabetes,38,3,0.45,24900,Medium
+Girik Rana,562307487884,YHDFL0018Q,Chandigarh,Bank Employee,56,1413558,Bike,7,None,38,0,0.0,15000,Low
+Sai Sarraf,803680346782,VEPLT8059H,Lucknow,Driver,44,753480,Sedan,6,Heart Disease,26,2,0.45,26400,Medium
+Urvi Chakraborty,305298665505,ZSGWA7649H,Delhi,Business Owner,53,1145041,SUV,9,Heart Disease,35,1,0.35,24700,Medium
+Krishna Bhargava,844560073534,RVMZW6601N,Lucknow,Business Owner,37,314036,Bike,2,Diabetes,19,4,0.55,30600,High
+Brijesh Shah,871791239379,RIUUB5551Z,Pune,Student,58,1285415,SUV,2,Diabetes,40,3,0.5,26500,High
+Ranveer Zachariah,834721098343,ICIMX6064O,Hyderabad,Bank Employee,63,1853730,SUV,7,None,45,4,0.35,33200,Medium
+Falguni Atwal,722971174555,HPJBN3204M,Pune,Software Engineer,43,1547430,SUV,11,BP,25,3,0.65,37300,High
+David Rattan,687953951019,ZQOGY7030Z,Mumbai,Business Owner,22,1247095,Hatchback,6,BP,4,0,0.35,18200,Medium
+Gagan Sahota,388339004558,TMAUG0213A,Hyderabad,Teacher,36,2409957,Bike,6,Diabetes,18,0,0.15,15800,Low
+Guneet Kala,485447616531,JCKSZ5523Q,Bangalore,Software Engineer,23,1407466,Hatchback,2,Heart Disease,5,3,0.65,28300,High
+Lajita Badal,063114387540,AGYLW0653E,Hyderabad,Sales Executive,41,490323,SUV,12,Diabetes,23,0,0.35,24200,Medium
+Unni Ray,799100107009,JPJOY1687I,Mumbai,Driver,51,2278807,Hatchback,6,None,33,4,0.3,31600,Medium
+Baljiwan Mitra,225718684155,HUXZM8420F,Delhi,Student,54,1171200,Sedan,6,Heart Disease,36,1,0.15,19300,Low
+Akshay Ravel,018887049503,AUKIQ7904N,Lucknow,Business Owner,53,597469,Sedan,6,BP,35,4,0.45,33400,Medium
+Lekha Parsa,619889629357,CFRLO6875E,Jaipur,Sales Executive,58,664804,SUV,5,Diabetes,40,4,0.5,33000,High
+Mason Dyal,035378192762,JPMDJ7357B,Jaipur,Driver,47,368788,Bike,9,Heart Disease,29,1,0.4,25300,Medium
+Lavanya Singh,871693658497,AUUZX2346C,Mumbai,Software Engineer,50,1764412,Sedan,2,BP,32,2,0.45,22400,Medium
+Adya Sarma,286248406186,MIXLM3612N,Lucknow,Student,52,1304060,Sedan,11,Heart Disease,34,1,0.3,26100,Medium
+Chanakya Wagle,735135318125,SUTHM7196E,Mumbai,Doctor,48,2024676,Bike,1,Heart Disease,30,0,0.15,10800,Low
+Champak Bobal,678500931374,PSNDX5558Z,Mumbai,Software Engineer,40,2081736,Hatchback,3,None,22,0,0.0,11000,Low
+Irya Grover,822154696255,APORY0862T,Mumbai,Bank Employee,26,1855684,Sedan,11,Diabetes,8,4,0.6,40200,High
+Christopher Memon,416543559448,VDJMH7839X,Lucknow,Software Engineer,59,2345153,Bike,2,Diabetes,41,0,0.15,11800,Low
+Henry Batta,200855135955,MSNRH4993G,Hyderabad,Software Engineer,32,2151340,Hatchback,10,None,14,0,0.15,19800,Low
+Dominic Sarkar,028114460641,KMCIB1895O,Lucknow,Business Owner,29,1490688,SUV,6,Heart Disease,11,0,0.2,16400,Low
+Balvan Gandhi,140337474138,JOPOS4580I,Delhi,Sales Executive,21,1561033,Hatchback,9,Diabetes,3,1,0.5,26500,High
+Yachana Pant,947470837312,JKUCT6173N,Delhi,Teacher,65,1232258,SUV,5,None,47,2,0.35,24200,Medium
+Vasana Gour,022732163516,MPHLZ9919J,Bangalore,Business Owner,54,1247110,SUV,9,None,36,3,0.5,33500,High
+Kiaan Sule,442641615702,NDEUZ1924G,Jaipur,Driver,65,1180517,SUV,7,None,47,0,0.05,15600,Low
+Shivani Chhabra,820095793587,UPXOY6647W,Delhi,Doctor,50,1104228,SUV,11,BP,32,1,0.35,26700,Medium
+Anjali Issac,006350079940,XKUEV4176R,Hyderabad,Software Engineer,53,1511758,SUV,7,BP,35,1,0.2,20900,Low
+Gayathri Chanda,900884180044,UHZHC7499L,Lucknow,Bank Employee,61,1244759,Sedan,9,BP,43,3,0.6,34700,High
+Falan Naidu,183408030848,SHIVO0954R,Pune,Teacher,57,814625,Sedan,3,Diabetes,39,1,0.15,16300,Low
+Mohini Mistry,112368813155,MRIXK3392G,Delhi,Driver,65,415403,Bike,2,BP,47,1,0.15,15300,Low
+Aachal Bala,655032971632,ICBVA3438W,Hyderabad,Business Owner,23,1437005,SUV,6,Diabetes,5,1,0.4,22300,Medium
+Unnati Sur,005570914656,SBPMR5166U,Mumbai,Doctor,53,1361185,Hatchback,8,BP,35,2,0.6,30200,High
+Megha More,654731121152,RVYRY3703P,Bangalore,Teacher,57,1887539,Bike,4,BP,39,1,0.15,17300,Low
+Upkaar Amble,087671324061,EVVAN3617Q,Jaipur,Driver,29,2096975,SUV,8,Heart Disease,11,4,0.65,37800,High
+Vaishnavi Nath,497291409824,LPKPM1041W,Lucknow,Teacher,34,1717265,Bike,6,Diabetes,16,3,0.45,29900,Medium
+Henry Pal,548662581908,MBQZH2030Y,Hyderabad,Driver,58,2217699,Hatchback,7,Heart Disease,40,2,0.45,27400,Medium
+Aishani Parmar,658346398064,WZHHL7335H,Lucknow,Teacher,52,1012171,Bike,10,BP,34,4,0.6,39200,High
+Harinakshi Setty,226940139677,NEPRU1306J,Mumbai,Business Owner,60,860396,SUV,1,Heart Disease,42,0,0.2,11400,Low
+Om Oak,300251192525,PPOPW1565A,Delhi,Business Owner,24,475403,SUV,5,BP,6,1,0.4,21300,Medium
+Nilima Mahajan,636929528685,GFXWM2658D,Delhi,Software Engineer,55,464063,SUV,12,Diabetes,37,0,0.35,24200,Medium
+Maanav Sachar,104546233906,AZUMD5721R,Lucknow,Teacher,36,1657168,SUV,4,None,18,1,0.05,16100,Low
+Ojas Deo,647088792105,SOWCT9947N,Chandigarh,Software Engineer,34,1087583,Sedan,1,Heart Disease,16,1,0.15,14300,Low
+Chaitanya Bhargava,767037907726,JDZDS7120F,Jaipur,Teacher,54,541431,Sedan,2,Diabetes,36,2,0.45,22400,Medium
+Ishanvi Sunder,499073706895,TOVTL9457Y,Lucknow,Student,35,873775,Bike,0,BP,17,1,0.15,13300,Low
+Daksh Choudhary,535894605154,HEZAA2567E,Lucknow,Business Owner,45,2120957,Sedan,3,None,27,0,0.0,11000,Low
+Pranit Verma,152074759867,LGRKO2539Z,Delhi,Sales Executive,31,320725,Hatchback,6,None,13,4,0.4,32800,Medium
+Chatresh Thakur,046634936220,WDDVT6855F,Delhi,Bank Employee,64,2422937,Sedan,7,Heart Disease,46,1,0.15,20300,Low
+Tarak Nagi,040156919608,AOFEO7152S,Pune,Software Engineer,65,1791954,Sedan,1,BP,47,3,0.45,24900,Medium
+Daksh Anand,284903064836,NPNHN5222J,Chandigarh,Sales Executive,30,2131448,Bike,6,Heart Disease,12,1,0.15,19300,Low
+Hritik Bakshi,929835699448,CEEDE8684L,Bangalore,Sales Executive,27,471790,Hatchback,9,BP,9,3,0.6,34700,High
+Brinda Din,981564026167,RQMOU9838H,Chandigarh,Sales Executive,31,1369066,SUV,8,Heart Disease,13,4,0.65,37800,High
+Watika Salvi,690148055259,OLMZS7627D,Mumbai,Driver,25,1593621,Sedan,2,BP,7,4,0.45,29400,Medium
+Henry Naidu,531676551255,JJGCD0367O,Lucknow,Software Engineer,48,1798417,Hatchback,1,BP,30,0,0.15,10800,Low
+Nakul Iyengar,191011104879,RWLWR4227Q,Chandigarh,Doctor,24,2028228,Hatchback,8,None,6,2,0.65,30800,High
+Gopal Shenoy,928738984256,PBAFY7013P,Pune,Business Owner,29,1603040,SUV,5,Heart Disease,11,1,0.2,18900,Low
+Azaan Chopra,004654861311,IRJZZ5024T,Mumbai,Doctor,45,1078727,Sedan,0,BP,27,0,0.15,9800,Low
+Damyanti Walla,790564262655,HCNUW3352N,Hyderabad,Student,61,678843,Hatchback,1,Heart Disease,43,0,0.15,10800,Low
+Owen Batra,161061933674,NCRPN8007H,Hyderabad,Student,23,1230803,Sedan,12,Heart Disease,5,2,0.8,36600,High
+Bahadurjit Rout,447665599228,RKFAN6701P,Delhi,Bank Employee,39,1232750,SUV,9,None,21,3,0.5,33500,High
+Ayushman Doshi,810463887905,CJJWR7313G,Delhi,Driver,44,294698,Bike,0,None,26,0,0.1,9200,Low
+Pranav Sen,334225937047,WMCUD6948T,Mumbai,Driver,65,2349250,Bike,10,Heart Disease,47,2,0.6,32200,High
+Zinal Vyas,540634113919,WSJEH2663H,Pune,Bank Employee,28,1189888,Sedan,6,Heart Disease,10,1,0.15,19300,Low
+Libni Nair,849502813609,WJBFZ0499D,Pune,Teacher,50,1724186,Bike,5,None,32,4,0.3,30600,Medium
+Raksha Dass,772453258608,HAFNB1902H,Delhi,Sales Executive,22,511754,SUV,4,Diabetes,4,0,0.4,16800,Medium
+Omkaar Sidhu,230779853434,IQDJH1206W,Pune,Bank Employee,62,1620264,Hatchback,10,Heart Disease,44,4,0.6,39200,High
+Eta More,179732681524,GGDGA6598G,Mumbai,Teacher,39,1391857,Bike,5,Diabetes,21,0,0.15,14800,Low
+Zaitra Dara,965509976607,TSELY2335H,Delhi,Business Owner,35,1938741,SUV,5,None,17,0,0.05,13600,Low
+Shravya Srinivas,419905299940,UHUZI0722Y,Jaipur,Doctor,26,1675675,Hatchback,8,BP,8,4,0.6,37200,High
+Aadi Raj,660565835003,OHFFE0613L,Bangalore,Student,50,772827,Sedan,3,Diabetes,32,2,0.45,23400,Medium
+Yashodhara Dhingra,362036957588,ZMEEN6523K,Lucknow,Sales Executive,25,1231734,SUV,1,BP,7,0,0.2,11400,Low
+Sudiksha Gupta,410855628515,DNZQA7570N,Lucknow,Doctor,34,1199318,SUV,8,Heart Disease,16,3,0.65,34300,High
+Raksha Desai,449505316357,SXBRK4433I,Jaipur,Student,40,1523014,Bike,4,Diabetes,22,3,0.45,27900,Medium
+Xalak Grover,377684942251,EINJJ4965X,Hyderabad,Business Owner,34,1313496,Hatchback,5,BP,16,3,0.45,28900,Medium
+Abhimanyu Prashad,315491328047,PKYAE3806U,Bangalore,Doctor,33,2163276,SUV,7,Diabetes,15,1,0.2,20900,Low
+Chaitaly Lanka,680377040577,ITVLY1181E,Delhi,Student,64,636307,Hatchback,11,BP,46,4,0.6,40200,High
+Peter Ravel,421082552927,UAIBI7034Y,Jaipur,Software Engineer,64,1239093,Sedan,6,Heart Disease,46,4,0.45,33400,Medium
+Triya Varughese,488254583895,CGOSY7988I,Hyderabad,Student,22,760121,Bike,10,Heart Disease,4,4,0.8,41600,High
+Charles Maharaj,536846137820,WWMDK0495H,Jaipur,Student,33,973677,Hatchback,6,Diabetes,15,3,0.45,29900,Medium
+Rehaan Mane,894561335405,EZKOV6393F,Chandigarh,Software Engineer,42,1470568,Sedan,8,Heart Disease,24,0,0.3,19600,Medium
+Ayush Ghose,317383319222,WKYFG0638N,Jaipur,Driver,58,1236197,Bike,1,None,40,4,0.3,26600,Medium
+Odika Srivastava,210239789965,IYNTJ4701Z,Hyderabad,Doctor,60,1526966,SUV,6,BP,42,4,0.5,34000,High
+Gaurangi Murty,479999475059,HEDFY3877P,Pune,Bank Employee,63,678301,Sedan,5,Heart Disease,45,1,0.15,18300,Low
+Tarak Pau,268651589456,BTTBF4719E,Delhi,Software Engineer,44,1418084,Hatchback,6,Diabetes,26,2,0.45,26400,Medium
+Harrison Shetty,863691390594,XIANZ9387D,Jaipur,Business Owner,53,1886862,SUV,6,None,35,3,0.35,28700,Medium
+Siddharth De,318700884287,RSLMT3961F,Chandigarh,Software Engineer,57,1607557,Sedan,10,BP,39,1,0.3,25100,Medium
+Ganga Ranganathan,027737126231,AQMGO4686X,Hyderabad,Business Owner,21,281514,Hatchback,6,None,3,3,0.6,31700,High
+Samuel Hegde,546875574466,NWWYQ5941Y,Mumbai,Software Engineer,21,1282531,SUV,3,BP,3,0,0.4,15800,Medium
+Ridhi Shukla,364403374339,OBIPQ9509Y,Delhi,Bank Employee,44,1572818,Hatchback,7,None,26,0,0.0,15000,Low
+Qasim Srinivas,773179876409,TFQKU4392F,Pune,Bank Employee,55,1504867,Bike,1,Diabetes,37,1,0.15,14300,Low
+Faras Murty,104528817074,GKGBK9253Q,Chandigarh,Doctor,50,440931,Bike,8,BP,32,2,0.6,30200,High
+Vivaan Balay,945872825651,ABTJC2064C,Jaipur,Sales Executive,48,1528714,Bike,8,Heart Disease,30,3,0.6,33700,High
+Nirja Yohannan,151885802045,BJSXO3393W,Bangalore,Student,63,2301177,Bike,3,Diabetes,45,3,0.45,26900,Medium
+Dhruv Dada,227527176972,FOYON1913F,Mumbai,Bank Employee,26,684048,Hatchback,7,None,8,3,0.3,29100,Medium
+Megha Sane,653863698296,CZMMX5544X,Bangalore,Student,22,1919827,Bike,4,BP,4,4,0.65,33800,High
+Sneha Kota,968864045896,IJDZO2910D,Jaipur,Teacher,64,748044,Hatchback,9,BP,46,0,0.3,20600,Medium
+Ayush Handa,546504679285,UULPE5470E,Jaipur,Software Engineer,60,1194095,Sedan,3,Heart Disease,42,4,0.45,30400,Medium
+Krishna Boase,973962870362,LRJFL5247Z,Jaipur,Bank Employee,27,714777,Hatchback,11,None,9,2,0.45,31400,Medium
+Shivansh Sinha,637858283498,EAHXH9472P,Lucknow,Bank Employee,61,618537,SUV,12,BP,43,0,0.35,24200,Medium
+Ekapad Chahal,036020061533,COZLF4803P,Hyderabad,Student,33,290193,Hatchback,9,BP,15,4,0.7,39400,High
+Advay Ahuja,540563175988,QJUVD3954E,Jaipur,Sales Executive,21,822473,Bike,1,BP,3,2,0.65,23800,High
+Kashish Minhas,444218485818,HIRKJ8347N,Jaipur,Sales Executive,57,422887,Hatchback,11,BP,39,3,0.6,36700,High
+Adweta Sekhon,343245238634,UKGCC2564Q,Jaipur,Sales Executive,45,1681252,Bike,10,BP,27,2,0.6,32200,High
+Raagini Murty,781619283291,EGHSL9332Y,Chandigarh,Driver,56,1886985,Hatchback,7,Heart Disease,38,3,0.45,30900,Medium
+Darsh Kaul,681616303336,ZMFWG1018E,Pune,Software Engineer,37,1651135,Sedan,3,BP,19,2,0.45,23400,Medium
+Nicholas Trivedi,542220868560,NLYUM2601G,Jaipur,Bank Employee,54,433619,Sedan,3,BP,36,1,0.15,16300,Low
+Isaiah Khurana,015941401435,FJPFP3063Z,Delhi,Student,52,1478392,Bike,1,None,34,2,0.3,19600,Medium
+Jackson Gola,418003680516,AMZBF8421B,Chandigarh,Sales Executive,53,910549,Hatchback,2,Diabetes,35,1,0.15,15300,Low
+Nirja Pau,529811582039,CADCU8098T,Lucknow,Bank Employee,43,794114,SUV,2,Heart Disease,25,2,0.5,23000,High
+Vyanjana Hora,898597253804,DNSCW6950P,Hyderabad,Student,23,1272229,Hatchback,11,Heart Disease,5,4,0.8,42600,High
+Balendra Jani,345035112483,LVDRA8709O,Jaipur,Software Engineer,64,547568,Bike,5,Diabetes,46,0,0.15,14800,Low
+Faraj Talwar,483473519559,UXLBQ7159R,Pune,Driver,41,928878,SUV,6,Heart Disease,23,1,0.2,19900,Low
+Watika Bhat,174414725848,PMLTK8814B,Chandigarh,Software Engineer,52,1219822,Sedan,9,Heart Disease,34,3,0.6,34700,High
+Ekani Kothari,387519060626,LNSGZ4278I,Pune,Software Engineer,64,1026041,SUV,11,None,46,2,0.5,32000,High
+Brinda Mitra,222958544497,QZRNK4013I,Chandigarh,Driver,38,1000197,Sedan,8,Heart Disease,20,4,0.6,37200,High
+Hiral Rama,425430301861,RQCWB3042U,Bangalore,Business Owner,41,1634533,Bike,3,BP,23,0,0.15,12800,Low
+Nachiket Kadakia,204298927550,AUEKK0501T,Lucknow,Teacher,56,1469573,Sedan,10,BP,38,4,0.6,39200,High
+Tanveer Mody,283018063880,EUIZI5975A,Chandigarh,Teacher,32,1931792,Bike,12,Heart Disease,14,0,0.3,23600,Medium
+Pahal Gole,117995981739,AUFEM4219J,Hyderabad,Sales Executive,26,1491553,Sedan,8,Heart Disease,8,4,0.6,37200,High
+Aadi Som,995523650878,YQQQR5037Y,Hyderabad,Bank Employee,49,858260,Hatchback,5,None,31,3,0.3,27100,Medium
+Ekavir Mannan,586884988180,RRNUZ9975L,Delhi,Teacher,49,2008072,Bike,5,Heart Disease,31,2,0.45,25400,Medium
+Vrishti Mane,577869091511,IMQFV6414Q,Mumbai,Sales Executive,33,1603239,Sedan,11,Diabetes,15,1,0.3,26100,Medium
+Indrajit Walia,508489219250,EFBCT2677G,Jaipur,Driver,33,950775,Hatchback,10,Diabetes,15,3,0.6,35700,High
+Chatura Sethi,851286716169,AZEXD9496L,Jaipur,Business Owner,26,1515427,Hatchback,4,Diabetes,8,0,0.15,13800,Low
+Aishani Nayar,031385309411,AMYQY5338J,Chandigarh,Bank Employee,21,2301325,Hatchback,7,Heart Disease,3,4,0.65,36800,High
+Nachiket Lala,272725760985,GRYWF7283Y,Pune,Bank Employee,64,1329962,Bike,11,None,46,3,0.45,34900,Medium
+Rajeshri Tiwari,938093535892,QUQOW6824K,Bangalore,Driver,64,2439575,Bike,0,Diabetes,46,0,0.15,9800,Low
+Jeet Halder,464607194299,LATRX8444J,Pune,Sales Executive,44,1869839,SUV,6,None,26,3,0.35,28700,Medium
+Aarush Anne,524362882344,AKTMI6102I,Mumbai,Software Engineer,22,458343,Bike,3,None,4,3,0.5,27500,High
+Chameli Sehgal,399914545064,YOBJV0143S,Lucknow,Sales Executive,64,1716506,Bike,7,BP,46,2,0.45,27400,Medium
+Daniel Joshi,162352985936,VVYBZ7656R,Pune,Driver,50,1810668,Bike,10,BP,32,0,0.3,21600,Medium
+Ria Bhandari,457205863972,TWLIF3172C,Delhi,Bank Employee,26,2211520,Sedan,12,Diabetes,8,4,0.6,41200,High
+Balhaar Butala,580515189201,NKMWG0706C,Lucknow,Doctor,22,1865461,Sedan,0,BP,4,4,0.65,29800,High
+Bhavya Parsa,442567662534,DEBYC2317J,Lucknow,Student,64,1310824,Sedan,0,None,46,1,0.0,11500,Low
+Barkha Korpal,097524794559,JHMNW7052G,Hyderabad,Teacher,44,1256247,Bike,7,Heart Disease,26,2,0.45,27400,Medium
+Yug Yogi,883062564815,DFCVK9706F,Chandigarh,Teacher,53,1143622,SUV,9,BP,35,0,0.35,21200,Medium
+Teerth Bal,001653399951,EDMIM0960W,Delhi,Sales Executive,39,2128284,Bike,4,BP,21,3,0.45,27900,Medium
+Liam Sachdev,057212798078,QQKBL3191Y,Mumbai,Software Engineer,27,1158641,Hatchback,4,Heart Disease,9,1,0.15,17300,Low
+Gopal Rau,121664917694,SCMFA3918I,Jaipur,Software Engineer,56,306763,Hatchback,2,BP,38,0,0.25,13000,Medium
+Samuel Brahmbhatt,910468933746,DEQKW5664J,Chandigarh,Student,62,904714,Bike,10,BP,44,3,0.6,35700,High
+Isha Amble,461762551720,JXRYI4725L,Jaipur,Software Engineer,43,335943,Hatchback,11,BP,25,2,0.7,34400,High
+Chatresh Desai,717170672477,UYVNM7299Z,Hyderabad,Driver,38,2221668,SUV,7,Diabetes,20,0,0.2,17400,Low
+Upma Thaman,452660710144,AAZHB0250Z,Bangalore,Sales Executive,54,322461,Bike,7,Heart Disease,36,1,0.25,21500,Medium
+Rayaan Koshy,190774780915,USYIH0609L,Hyderabad,Student,43,1952376,Bike,2,Heart Disease,25,4,0.45,29400,Medium
+Dhriti Bhakta,992560516292,KGTUF6103Z,Bangalore,Driver,54,416459,Bike,4,Diabetes,36,4,0.45,31400,Medium
+Vasatika Hayre,027550819947,DQWFK7716U,Mumbai,Software Engineer,32,2010501,Bike,10,Heart Disease,14,0,0.3,21600,Medium
+Yochana Som,176319594687,YXKWP2075F,Bangalore,Bank Employee,46,1164653,Bike,8,None,28,3,0.45,31900,Medium
+Logan Bahl,112168157083,RTSOR1659X,Hyderabad,Teacher,52,2157430,Hatchback,3,Diabetes,34,2,0.45,23400,Medium
+Gunbir Pal,470853132435,UWRVG9143U,Jaipur,Business Owner,49,1322860,Sedan,8,None,31,2,0.45,28400,Medium
+Baljiwan Kurian,601269166777,XCJNS7140K,Lucknow,Bank Employee,54,395080,Bike,9,None,36,0,0.25,20000,Medium
+Triya Kohli,793827212074,YVPOS3913K,Pune,Business Owner,46,851046,Hatchback,12,None,28,0,0.15,21800,Low
+Gaurika Kohli,871487715251,WOIWK1164I,Bangalore,Software Engineer,45,1227230,Sedan,1,Heart Disease,27,0,0.15,10800,Low
+Geetika Saxena,724733431776,KVEJB2705P,Jaipur,Doctor,49,1870602,Sedan,5,Heart Disease,31,4,0.45,32400,Medium
+Yashica Soni,401656144923,TONPF3097I,Delhi,Sales Executive,65,2429820,Bike,0,None,47,3,0.3,22100,Medium
+Faras Bakshi,717097277467,CAKHI2241Z,Lucknow,Teacher,38,1865326,Bike,1,BP,20,3,0.45,24900,Medium
+Irya Kaur,828885453651,JOISE5534W,Hyderabad,Sales Executive,52,939954,Sedan,7,Heart Disease,34,4,0.45,34400,Medium
+Falguni Sule,361383575709,LRAEW8854H,Lucknow,Doctor,65,975030,SUV,3,Heart Disease,47,2,0.5,24000,High
+Zinal Magar,474691103722,RPQDM5587O,Hyderabad,Bank Employee,59,811006,Hatchback,11,BP,41,4,0.6,40200,High
+Jack Sahni,348077406712,KUNFM7569J,Bangalore,Business Owner,27,365990,Bike,9,Diabetes,9,3,0.7,35900,High
+Janaki Sani,468025605383,VACRJ0432B,Bangalore,Doctor,51,591303,Sedan,3,Diabetes,33,0,0.15,12800,Low
+Zinal Dass,199256630378,RLYHR5424Y,Lucknow,Doctor,28,301129,SUV,7,Heart Disease,10,0,0.3,18600,Medium
+Maya Bhandari,278291704203,RWVHB2609N,Delhi,Business Owner,61,1896155,Sedan,8,Heart Disease,43,4,0.6,37200,High
+Oeshi Bahri,858498895108,ULLGM8185Z,Lucknow,Bank Employee,43,1210082,SUV,5,Heart Disease,25,3,0.5,29500,High
+Balendra Bora,384206127931,SPYTI1207X,Hyderabad,Bank Employee,42,2336011,SUV,4,None,24,3,0.35,26700,Medium
+Keya Chokshi,338639214829,SRFKJ1554O,Delhi,Driver,23,2444367,SUV,6,BP,5,3,0.7,32900,High
+Pranav Samra,974904531657,KJAPZ3008Z,Lucknow,Teacher,52,928680,Bike,4,Diabetes,34,4,0.45,31400,Medium
+Bahadurjit Rai,327918153345,FZLKE3022U,Hyderabad,Business Owner,32,274059,Sedan,2,BP,14,0,0.25,13000,Medium
+Aishani Shroff,011574565494,HQYQP3851Y,Pune,Driver,45,383339,Hatchback,12,None,27,3,0.55,37100,High
+Warinder Deo,101356287970,RBPRV6246K,Jaipur,Sales Executive,21,459563,SUV,6,Diabetes,3,2,0.7,29400,High
+Sachi Sastry,510317118125,VOXKG7038N,Mumbai,Bank Employee,29,1741914,Sedan,3,BP,11,0,0.15,12800,Low
+Ishaan Pandey,418861623968,YAWLJ1989Y,Lucknow,Bank Employee,65,1559754,Hatchback,6,BP,47,2,0.45,26400,Medium
+Chaman Aggarwal,519037940075,GOVJJ9244B,Chandigarh,Driver,32,652218,SUV,7,None,14,0,0.05,15600,Low
+Deepa Rao,205868988905,VVRDN0809E,Bangalore,Business Owner,26,2021670,SUV,12,Diabetes,8,2,0.65,34800,High
+Bhanumati Bedi,913252882372,LYQYZ5827T,Jaipur,Teacher,47,1906684,Hatchback,9,Diabetes,29,3,0.6,34700,High
+Chandresh Soman,390667776419,HEMMS1587Z,Mumbai,Teacher,47,445613,SUV,7,Heart Disease,29,4,0.5,35000,High
+Warhi Chaudhari,765571437130,QAQDL3114K,Lucknow,Driver,59,1749926,Hatchback,0,BP,41,4,0.45,27400,Medium
+Wahab Chaudhary,894138448794,RWKPG4683J,Chandigarh,Bank Employee,55,1779067,Hatchback,12,None,37,2,0.45,32400,Medium
+Pranit Krish,476393543033,LWPQE4764M,Jaipur,Doctor,34,2302595,SUV,12,BP,16,1,0.35,27700,Medium
+Pranit Sem,668696150180,BHXGH6720R,Chandigarh,Software Engineer,56,898878,Hatchback,9,Heart Disease,38,3,0.6,34700,High
+Eesha Lala,119674753895,VQDVP3830B,Bangalore,Sales Executive,44,1766147,Sedan,5,BP,26,3,0.45,28900,Medium
+Vritti Nagar,181203042581,ZKHNX1184U,Hyderabad,Driver,24,1286781,Hatchback,11,Heart Disease,6,0,0.5,25000,High
+Tanvi Thakur,165907114913,RDXWR6641E,Pune,Sales Executive,37,1018157,Sedan,9,Diabetes,19,3,0.6,34700,High
+Vaishnavi Barad,336778301150,JNFPO7877V,Lucknow,Student,47,2024823,Hatchback,1,Diabetes,29,0,0.15,10800,Low
+Qabil Zachariah,070851821934,NKVRR2021W,Delhi,Software Engineer,49,1625892,SUV,11,None,31,4,0.5,39000,High
+Yoshita Dewan,571877903189,CQCPD7851X,Jaipur,Business Owner,34,394859,Bike,4,None,16,2,0.4,23800,Medium
+Dominic Garg,803440345830,EQQIU4248H,Chandigarh,Driver,56,912062,SUV,12,Heart Disease,38,4,0.65,41800,High
+Qushi Jain,701442585601,WUEEA5704H,Pune,Teacher,25,2270976,Bike,10,Diabetes,7,0,0.3,21600,Medium
+Brijesh Biswas,521052790384,WNSLR8796B,Lucknow,Business Owner,59,926830,Bike,9,Heart Disease,41,2,0.6,31200,High
+Chaitanya Bansal,707451869446,LYASO6164G,Chandigarh,Teacher,53,941438,Hatchback,1,BP,35,0,0.15,10800,Low
+Vivaan Rajan,109255684511,YQZOP1676I,Hyderabad,Software Engineer,57,1801793,Sedan,3,Diabetes,39,0,0.15,12800,Low
+Gavin Date,586815179445,THSXY7902I,Delhi,Teacher,28,591276,Hatchback,6,Diabetes,10,4,0.45,33400,Medium
+Ryan Kala,620336627560,TCSIU6198N,Pune,Software Engineer,58,755071,Bike,1,Diabetes,40,2,0.45,21400,Medium
+Riya Thaman,535867890305,CSFJV8479M,Bangalore,Student,26,485865,Sedan,10,BP,8,1,0.3,25100,Medium
+Tamanna Parmar,732456707582,ANOPL2435A,Lucknow,Driver,22,610004,Hatchback,7,Heart Disease,4,2,0.65,29800,High
+Lohit Bhakta,114616825712,GXYAN0839C,Lucknow,Business Owner,52,1844734,SUV,10,Diabetes,34,3,0.65,36300,High
+Samarth Sengupta,916446768832,UJJNL3099W,Bangalore,Sales Executive,56,1143512,Hatchback,6,BP,38,2,0.45,26400,Medium
+Azad Mand,041976636523,MGEJY3374S,Chandigarh,Software Engineer,62,1395428,SUV,0,Heart Disease,44,2,0.5,21000,High
+Omya Bhalla,376128995343,MFDXU3581V,Chandigarh,Student,65,491735,SUV,2,None,47,1,0.05,14100,Low
+Lekha Kakar,229129399564,QYIAX6026J,Lucknow,Student,33,1813400,Bike,9,Heart Disease,15,2,0.6,31200,High
+Vasudha Gulati,364459691218,TGTIO3348Q,Mumbai,Software Engineer,22,2226803,Bike,1,BP,4,0,0.35,13200,Medium
+Amrita Keer,262391256010,BJBCZ1094V,Jaipur,Software Engineer,31,2063348,Hatchback,4,None,13,1,0.0,15500,Low
+Eta Grewal,984726695819,JZVYN8455J,Pune,Driver,36,1013453,SUV,2,None,18,3,0.35,24700,Medium
+Dhriti Palla,109244835521,DDWSD3078V,Delhi,Driver,65,2133482,SUV,10,None,47,3,0.5,34500,High
+Upkaar More,565722469406,AITTP5334H,Jaipur,Teacher,40,1161339,Bike,11,None,22,0,0.15,20800,Low
+Parth Gara,633116782200,QSEBQ1360G,Jaipur,Business Owner,59,2050906,Bike,7,Diabetes,41,4,0.45,34400,Medium
+Jhalak Sampath,153115014204,ZYZKA0987E,Delhi,Doctor,42,1670715,Hatchback,10,BP,24,1,0.3,25100,Medium
+Ridhi Deshpande,248315285952,VEMSC2055B,Lucknow,Software Engineer,48,489615,Hatchback,10,None,30,1,0.15,23300,Low
+Xavier Patil,341085139072,RSZUJ1580B,Lucknow,Doctor,48,397739,Hatchback,11,Diabetes,30,1,0.4,27300,Medium
+Dayita Mohan,684402983392,LSUZZ4408H,Hyderabad,Software Engineer,57,781182,Hatchback,12,BP,39,3,0.6,37700,High
+Bakhshi Brahmbhatt,653312311824,XKLTZ9466W,Hyderabad,Student,60,2338904,SUV,12,Heart Disease,42,4,0.65,41800,High
+Jackson Shankar,702749269751,RQVDW2810V,Pune,Teacher,28,1666982,Bike,10,None,10,1,0.15,23300,Low
+Rudra Dugal,319107673446,JZAVX3570Z,Pune,Software Engineer,46,496534,Bike,8,BP,28,1,0.3,23100,Medium
+Naksh Varughese,189726075048,FPZDX9152U,Chandigarh,Doctor,55,1219986,Bike,0,None,37,0,0.0,8000,Low
+Harish Tella,184199160514,JAQRZ8446W,Pune,Business Owner,46,358249,Bike,6,Diabetes,28,4,0.55,34600,High
+Upadhriti Panchal,136220842757,HDXAD5331Z,Hyderabad,Business Owner,41,933217,Sedan,2,Heart Disease,23,2,0.45,22400,Medium
+Dakshesh Dhar,143244465156,ATTHO9560U,Jaipur,Student,53,743975,SUV,11,Diabetes,35,2,0.65,33800,High
+Samar Mallick,884985672520,ZXIRU0524U,Jaipur,Sales Executive,60,1265189,Sedan,0,Diabetes,42,0,0.15,9800,Low
+Jagdish Dutt,166636681587,WWVUI1038L,Mumbai,Business Owner,44,1421130,Hatchback,12,Heart Disease,26,3,0.6,37700,High
+Yatin Bail,001543775457,YXOFW6723X,Hyderabad,Business Owner,52,1372703,Hatchback,11,Diabetes,34,4,0.6,40200,High
+Anjali Bora,335269812246,KFLEQ7189B,Hyderabad,Software Engineer,52,471675,Hatchback,11,Heart Disease,34,0,0.3,22600,Medium
+Qabil Pradhan,588481750376,FSPHY1316U,Bangalore,Student,28,410076,SUV,1,Heart Disease,10,1,0.2,14900,Low
+Eesha Srinivas,011577994533,UBKUS2730T,Bangalore,Software Engineer,45,1252315,Sedan,1,Heart Disease,27,0,0.15,10800,Low
+Charvi Ratta,258904418366,MACUP8603K,Lucknow,Teacher,55,1957883,Bike,5,Diabetes,37,2,0.45,25400,Medium
+Oni Lad,345082610429,BFIVK9209N,Bangalore,Sales Executive,31,486150,Sedan,7,Diabetes,13,3,0.45,30900,Medium
+Pushti Agarwal,906706940164,GFJLH2649C,Delhi,Doctor,26,1200497,Sedan,11,None,8,1,0.15,24300,Low
+Brijesh Shroff,656940616420,KCFES8019C,Jaipur,Student,51,1105684,Hatchback,6,None,33,3,0.3,28100,Medium
+Raksha Bhatt,264347207701,DLLBW6256T,Pune,Teacher,45,1895516,SUV,4,None,27,0,0.05,12600,Low
+Pranit Saxena,933202807802,CFTEE8413R,Pune,Driver,45,1511867,Sedan,5,None,27,4,0.3,30600,Medium
+Chavvi Nagi,685768567324,POOQK3933J,Hyderabad,Teacher,27,1238671,Hatchback,1,BP,9,1,0.15,14300,Low
+Janya Bhandari,639723513334,XJMSP1925X,Lucknow,Student,54,783986,Hatchback,7,Diabetes,36,0,0.15,16800,Low
+Gayathri Muni,632969888494,CBEIT0005U,Chandigarh,Driver,24,886113,Sedan,1,Diabetes,6,0,0.35,13200,Medium
+Balhaar Yadav,474471548135,MLVFW6684K,Chandigarh,Student,33,461289,Sedan,8,Diabetes,15,1,0.3,23100,Medium
+Madhav Samra,774170193645,EVECN7921E,Chandigarh,Bank Employee,28,788944,Hatchback,12,Diabetes,10,1,0.3,27100,Medium
+Keya Nanda,449583264979,TBKSF4167P,Bangalore,Business Owner,51,1914433,Sedan,12,BP,33,1,0.3,27100,Medium
+Nitara Dara,492384625100,PTXNZ2773B,Chandigarh,Software Engineer,55,1948249,Hatchback,9,None,37,0,0.15,18800,Low
+Varenya Rastogi,621600226598,EPGOP4494Z,Jaipur,Bank Employee,47,2058975,Hatchback,8,Heart Disease,29,1,0.3,23100,Medium
+Harrison Rau,340937613585,VAKII2840R,Bangalore,Business Owner,36,858764,SUV,1,None,18,0,0.05,9600,Low
+Ria Chowdhury,429280594074,EPTXR2230I,Lucknow,Software Engineer,23,1364103,Hatchback,11,BP,5,0,0.5,25000,High
+Bhavya Sandhu,977388621969,YHDHJ6352F,Bangalore,Doctor,26,2400888,SUV,8,BP,8,0,0.35,20200,Medium
+Samarth Bahl,258021229273,PRHSO8413R,Chandigarh,Driver,46,2127500,Hatchback,4,Heart Disease,28,1,0.15,17300,Low
+Aadi Hegde,052257087573,TPHPH7474S,Hyderabad,Bank Employee,42,2074755,Sedan,6,Diabetes,24,1,0.15,19300,Low
+Jagat Shukla,537673812471,COOZZ9630A,Pune,Doctor,45,2343774,Sedan,6,Heart Disease,27,4,0.45,33400,Medium
+Pratyush Chatterjee,246696546813,HGYKJ7047P,Mumbai,Sales Executive,41,1255392,Sedan,11,None,23,0,0.15,20800,Low
+Gauri Salvi,673320596605,BLCJY0025B,Jaipur,Student,49,1809637,Bike,2,Heart Disease,31,2,0.45,22400,Medium
+Owen Mittal,125108931257,EGJMI1518X,Pune,Student,50,1609142,SUV,2,Heart Disease,32,0,0.2,12400,Low
+Indira Chandra,880316733694,CBYXW3693L,Hyderabad,Student,52,2202068,Sedan,2,BP,34,4,0.45,29400,Medium
+Devika Verma,216492303590,QQTEJ1537Q,Lucknow,Driver,30,1161445,Hatchback,4,None,12,1,0.0,15500,Low
+Saumya Chacko,636725743140,TZCOB5197X,Delhi,Bank Employee,47,1873053,Sedan,8,Heart Disease,29,2,0.6,30200,High
+Harsh Chaudhary,042573314117,POMZR4172X,Lucknow,Teacher,31,643844,SUV,0,None,13,1,0.05,12100,Low
+Anika Lanka,149993089017,CCJBR2491P,Jaipur,Business Owner,55,2467397,Hatchback,1,BP,37,2,0.45,21400,Medium
+Aarini Raju,401747897545,EEXFL1936Z,Bangalore,Student,63,1248493,Bike,11,BP,45,2,0.6,33200,High
+Deepa Lanka,658884036334,EOGCI8561E,Bangalore,Driver,54,905470,Bike,3,BP,36,2,0.45,23400,Medium
+Simon Warrior,263892308841,AYGSU9880P,Lucknow,Doctor,55,623635,Sedan,0,BP,37,3,0.45,23900,Medium
+Dev Chad,746636124105,RWZRY8105R,Delhi,Software Engineer,56,745866,Hatchback,10,None,38,4,0.45,37400,Medium
+Devika Sabharwal,183004266028,DGUHQ8956E,Pune,Teacher,36,877387,Hatchback,6,Heart Disease,18,2,0.45,26400,Medium
+Hardik Sehgal,613985103778,EYCCB3196M,Lucknow,Doctor,49,435389,Hatchback,9,None,31,4,0.45,36400,Medium
+Harini Chander,703147983950,AOSWG5604J,Lucknow,Software Engineer,34,1903661,Hatchback,1,Diabetes,16,1,0.15,14300,Low
+Quincy Bala,421011381757,HPCXO3114B,Lucknow,Doctor,44,1978075,Hatchback,10,BP,26,0,0.3,21600,Medium
+Yashawini Swaminathan,303735298563,KHCWS6705X,Delhi,Teacher,47,983986,Hatchback,3,Diabetes,29,3,0.45,26900,Medium
+Harita Shukla,106224628021,OSRYS7549G,Lucknow,Software Engineer,40,2122728,Bike,4,None,22,0,0.0,12000,Low
+Aradhana Mann,928417696730,YCFPJ2910B,Bangalore,Software Engineer,37,1453187,Bike,10,None,19,2,0.45,30400,Medium
+Vasudha Tailor,585373914047,ABDAT8092I,Hyderabad,Driver,47,687882,SUV,3,Diabetes,29,1,0.2,16900,Low
+Daksha Atwal,033932280840,TFMAT8646T,Pune,Business Owner,28,1404400,Sedan,1,None,10,1,0.0,12500,Low
+Gavin Patla,768411015748,JMVCU2004T,Lucknow,Bank Employee,36,840007,Hatchback,8,BP,18,3,0.6,33700,High
+Indrajit Desai,670820689188,USEPX2209G,Lucknow,Student,22,2067994,Hatchback,4,None,4,3,0.5,28500,High
+Kamala Kapoor,288329191978,CJYFZ1654D,Hyderabad,Teacher,59,2466928,Bike,6,Diabetes,41,4,0.45,33400,Medium
+Nilima Guha,612942337242,CUEKB3752Y,Delhi,Bank Employee,59,2150987,Bike,6,Heart Disease,41,0,0.15,15800,Low
+Nathaniel Toor,824481058425,QXCFI7828Q,Pune,Bank Employee,57,1391192,Hatchback,0,Heart Disease,39,2,0.45,20400,Medium
+Idika Kapadia,807169238934,RBZWI7259K,Mumbai,Bank Employee,58,1229833,Bike,5,None,40,3,0.3,27100,Medium
+Ranveer Barad,938410913735,DDVFE5078A,Pune,Bank Employee,39,1726121,Sedan,2,None,21,2,0.3,20600,Medium
+Jai Bera,000189858587,FEWPD9931I,Hyderabad,Doctor,33,922091,Bike,2,BP,15,2,0.45,22400,Medium
+Wazir Morar,289314729186,HDTEL8891W,Pune,Student,37,954353,Sedan,4,Heart Disease,19,4,0.45,31400,Medium
+Urmi Hayre,796029669501,THIRG7215F,Chandigarh,Bank Employee,33,1023507,Sedan,3,Heart Disease,15,3,0.45,26900,Medium
+Advay Varkey,641664131650,ZBKFJ8980E,Pune,Student,36,1748019,Sedan,9,Diabetes,18,2,0.6,31200,High
+Maya Hora,556985681560,PFMLI0004Q,Jaipur,Doctor,61,2162726,Hatchback,11,BP,43,2,0.6,33200,High
+Chanchal Ganesh,528392949761,HQIVC7854V,Pune,Bank Employee,21,1823192,Bike,12,Diabetes,3,2,0.8,36600,High
+Zansi Nagi,249554322918,PWOUK2129X,Jaipur,Driver,65,879934,Bike,6,Diabetes,47,2,0.45,26400,Medium
+Sudiksha Dua,745235322910,VWLJL3145R,Lucknow,Sales Executive,64,2129360,Sedan,6,BP,46,0,0.15,15800,Low
+Dipta Choudhury,016534624429,LKFSP5101Q,Bangalore,Student,38,731715,Sedan,9,BP,20,0,0.3,20600,Medium
+Yashawini Dua,000219660593,LQPZD2548Q,Hyderabad,Teacher,24,337949,Bike,0,BP,6,3,0.75,27500,High
+Zaitra Ram,418199030804,UOIQR4581W,Lucknow,Business Owner,58,1925227,Sedan,6,BP,40,1,0.15,19300,Low
+Samesh Goyal,740424428716,XOPQK9282P,Lucknow,Driver,52,2005881,Sedan,9,Heart Disease,34,3,0.6,34700,High
+Siya Ram,298192255917,KKIOS8453V,Hyderabad,Driver,42,1945662,Hatchback,2,BP,24,0,0.15,11800,Low
+Aarini Mangat,393199015819,ZROON6438O,Mumbai,Student,48,2007301,SUV,1,Diabetes,30,0,0.2,11400,Low
+Oeshi Trivedi,446288580004,SOYCG2463E,Lucknow,Driver,65,1604044,SUV,9,Heart Disease,47,0,0.35,21200,Medium
+Akshay Varty,956723842804,SHLUW7096E,Pune,Software Engineer,47,782629,Bike,5,None,29,1,0.0,16500,Low
+Inaya Prabhu,655394146998,XCYWL3607S,Chandigarh,Student,33,2209882,Hatchback,11,Heart Disease,15,1,0.3,26100,Medium
+Amrita Babu,521753366297,DKWZR4383I,Bangalore,Bank Employee,65,2198781,Bike,0,Diabetes,47,0,0.15,9800,Low
+Ridhi Warrior,970907378747,QKOPL4241V,Pune,Bank Employee,65,2330898,Sedan,8,BP,47,4,0.6,37200,High
+Shravya Sodhi,792259141044,IPUBG2689Z,Pune,Student,65,1610455,Sedan,7,None,47,2,0.3,25600,Medium
+Nicholas Khare,165906014200,ZALWL8942I,Hyderabad,Driver,47,1971452,Sedan,3,BP,29,3,0.45,26900,Medium
+Tamanna Chaudhuri,812971371284,GBYDS9792D,Delhi,Student,27,1637811,SUV,6,None,9,1,0.05,18100,Low
+Ronith Bumb,546293788096,PAOVA6092X,Pune,Doctor,64,329669,Sedan,11,BP,46,3,0.7,37900,High
+Darpan Dass,822852892185,DOJAX9882C,Pune,Sales Executive,39,253586,Sedan,12,BP,21,1,0.4,28300,Medium
+Teerth Chand,129009348071,YCJHX9708W,Lucknow,Bank Employee,63,2385104,Sedan,10,BP,45,4,0.6,39200,High
+Girindra Deshpande,733949964009,UYTFU6501B,Lucknow,Driver,21,1639073,Sedan,4,Heart Disease,3,1,0.35,19700,Medium
+Aradhana Rana,889830724474,UCXTK6850R,Mumbai,Sales Executive,49,1117515,SUV,12,None,31,3,0.5,36500,High
+Vedhika Sura,718388330957,IXFDC7438I,Mumbai,Student,65,1371261,Bike,4,Diabetes,47,4,0.45,31400,Medium
+Patrick Raj,634670185370,ZEHTZ0845F,Hyderabad,Bank Employee,61,2482925,Bike,8,BP,43,4,0.6,37200,High
+Om Reddy,243264653127,OUWKX4728D,Jaipur,Sales Executive,35,1525328,Sedan,10,None,17,1,0.15,23300,Low
+Abhiram Srivastava,204839944803,ZPOYW1589W,Lucknow,Software Engineer,27,2137878,Bike,3,BP,9,1,0.15,16300,Low
+Tanveer Ravi,630059602940,MRJZT4270X,Chandigarh,Sales Executive,22,536592,Sedan,10,Diabetes,4,2,0.8,34600,High
+Ethan Buch,213117827061,GQVDC8354F,Mumbai,Bank Employee,48,1216575,Bike,5,BP,30,3,0.45,28900,Medium
+Zaitra Srivastava,738983981887,EHYEQ4945S,Bangalore,Driver,44,1990294,SUV,9,None,26,1,0.2,22900,Low
+Isaiah Dhaliwal,645541069603,QXETD9831I,Chandigarh,Bank Employee,34,1478673,Sedan,6,Heart Disease,16,3,0.45,29900,Medium
+Prisha Rattan,939409080040,NKZYW0331Z,Bangalore,Teacher,47,2004257,Bike,12,None,29,3,0.45,35900,Medium
+Aarna Nayak,663547648025,OEBKF6725N,Delhi,Doctor,36,1588558,Hatchback,5,None,18,1,0.0,16500,Low
+Keya Garg,950729898112,FRSGO7901I,Lucknow,Driver,37,642899,Hatchback,4,Diabetes,19,1,0.15,17300,Low
+Netra Parmer,777239946424,WGUVY8075F,Jaipur,Software Engineer,51,726916,SUV,1,Heart Disease,33,2,0.5,22000,High
+Garima Vora,159172011963,GDWCD1375K,Pune,Sales Executive,23,2405602,SUV,4,None,5,3,0.55,29100,High
+Ekanta Garde,979174411086,BQUIN3896Q,Bangalore,Teacher,44,670870,Bike,0,Diabetes,26,2,0.45,20400,Medium
+Radha Sampath,744868400837,QNMJZ3322B,Hyderabad,Sales Executive,35,2054824,SUV,7,Diabetes,17,1,0.2,20900,Low
+Upasna Lad,984077130199,TARXD9535P,Bangalore,Bank Employee,22,1737884,Bike,4,BP,4,2,0.65,26800,High
+Aarush Prabhakar,376094872216,SWCWO9388G,Mumbai,Sales Executive,64,1953740,Hatchback,1,Diabetes,46,0,0.15,10800,Low
+Wyatt Bhandari,347126778127,HGXUB6887Z,Lucknow,Business Owner,62,253440,Hatchback,4,Diabetes,44,1,0.25,18500,Medium
+Shravya Vohra,149457615480,ZAHYC1701J,Hyderabad,Bank Employee,38,1108091,Hatchback,8,BP,20,3,0.6,33700,High
+Umang Raj,254657424764,RHTIM4039N,Delhi,Sales Executive,31,1061782,Sedan,5,Diabetes,13,3,0.45,28900,Medium
+Chaman Jayaraman,086846405777,YDSXT3107R,Jaipur,Sales Executive,45,574808,Sedan,6,BP,27,3,0.45,29900,Medium
+Janya Sidhu,009890278100,VLRUX8236A,Mumbai,Software Engineer,38,1483681,Hatchback,8,Diabetes,20,1,0.3,23100,Medium
+Sachi Manne,197141517841,XUWEC4889A,Hyderabad,Business Owner,61,1905746,Bike,2,None,43,3,0.3,24100,Medium
+Ikbal Ghosh,363938563556,EPTXD4757D,Hyderabad,Sales Executive,56,412906,Sedan,9,Diabetes,38,0,0.3,20600,Medium
+Caleb Gour,990278989304,VAPSK9788Z,Jaipur,Software Engineer,28,2081731,SUV,12,Diabetes,10,2,0.65,34800,High
+Aadi Contractor,398796507668,GDTKJ9328H,Jaipur,Software Engineer,63,1417658,Hatchback,2,Heart Disease,45,4,0.45,29400,Medium
+Tejas Vaidya,260037399003,LLEVK9352V,Chandigarh,Driver,51,2259905,Hatchback,5,None,33,0,0.0,13000,Low
+Yuvraj Rajagopal,904690243423,BJDNA2915R,Delhi,Bank Employee,33,2485439,Bike,6,BP,15,1,0.15,19300,Low
+Tarak Bhakta,733083456646,TRVUQ5282E,Delhi,Teacher,36,1646477,Hatchback,4,BP,18,3,0.45,27900,Medium
+Advik Kuruvilla,439504425376,JNUTJ7320V,Mumbai,Student,53,893829,SUV,8,Diabetes,35,1,0.35,23700,Medium
+Yashasvi Sekhon,806890575372,UUAKV8262O,Pune,Business Owner,51,1726345,SUV,9,None,33,2,0.5,30000,High
+Xavier Baria,275926814868,ZBTCZ5572E,Jaipur,Sales Executive,52,1422627,SUV,5,Heart Disease,34,1,0.2,18900,Low
+Vivaan Kota,286531965066,DACGH7829M,Hyderabad,Student,34,2350510,Hatchback,2,None,16,2,0.3,20600,Medium
+Christopher Hora,256816823377,VPNLO2710M,Bangalore,Student,46,914757,Hatchback,10,Diabetes,28,1,0.3,25100,Medium
+Anusha Chokshi,101098571703,FHBWF4359O,Bangalore,Bank Employee,43,1320502,Sedan,10,BP,25,3,0.6,35700,High
+Anmol Mandal,866951439630,YEHKM1675F,Bangalore,Bank Employee,52,675474,Sedan,7,Diabetes,34,3,0.45,30900,Medium
+Edhitha Pingle,869803822515,SEIRY1205F,Chandigarh,Business Owner,61,804258,SUV,11,None,43,3,0.5,35500,High
+Arunima Dewan,309144086314,VFHDL2771R,Hyderabad,Software Engineer,23,1678288,Sedan,9,BP,5,0,0.5,23000,High
+Krishna Raman,741583442823,XOPYY7394F,Bangalore,Sales Executive,43,312659,Sedan,2,Diabetes,25,4,0.55,30600,High
+Lila Chatterjee,381095229970,GLLJY0562L,Lucknow,Software Engineer,29,1127225,Bike,4,Diabetes,11,0,0.15,13800,Low
+Utkarsh Dar,140892890386,SSSIB2823N,Lucknow,Software Engineer,22,1927424,Bike,2,BP,4,2,0.65,24800,High
+Balendra Hayre,191290266605,ENAVV8117G,Chandigarh,Doctor,51,1751745,Bike,12,Heart Disease,33,0,0.3,23600,Medium
+Chatresh Dalal,905530714712,GNLCZ5969W,Jaipur,Business Owner,21,829631,Bike,4,Diabetes,3,4,0.65,33800,High
+Dalaja Krishnamurthy,124892168390,NAQJR7323K,Jaipur,Business Owner,54,2362042,Bike,12,Diabetes,36,1,0.3,27100,Medium
+Luke Bandi,108641612808,MIFJL0093K,Pune,Software Engineer,48,2082907,Sedan,11,Diabetes,30,0,0.3,22600,Medium
+Akshay Rattan,241756384414,XNVGX2062K,Chandigarh,Driver,37,2145998,SUV,4,Diabetes,19,3,0.5,28500,High
+Anirudh Konda,240605959679,LRRZM1756T,Mumbai,Student,44,750554,Sedan,1,Heart Disease,26,3,0.45,24900,Medium
+Anthony Subramanian,774928269220,UIIIX3685X,Lucknow,Bank Employee,34,1473808,Sedan,3,BP,16,4,0.45,30400,Medium
+Reva Prabhu,372145191359,XUKZX3243N,Pune,Teacher,58,1194644,Sedan,7,Heart Disease,40,0,0.15,16800,Low
+Amruta Mallick,127069890206,LQIHE7940Z,Chandigarh,Student,53,398470,Sedan,1,None,35,0,0.1,10200,Low
+Qabil Amble,107391369986,XIDGL5072O,Lucknow,Driver,49,2100414,SUV,5,Diabetes,31,2,0.5,26000,High
+Finn Maharaj,731981224915,EPWAZ8591N,Pune,Teacher,49,564881,Bike,12,Diabetes,31,0,0.3,23600,Medium
+Chandresh Puri,810946132234,OPBQW1506I,Chandigarh,Student,50,980654,Bike,12,BP,32,0,0.3,23600,Medium
+Osha Soman,804449066420,CBQZA3963K,Pune,Bank Employee,52,1461460,Bike,12,None,34,3,0.45,35900,Medium
+Tanish Radhakrishnan,816514367122,XZRAV3134L,Hyderabad,Bank Employee,63,1519848,SUV,3,Heart Disease,45,1,0.2,16900,Low
+Isaiah Lata,243580358040,MYOBM1652W,Bangalore,Business Owner,36,932604,Hatchback,12,Heart Disease,18,2,0.6,34200,High
+Ayushman Gupta,654724084422,CQQIM5799R,Chandigarh,Software Engineer,22,2063920,Sedan,1,BP,4,0,0.35,13200,Medium
+Zaitra Vala,229593885486,JSZQN4900M,Jaipur,Sales Executive,24,1997754,Bike,8,Heart Disease,6,2,0.8,32600,High
+Advaith Dayal,854020503035,JNPXS5901U,Bangalore,Bank Employee,58,628334,SUV,4,None,40,2,0.35,23200,Medium
+Sai Bakshi,034792423312,ZHQZP9525Q,Jaipur,Driver,59,2322336,Bike,1,None,41,4,0.3,26600,Medium
+Kavya Chakrabarti,596456831296,XIZBY6148Z,Mumbai,Business Owner,24,785636,Sedan,12,BP,6,3,0.8,40100,High
+Hemani Toor,577759398762,ZCQGA9504P,Chandigarh,Driver,21,1571253,Sedan,12,Diabetes,3,2,0.8,36600,High
+Nicholas Karnik,346109807136,IPSPS8987H,Bangalore,Sales Executive,28,1995304,Bike,6,Heart Disease,10,4,0.45,33400,Medium
+Ikbal Murty,285555326552,JUCVZ9157G,Mumbai,Teacher,51,550637,Bike,8,BP,33,0,0.3,19600,Medium
+Chavvi Shankar,455565435973,CJCNR4397I,Jaipur,Student,36,424649,Sedan,7,None,18,0,0.0,15000,Low
+Lakshmi Goyal,319318049307,AODKM4909S,Chandigarh,Doctor,54,429215,Hatchback,9,BP,36,1,0.3,24100,Medium
+Ekta Kade,606885840212,SOFNX2306N,Hyderabad,Software Engineer,38,1321517,Sedan,10,None,20,1,0.15,23300,Low
+Henry Dayal,665542850355,DZOKU2820S,Mumbai,Software Engineer,44,2419947,SUV,0,BP,26,3,0.5,24500,High
+Amruta Mitter,961985921428,EQVKD5850G,Hyderabad,Sales Executive,56,1205023,Bike,3,BP,38,1,0.15,16300,Low
+Harinakshi Garg,907456631596,FESLK8553P,Hyderabad,Sales Executive,23,732165,Sedan,12,Heart Disease,5,0,0.5,26000,High
+Ati Devan,638079779946,EQFZO7508L,Jaipur,Doctor,37,1114255,SUV,11,Diabetes,19,1,0.35,26700,Medium
+Avi Kannan,444258713948,DOPZJ1597V,Chandigarh,Software Engineer,40,2134641,Bike,7,BP,22,3,0.45,30900,Medium
+Orinder Sood,166975311454,YHMPT0396U,Pune,Business Owner,57,421763,Sedan,10,None,39,2,0.45,30400,Medium
+Zaitra Toor,803970417493,UUSPJ9304K,Delhi,Business Owner,42,1994409,Sedan,1,Diabetes,24,4,0.45,28400,Medium
+Ishwar Aggarwal,332341627904,CFBHX1483Y,Lucknow,Driver,59,311949,SUV,10,Diabetes,41,4,0.75,41000,High
+Chandani Barad,827781599488,FCJSD2754Z,Bangalore,Sales Executive,42,488873,Bike,6,BP,24,1,0.15,19300,Low
+Prisha Pau,638078862503,LSCCU3654W,Mumbai,Sales Executive,22,999235,Sedan,2,None,4,0,0.2,12400,Low
+Frederick Issac,659398345140,JYNOL2011Z,Mumbai,Software Engineer,31,656833,Bike,3,None,13,1,0.0,14500,Low
+Abdul Chhabra,459159519097,FRFQF8961O,Mumbai,Sales Executive,22,1057004,Hatchback,8,Diabetes,4,2,0.8,32600,High
+Yatan Rajan,751546153613,GSAJW5414D,Hyderabad,Driver,39,982818,Sedan,9,BP,21,4,0.6,38200,High
+Hemal Mannan,116807990443,AKVDG3868K,Chandigarh,Bank Employee,29,1235986,Hatchback,3,BP,11,1,0.15,16300,Low
+Tanvi Dani,782545249231,PFNYI9497U,Bangalore,Teacher,28,1165381,Hatchback,4,BP,10,1,0.15,17300,Low
+Suhani Sarkar,094538246238,SCBLT3315C,Delhi,Sales Executive,57,2246876,SUV,4,Heart Disease,39,2,0.5,25000,High
+Azaan Sama,259753447462,MUBUN7284X,Chandigarh,Teacher,42,453727,Sedan,6,Diabetes,24,4,0.45,33400,Medium
+Dalaja Balakrishnan,135776532093,CLKDI1874L,Pune,Software Engineer,51,1179710,SUV,10,None,33,4,0.5,38000,High
+Gaurangi Shukla,343213959988,MVFHC4275V,Delhi,Sales Executive,48,1111009,Hatchback,7,Heart Disease,30,2,0.45,27400,Medium
+Ekani Pradhan,411655134247,YWTXJ8054F,Jaipur,Student,56,1154126,Hatchback,8,BP,38,4,0.6,37200,High
+Ekaraj Vig,833858644512,JZREA2464G,Chandigarh,Software Engineer,57,1158212,SUV,7,Heart Disease,39,2,0.5,28000,High
+Chakrika Swaminathan,179600903088,KKGMR9761X,Jaipur,Bank Employee,47,626171,Bike,5,Diabetes,29,0,0.15,14800,Low
+Ucchal Ravi,365886622635,ZQZFJ0970D,Jaipur,Teacher,60,754163,Bike,6,Heart Disease,42,0,0.15,15800,Low
+Faraj Rama,200907001236,FXBHX8037C,Jaipur,Doctor,41,1529929,Sedan,7,None,23,0,0.0,15000,Low
+Ethan Kothari,600412073109,YHOIZ2587V,Lucknow,Teacher,54,1372665,Sedan,5,Diabetes,36,2,0.45,25400,Medium
+Krisha Doshi,786779366331,PJZEC6713H,Hyderabad,Bank Employee,25,2221806,Sedan,4,BP,7,1,0.15,17300,Low
+Chanchal Karnik,202602284138,ZVWCJ7395E,Pune,Sales Executive,44,2197249,Bike,8,Diabetes,26,0,0.3,19600,Medium
+Banjeet Ghose,199991167059,JIWZQ9366A,Chandigarh,Business Owner,57,2310980,Hatchback,2,None,39,2,0.3,20600,Medium
+Mekhala Deshpande,868138017989,KCMOG7772W,Lucknow,Driver,56,1559341,SUV,5,Diabetes,38,0,0.2,15400,Low
+Theodore Sarraf,852966947537,LTWGC2185K,Mumbai,Driver,57,1260417,SUV,5,Diabetes,39,4,0.5,33000,High
+Hemani Sane,866006783471,GTIGN4248R,Pune,Business Owner,46,690907,Bike,4,None,28,3,0.3,26100,Medium
+Sudiksha Vohra,106849328926,WWOSG5655D,Lucknow,Doctor,50,2340707,Bike,7,Heart Disease,32,0,0.15,16800,Low
+Aarini Date,341171344733,MUJHX0897P,Chandigarh,Business Owner,32,815211,Sedan,9,None,14,3,0.45,32900,Medium
+Geetika Chaudhary,709290987393,MZTYH9771D,Lucknow,Bank Employee,58,794402,Bike,2,Diabetes,40,0,0.15,11800,Low
+Gabriel Kothari,461340586504,SYKQB0199Y,Hyderabad,Bank Employee,31,1648237,Sedan,7,Heart Disease,13,3,0.45,30900,Medium
+Unni Mannan,925987826476,XHWBD6980R,Delhi,Doctor,41,1735855,SUV,8,Heart Disease,23,3,0.65,34300,High
+Warinder Babu,214082470247,CRMAJ4631U,Delhi,Software Engineer,22,268355,Hatchback,11,Heart Disease,4,0,0.6,26200,High
+Madhavi Sagar,725064467150,YSNAN9312C,Bangalore,Driver,35,1250896,Hatchback,9,Diabetes,17,4,0.6,38200,High
+Bishakha Sharma,797831073396,GLADR9054B,Chandigarh,Doctor,50,680007,SUV,0,Diabetes,32,1,0.2,13900,Low
+Rushil Dhillon,415645369548,NAJSP0780S,Delhi,Business Owner,41,2467032,Sedan,0,None,23,4,0.3,25600,Medium
+Adya Kota,834012789891,VXCCP3557U,Chandigarh,Doctor,58,1377015,Sedan,4,Heart Disease,40,2,0.45,24400,Medium
+Watika Chaudry,729862656064,DXDUY7298P,Pune,Driver,50,1939609,Hatchback,9,Heart Disease,32,4,0.6,38200,High
+Divya Dass,942420571563,EBVJI1265T,Jaipur,Bank Employee,45,1760548,Sedan,4,None,27,4,0.3,29600,Medium
+Gaurangi Chokshi,039369346408,AFNJT3393Y,Hyderabad,Software Engineer,48,1267553,Hatchback,2,None,30,3,0.3,24100,Medium
+Ethan Merchant,589648023326,PSIQA2944J,Pune,Software Engineer,34,289906,Bike,7,None,16,0,0.1,16200,Low
+Lekha Lall,568510949081,VUGHM3112V,Pune,Doctor,55,924299,Bike,2,None,37,3,0.3,24100,Medium
+Damyanti Varty,371590375820,IIJRO6970K,Bangalore,Doctor,31,2352640,Bike,5,BP,13,0,0.15,14800,Low
+Isaiah Shukla,506744966057,CDNQX8499X,Jaipur,Software Engineer,22,1618365,Hatchback,6,Heart Disease,4,1,0.35,21700,Medium
+Rachit Koshy,793330948857,WIIMP9559L,Hyderabad,Doctor,64,1011020,SUV,4,Diabetes,46,1,0.2,17900,Low
+Vaishnavi Kulkarni,841737270480,IQIWP1688F,Lucknow,Bank Employee,37,1483097,SUV,11,Heart Disease,19,2,0.65,33800,High
+Kavya Dhaliwal,924887278913,JBWWY1333T,Jaipur,Business Owner,40,1739709,Sedan,0,None,22,2,0.3,18600,Medium
+Gaurangi Bhardwaj,957942730575,GCVAW6775U,Mumbai,Software Engineer,60,1797151,Sedan,1,Heart Disease,42,2,0.45,21400,Medium
+Bahadurjit Dhawan,717954872956,EHVQU2113U,Bangalore,Teacher,63,589677,Sedan,3,Diabetes,45,1,0.15,16300,Low
+Jagvi Contractor,100438573130,BOGIS3092P,Hyderabad,Bank Employee,33,1844495,Bike,6,Heart Disease,15,4,0.45,33400,Medium
+Yagnesh Madan,941421601597,QSYZN0433W,Mumbai,Bank Employee,22,1196840,SUV,10,Heart Disease,4,0,0.55,24600,High
+Varenya Kohli,593961417068,BWEGI0216J,Delhi,Student,59,2298304,Sedan,4,Heart Disease,41,0,0.15,13800,Low
+Yuvraj Suri,882303876919,GPSXM5627Q,Lucknow,Business Owner,54,1900015,Bike,0,None,36,1,0.0,11500,Low
+Nakul Kala,959289614333,CAYDI7919K,Pune,Doctor,23,2308681,Bike,12,Diabetes,5,1,0.5,29500,High
+Yamini Dara,404083681931,EWSHI2320W,Delhi,Teacher,46,1001495,Sedan,5,None,28,1,0.0,16500,Low
+Anusha Kalita,089685028631,ZBFEX0796D,Bangalore,Doctor,24,1329052,SUV,7,Heart Disease,6,2,0.7,30400,High
+Ikbal Narayan,727760645085,LJWFR8673D,Pune,Teacher,32,866692,SUV,10,Diabetes,14,4,0.65,39800,High
+Gautami Kashyap,591745616936,HXQIT9794W,Lucknow,Student,37,1495098,Bike,5,Heart Disease,19,1,0.15,18300,Low
+Lajita Mani,750961039782,TEUAM7171R,Mumbai,Doctor,55,621657,SUV,8,Heart Disease,37,4,0.65,37800,High
+Siddharth Kapoor,729833174700,QXSDB2633L,Delhi,Teacher,64,1438889,Sedan,3,None,46,1,0.0,14500,Low
+Abdul Bala,787792349712,QIFYT5093L,Delhi,Bank Employee,64,2288202,Sedan,11,Heart Disease,46,1,0.3,26100,Medium
+Zayyan Chaudry,155876203475,TXCAD2621U,Hyderabad,Sales Executive,39,458503,Hatchback,4,Heart Disease,21,4,0.45,31400,Medium
+Bina Issac,008356853991,VQCZS4928M,Lucknow,Doctor,34,1464014,Hatchback,4,Diabetes,16,3,0.45,27900,Medium
+Faqid Borra,333556958686,WVTHO8794E,Lucknow,Business Owner,55,2210654,Bike,8,Heart Disease,37,1,0.3,23100,Medium
+Lopa Nigam,734832980759,RSMXY0648F,Bangalore,Sales Executive,26,2044342,Sedan,10,None,8,2,0.45,30400,Medium
+Kalpit Mann,040683690906,NMYZQ7779U,Jaipur,Software Engineer,53,817938,Sedan,5,BP,35,0,0.15,14800,Low
+Vedant Pingle,946109514976,MWSEN5890U,Pune,Software Engineer,65,1521338,Sedan,6,Heart Disease,47,2,0.45,26400,Medium
+Saanvi Murty,215961536873,WTSHL0469H,Pune,Bank Employee,36,375221,Bike,2,Diabetes,18,2,0.55,23600,High
+Ishwar Naik,386428720821,JJHTD6474F,Lucknow,Software Engineer,43,2421152,Sedan,11,Heart Disease,25,4,0.6,40200,High
+Omya Anand,737129905002,HYAKY5525M,Delhi,Bank Employee,58,1721065,Hatchback,3,Heart Disease,40,4,0.45,30400,Medium
+Akshay Sarraf,421191649969,PQWOX7312P,Chandigarh,Driver,25,1288682,SUV,3,Heart Disease,7,0,0.2,13400,Low
+Jackson Sachar,484844925476,VTQCJ6850M,Lucknow,Software Engineer,43,2396344,SUV,11,Heart Disease,25,4,0.65,40800,High
+Ekavir Narayan,625227672975,WBLZV0885A,Jaipur,Teacher,62,431643,Hatchback,5,Heart Disease,44,1,0.15,18300,Low
+Bishakha Majumdar,811328226477,MXNPN4047F,Jaipur,Business Owner,39,625948,Hatchback,0,None,21,1,0.0,11500,Low
+Warda Doctor,417811696213,GGVLK7739I,Chandigarh,Software Engineer,59,809620,Sedan,10,Heart Disease,41,0,0.3,21600,Medium
+Tanmayi Acharya,140958922066,KDMOO4135U,Pune,Software Engineer,59,263141,Sedan,8,None,41,1,0.25,22500,Medium
+Sudiksha Shenoy,861482136682,FBMAH3305S,Bangalore,Software Engineer,26,2078463,Sedan,9,BP,8,4,0.6,38200,High
+Rachit Master,312351063289,VTTQB6272Q,Mumbai,Driver,61,2418639,Hatchback,9,Heart Disease,43,0,0.3,20600,Medium
+Xavier Edwin,187454537255,UKNWV7299B,Jaipur,Bank Employee,43,1224787,Hatchback,2,Heart Disease,25,2,0.45,22400,Medium
+Abha Choudhury,539358610927,MWGIO8206G,Mumbai,Sales Executive,30,1111259,Sedan,3,Heart Disease,12,0,0.15,12800,Low
+Tanmayi Aurora,718947481715,FOJYC8978S,Hyderabad,Software Engineer,31,1580667,Bike,3,Diabetes,13,0,0.15,12800,Low
+Kashvi Lala,153527861199,VSESJ1516Y,Chandigarh,Teacher,25,1305111,Hatchback,5,Diabetes,7,3,0.45,28900,Medium
+Omkaar Sibal,944043543218,QGOYR9606B,Delhi,Doctor,51,1680492,SUV,8,None,33,3,0.5,32500,High
+Edhitha Bansal,300699830197,ZCOLJ7974K,Mumbai,Bank Employee,21,1769883,SUV,6,None,3,0,0.25,17000,Medium
+Abeer Dani,199278581513,SBTDZ0013V,Jaipur,Software Engineer,58,2040761,Bike,3,BP,40,0,0.15,12800,Low
+Xiti Sampath,741369085689,MAOYU1561R,Lucknow,Driver,27,714663,Sedan,7,None,9,4,0.3,32600,Medium
+Jagvi Mistry,956472957478,AOVJQ0463R,Hyderabad,Driver,51,322239,Hatchback,0,Heart Disease,33,2,0.55,21600,High
+Hitesh Dugar,214365114929,IIYCF3948K,Lucknow,Business Owner,41,2154092,Bike,12,BP,23,4,0.6,41200,High
+Oscar Das,728740778414,QIGJT9537Y,Pune,Teacher,40,2293479,Sedan,4,Heart Disease,22,2,0.45,24400,Medium
+Edhitha Sarraf,090134400066,JJVED5831Q,Bangalore,Software Engineer,55,434141,SUV,8,BP,37,2,0.65,30800,High
+Hiral Anne,044460093128,PAGKZ1185X,Jaipur,Sales Executive,25,349984,Sedan,11,BP,7,1,0.4,27300,Medium
+Ethan Dua,450803342509,KWXKN6826Z,Lucknow,Business Owner,41,2427801,Hatchback,11,BP,23,2,0.6,33200,High
+Indali Basu,152947416649,UFUHA4643V,Jaipur,Software Engineer,65,1828066,Hatchback,3,None,47,3,0.3,25100,Medium
+Niharika Om,331379536836,KOWVT9596O,Mumbai,Software Engineer,36,507655,Sedan,2,BP,18,1,0.15,15300,Low
+Ishwar Kurian,293186878446,DEARD9220W,Lucknow,Bank Employee,34,1188333,Sedan,1,Heart Disease,16,1,0.15,14300,Low
+Pallavi Varughese,922905087526,SBCSM3028T,Pune,Software Engineer,30,1155602,Hatchback,9,Diabetes,12,3,0.6,34700,High
+Zilmil Shroff,915910471689,CNGNA8092O,Hyderabad,Doctor,43,818363,Hatchback,5,Diabetes,25,0,0.15,14800,Low
+Gaurav Kala,986921092108,LOTMF3955D,Delhi,Software Engineer,39,1731865,Hatchback,4,BP,21,3,0.45,27900,Medium
+Guneet Prakash,957134898345,FSAFH9427G,Delhi,Teacher,22,1054789,SUV,10,None,4,2,0.7,33400,High
+Dipta Mukherjee,063332968820,DPIMZ6999Z,Delhi,Student,63,1218641,Sedan,0,None,45,1,0.0,11500,Low
+Thomas Dyal,882396463944,CXNOZ8651L,Pune,Software Engineer,35,1186900,SUV,8,Diabetes,17,4,0.65,37800,High
+Xalak Divan,916595391974,VPURC3603S,Mumbai,Teacher,26,799980,Sedan,11,None,8,1,0.15,24300,Low
+Hamsini Naik,793247361855,NJMCZ5200G,Pune,Student,33,1419663,SUV,12,None,15,4,0.5,40000,High
+Vasatika Deep,782588202081,GZUUD1132H,Pune,Doctor,31,2225396,Hatchback,0,None,13,3,0.3,22100,Medium
+Dalaja Patla,965475932229,QLDKM1308Q,Mumbai,Student,53,2493188,Hatchback,7,BP,35,2,0.45,27400,Medium
+Zashil Sagar,905441791313,CLYFZ8032N,Hyderabad,Teacher,58,341190,Bike,0,None,40,2,0.4,19800,Medium
+Parth Goyal,151124462546,YIHOO8431A,Chandigarh,Sales Executive,57,1839745,Hatchback,11,Heart Disease,39,3,0.6,36700,High
+Oliver Grewal,666685390853,TPNMP0545V,Jaipur,Business Owner,21,2201261,Bike,9,BP,3,0,0.5,23000,High
+Dayamai Pall,637171471112,EIHYS8567K,Jaipur,Driver,30,1788730,Hatchback,7,None,12,1,0.0,18500,Low
+Ryan Vaidya,778354070136,FUVNS3438K,Bangalore,Driver,53,1786578,Sedan,5,BP,35,1,0.15,18300,Low
+Urishilla Pillay,179572420894,NXEXT3973D,Lucknow,Bank Employee,48,1932838,Sedan,6,Heart Disease,30,3,0.45,29900,Medium
+Upkaar Kalita,541038132004,XMFYN5867Y,Hyderabad,Bank Employee,26,1723693,SUV,6,BP,8,0,0.2,16400,Low
+Sneha Badal,953787035956,JJPYL9731Q,Delhi,Software Engineer,60,1579367,Hatchback,3,Diabetes,42,3,0.45,26900,Medium
+Eshana Wali,802371358566,KVEIS8705A,Delhi,Software Engineer,54,2238964,Hatchback,8,Diabetes,36,1,0.3,23100,Medium
+Gaurangi Sem,971663737785,FACFI3275U,Hyderabad,Business Owner,53,2102720,Hatchback,10,Heart Disease,35,3,0.6,35700,High
+Falguni Keer,593870218032,UJCSR2474J,Delhi,Teacher,25,1922544,Hatchback,1,Diabetes,7,3,0.45,24900,Medium
+Ucchal Palla,827937109003,YEESF9971J,Mumbai,Sales Executive,27,288350,SUV,9,BP,9,4,0.75,40000,High
+Tejas Gill,248167775828,LOCNL7240Q,Delhi,Student,24,2203369,Hatchback,1,BP,6,0,0.35,13200,Medium
+Matthew Raju,449798782523,TZWLV4079A,Chandigarh,Driver,52,1589425,Bike,9,None,34,3,0.45,32900,Medium
+Gunbir Goswami,990402975931,BTLLF8052U,Chandigarh,Student,30,1240563,Bike,5,Diabetes,12,0,0.15,14800,Low
+Devansh Kaul,549913285413,YPUGU0890D,Mumbai,Sales Executive,63,876661,Sedan,0,BP,45,3,0.45,23900,Medium
+Ekta Ram,306400114350,CPNAC2262R,Jaipur,Sales Executive,37,1236106,Sedan,8,None,19,1,0.15,21300,Low
+Ekbal Iyer,083131406505,GQTJU1524Z,Hyderabad,Student,44,2273236,SUV,7,Diabetes,26,2,0.5,28000,High
+Champak Lala,756338723166,UTEWL5029C,Hyderabad,Teacher,35,671542,Sedan,10,Diabetes,17,3,0.6,35700,High
+Reyansh D’Alia,863037778192,XUGIH2296A,Chandigarh,Driver,39,550293,Bike,9,BP,21,4,0.6,38200,High
+Rudra Kar,099208033367,UVVSV0943W,Delhi,Student,41,848457,Sedan,3,Heart Disease,23,1,0.15,16300,Low
+Wyatt Chaudhari,445118055627,MFUMV7287N,Hyderabad,Sales Executive,53,1158579,Hatchback,9,Heart Disease,35,1,0.3,24100,Medium
+Jeremiah Kanda,590614333506,JSWRL4534M,Bangalore,Teacher,56,2396065,Hatchback,7,None,38,2,0.3,25600,Medium
+Tamanna Kapoor,560239673032,TKTNF9825E,Bangalore,Software Engineer,60,1642953,Sedan,7,Heart Disease,42,3,0.45,30900,Medium
+Vanya Sastry,356563885775,FZYGJ2468I,Hyderabad,Sales Executive,28,2069904,Sedan,2,Heart Disease,10,2,0.45,22400,Medium
+Henry De,484080509145,ECTCA5194J,Lucknow,Driver,25,1017306,SUV,11,Diabetes,7,1,0.35,26700,Medium
+Gautami Mohanty,432595173318,QHWRS7145V,Delhi,Sales Executive,34,1700732,Hatchback,6,Heart Disease,16,3,0.45,29900,Medium
+Imaran Kala,543078402841,KSIFG0540P,Mumbai,Student,31,1588447,SUV,3,Heart Disease,13,2,0.5,24000,High
+Tristan Krishna,063997316585,NOSXC6948H,Jaipur,Business Owner,26,629200,Sedan,3,Diabetes,8,3,0.45,26900,Medium
+Guneet Lall,311890226019,MVBUC7366Q,Pune,Driver,61,949212,Sedan,4,Diabetes,43,0,0.15,13800,Low
+Udant Kohli,145160298200,KOTXJ0236J,Jaipur,Student,59,1652333,Hatchback,10,Diabetes,41,4,0.6,39200,High
+Fitan Sane,283918261518,OWYMZ3062C,Pune,Bank Employee,47,312655,Sedan,0,Diabetes,29,4,0.55,28600,High
+Charvi Chaudhry,235932327532,NZTPF6884S,Pune,Business Owner,45,1227334,Sedan,1,Diabetes,27,3,0.45,24900,Medium
+Nihal Yohannan,261191466394,SASEH2599S,Mumbai,Doctor,31,353875,SUV,1,None,13,2,0.45,21400,Medium
+Udarsh Oza,580460857757,GQHPA6127Z,Chandigarh,Student,37,350429,SUV,0,None,19,2,0.45,20400,Medium
+Dalbir Balan,855225211267,NMWVF9090P,Hyderabad,Software Engineer,65,2428315,Sedan,8,BP,47,2,0.6,30200,High
+Nidhi Kakar,611561466395,PCIFZ5583E,Jaipur,Business Owner,36,1536225,Sedan,8,BP,18,0,0.3,19600,Medium
+Jack Shanker,901145766796,BNBQG4247R,Hyderabad,Teacher,57,1440576,SUV,1,Diabetes,39,0,0.2,11400,Low
+Tanay Karnik,447447628298,UNUWT4076V,Mumbai,Software Engineer,31,2433357,Hatchback,0,None,13,4,0.3,25600,Medium
+Yashica Subramanian,749585998405,NDKQH6829P,Mumbai,Student,56,2291708,SUV,3,Diabetes,38,0,0.2,13400,Low
+Bhavini Basak,762196160251,CGGBU4409F,Bangalore,Student,57,1036143,Hatchback,9,Heart Disease,39,4,0.6,38200,High
+Hemal Nadkarni,326438688356,ZHTZY1667C,Hyderabad,Business Owner,23,411340,Sedan,12,None,5,1,0.35,27700,Medium
+Bhavani Kalla,366285645979,VSTJG8510E,Mumbai,Software Engineer,21,2373060,SUV,6,Diabetes,3,0,0.4,18800,Medium
+Lila Khare,220869891873,SPWHE0147O,Jaipur,Teacher,52,1338159,Bike,7,Heart Disease,34,0,0.15,16800,Low
+Rohan Korpal,171651155990,XPRSC7760E,Bangalore,Teacher,30,1164446,Hatchback,7,Heart Disease,12,0,0.15,16800,Low
+Rajata Mitter,214069245636,LWUEW5334M,Delhi,Bank Employee,62,317567,SUV,6,Diabetes,44,4,0.6,35200,High
+Mugdha Kohli,310666854306,KVAFC8417W,Jaipur,Teacher,28,1895428,Sedan,5,None,10,0,0.0,13000,Low
+Kavya Bhandari,105939410263,AYQVW9269E,Jaipur,Teacher,49,559426,Bike,3,Heart Disease,31,1,0.15,16300,Low
+Indira Goswami,391974885120,QQJIM3645U,Pune,Bank Employee,26,2270478,SUV,9,BP,8,2,0.65,31800,High
+Hitesh Sachdev,703294009785,YMUZE4961P,Jaipur,Software Engineer,64,1746401,Bike,10,BP,46,4,0.6,39200,High
+Tanvi Prakash,582202832170,NODYK9831X,Mumbai,Business Owner,24,1817033,SUV,1,Heart Disease,6,4,0.7,31400,High
+Laksh Kuruvilla,108108002278,VNAVA5491L,Chandigarh,Bank Employee,49,2162221,Sedan,5,None,31,1,0.0,16500,Low
+Vedant Dhillon,058435457656,VJBGH3859M,Jaipur,Student,57,1511678,Sedan,0,None,39,2,0.3,18600,Medium
+Wishi Sarkar,427762245762,DKJAA8772O,Mumbai,Sales Executive,58,376087,Sedan,10,None,40,3,0.55,35100,High
+Jyoti Mishra,392391770800,XSOJT1069Q,Mumbai,Sales Executive,51,1019704,Bike,10,BP,33,2,0.6,32200,High
+Sai Batra,009961558050,XSMPT7886R,Delhi,Software Engineer,61,947997,SUV,9,BP,43,0,0.35,21200,Medium
+Unni Nagy,764585384435,EBZEV7181Z,Jaipur,Doctor,59,2495693,SUV,6,Diabetes,41,4,0.5,34000,High
+Jalsa Sahni,850606056726,FIFXJ8827H,Bangalore,Driver,28,263584,Hatchback,10,BP,10,4,0.7,40400,High
+Praneel Lad,755425621073,BPBVV9361Y,Hyderabad,Bank Employee,32,1329903,Sedan,1,BP,14,2,0.45,21400,Medium
+Tara Wali,902887846521,BDQXC6681F,Chandigarh,Driver,36,1602729,Bike,4,BP,18,4,0.45,31400,Medium
+Sathvik Soman,771268207795,JQVVO0680H,Hyderabad,Driver,40,869716,Bike,3,BP,22,0,0.15,12800,Low
+Chatresh Parsa,018934050465,MLYBE7286L,Pune,Doctor,36,2428808,Sedan,9,None,18,3,0.45,32900,Medium
+Devika Dass,866295404490,OICBY0614G,Chandigarh,Business Owner,33,1716405,Sedan,6,None,15,3,0.3,28100,Medium
+Fitan Maharaj,468874107544,CLGPI9798L,Jaipur,Doctor,31,1475483,Hatchback,11,Heart Disease,13,0,0.3,22600,Medium
+Udarsh Mander,393483841740,PXSLJ8781N,Jaipur,Sales Executive,61,753217,SUV,6,Heart Disease,43,1,0.2,19900,Low
+Azaan D’Alia,153151921978,OQXZH8818D,Hyderabad,Driver,61,1156434,Hatchback,4,Diabetes,43,3,0.45,27900,Medium
+Arjun Bhardwaj,946366055669,GMDXC4206N,Chandigarh,Teacher,58,2292963,SUV,1,Diabetes,40,4,0.5,29000,High
+Varsha Kashyap,084277119608,YAGXW9285I,Hyderabad,Doctor,54,1454556,Hatchback,6,Diabetes,36,3,0.45,29900,Medium
+Indira Reddy,341801141205,UODJI2946U,Delhi,Doctor,37,513299,Sedan,4,None,19,3,0.3,26100,Medium
+Indira Kothari,262822683533,QMLRG7928I,Hyderabad,Student,30,1168226,SUV,3,Diabetes,12,4,0.5,31000,High
+Warinder Borde,918815471761,OJKZN4932V,Lucknow,Student,62,1441561,Sedan,1,Diabetes,44,3,0.45,24900,Medium
+Kabir Rao,131608669179,OWYGA6413R,Chandigarh,Driver,29,427673,SUV,4,Diabetes,11,4,0.5,32000,High
+Anthony Sethi,674957720609,GNPBV2742K,Pune,Business Owner,22,595476,Hatchback,8,Heart Disease,4,1,0.5,25500,High
+Caleb Sarna,309743129345,FEHPY0978I,Delhi,Doctor,24,618817,Bike,4,Heart Disease,6,2,0.65,26800,High
+Brinda Kapadia,615408288901,YHJVC7566J,Pune,Driver,28,2453494,SUV,4,None,10,1,0.05,16100,Low
+Sai Modi,729582124865,UNIQE3657Z,Mumbai,Teacher,40,674677,Hatchback,11,Diabetes,22,4,0.6,40200,High
+Harrison Naik,766455816199,JPFWS7534Z,Delhi,Driver,32,1819750,Bike,12,Heart Disease,14,0,0.3,23600,Medium
+Kiaan Singh,150047999619,LMUKN5384Y,Chandigarh,Software Engineer,37,356271,Sedan,10,BP,19,4,0.7,40400,High
+Chanakya Subramaniam,482511335559,KDJIP3572K,Pune,Sales Executive,29,1482901,Bike,9,BP,11,3,0.6,34700,High
+Isha Sankar,298678333552,OLZLI2069P,Lucknow,Bank Employee,62,1067778,Hatchback,0,BP,44,3,0.45,23900,Medium
+Neha Bhatnagar,054663647119,YLFID5287R,Lucknow,Bank Employee,36,260158,Sedan,8,Diabetes,18,0,0.4,20800,Medium
+Samar Luthra,094212698126,RAQZM2817W,Lucknow,Student,60,680312,Sedan,5,Diabetes,42,0,0.15,14800,Low
+Nihal Tella,051722079142,YYTNV9920E,Chandigarh,Bank Employee,45,2081154,Hatchback,9,Heart Disease,27,3,0.6,34700,High
+Azaan Shan,005825919714,FHXSZ1794R,Jaipur,Driver,26,1827168,Hatchback,0,Diabetes,8,3,0.45,23900,Medium
+Benjamin Pau,902568105929,GFHFV9129E,Pune,Software Engineer,37,621735,SUV,1,BP,19,3,0.5,25500,High
+Tamanna Narasimhan,060087184218,JYLOF3505A,Chandigarh,Teacher,23,2315662,Bike,7,None,5,1,0.2,20900,Low
+Gautam Hegde,510018643811,WJNNB5217M,Bangalore,Driver,41,631757,Bike,1,Diabetes,23,2,0.45,21400,Medium
+Megha Grewal,727340046634,IVRRB3844R,Chandigarh,Student,24,1763431,Sedan,8,BP,6,0,0.5,22000,High
+Nisha Gade,712847086917,LSMSS2998B,Pune,Teacher,34,1583868,Bike,7,Heart Disease,16,3,0.45,30900,Medium
+Oscar Sane,734348819855,BSLZW0672U,Jaipur,Bank Employee,42,915075,Sedan,6,BP,24,0,0.15,15800,Low
+Advaith Pal,887272861281,QGBRF5521Q,Bangalore,Software Engineer,25,2141702,Hatchback,5,Heart Disease,7,4,0.45,32400,Medium
+Bakhshi Chada,664611555404,OIIIV8047L,Chandigarh,Bank Employee,47,583448,Sedan,12,Heart Disease,29,3,0.6,37700,High
+Forum Prabhakar,165540317201,IEQHJ4574U,Mumbai,Business Owner,45,2078782,SUV,4,BP,27,4,0.5,32000,High
+Parth Mane,260265998453,QNEXC0495U,Chandigarh,Driver,64,760971,Bike,2,Diabetes,46,4,0.45,29400,Medium
+Rayaan Mannan,862427406418,ZNVTV9632F,Bangalore,Doctor,64,1935846,SUV,0,BP,46,1,0.2,13900,Low
+Laban Swaminathan,817197251020,DVBQD0821S,Lucknow,Business Owner,55,488652,Bike,6,BP,37,0,0.15,15800,Low
+Praneel Borra,229560402148,IFUDK8854D,Chandigarh,Bank Employee,63,537243,Bike,9,None,45,0,0.15,18800,Low
+Nachiket Datta,685619724501,LZQHK0129A,Chandigarh,Teacher,50,1757611,SUV,10,BP,32,3,0.65,36300,High
+Kamya Chana,642939552854,NXXFP7186A,Mumbai,Business Owner,33,1318057,Hatchback,3,Diabetes,15,3,0.45,26900,Medium
+Samarth Mistry,780906293615,AFEXU6715D,Mumbai,Software Engineer,44,1035987,Hatchback,9,BP,26,3,0.6,34700,High
+Ishanvi Suri,534391472754,CNPRG6842M,Mumbai,Student,48,389380,Sedan,1,None,30,2,0.4,20800,Medium
+Charvi Devi,303826819524,IHXHU5505K,Jaipur,Teacher,51,2435861,Sedan,1,None,33,3,0.3,23100,Medium
+Zayan Kulkarni,859659257351,ZEYUM4774R,Jaipur,Driver,29,1867453,Sedan,5,Heart Disease,11,1,0.15,18300,Low
+Mitali Handa,030627504752,BXLOJ8721Y,Pune,Business Owner,58,1424246,Bike,8,BP,40,1,0.3,23100,Medium
+Aishani Bumb,426446539713,NUQZH9497R,Jaipur,Teacher,53,1066543,SUV,12,Diabetes,35,0,0.35,24200,Medium
+Janaki Ratti,445566663598,BSEWB9228T,Jaipur,Driver,51,1579025,Bike,2,Heart Disease,33,1,0.15,15300,Low
+Samarth Memon,020386398893,BLNLB6863H,Hyderabad,Student,31,763470,SUV,4,Diabetes,13,4,0.5,32000,High
+Onkar Muni,441089449023,HKKML9536F,Chandigarh,Driver,33,1725036,SUV,1,Heart Disease,15,3,0.5,25500,High
+Faris Sandal,791350522099,SSHLC5564B,Lucknow,Business Owner,31,1847917,Sedan,12,BP,13,4,0.6,41200,High
+Omisha Bobal,688984102654,WJEUZ2264O,Mumbai,Student,24,2363663,SUV,10,Heart Disease,6,0,0.55,24600,High
+Nakul Chatterjee,452189041150,RVOEM4624Y,Delhi,Student,46,2398423,Sedan,7,BP,28,3,0.45,30900,Medium
+Yahvi Hari,264108568649,WQLNP9405F,Jaipur,Bank Employee,37,315712,SUV,11,Heart Disease,19,2,0.75,35000,High
+Mahika Chada,987060978938,IDQIH2661K,Bangalore,Doctor,22,1294622,Bike,4,None,4,4,0.5,32000,High
+Dalbir Bakshi,522511432860,ESJTX2519K,Jaipur,Driver,26,2394871,Sedan,10,Diabetes,8,0,0.3,21600,Medium
+Rudra Deshpande,588104513457,WNLMP0799H,Delhi,Sales Executive,36,2187863,SUV,7,Diabetes,18,3,0.5,31500,High
+Advika Gokhale,295854491783,TSGVC6796I,Hyderabad,Sales Executive,46,1312668,Bike,9,Heart Disease,28,0,0.3,20600,Medium
+Chanchal Varty,043223493626,APNDS8847V,Mumbai,Sales Executive,25,1929181,SUV,4,None,7,2,0.35,23200,Medium
+Ijaya Date,897894208898,ZEIAI6421G,Jaipur,Doctor,61,2149692,Bike,12,None,43,3,0.45,35900,Medium
+Indali Singhal,246137493990,FFABM8559H,Chandigarh,Student,26,297031,Bike,9,Heart Disease,8,3,0.7,35900,High
+Anika Bhardwaj,967277810427,LFSOD7838W,Chandigarh,Doctor,39,1448276,Hatchback,3,Heart Disease,21,1,0.15,16300,Low
+Hema Hari,530408085025,BNMQY8656L,Jaipur,Driver,64,1599612,Sedan,0,BP,46,0,0.15,9800,Low
+Champak Merchant,198163312506,HVKIG6697K,Lucknow,Sales Executive,21,1725549,Hatchback,10,Heart Disease,3,4,0.8,41600,High
+Libni Viswanathan,425837524366,YPDBR2049H,Lucknow,Business Owner,64,2450156,Sedan,10,None,46,0,0.15,19800,Low
+Jhalak Ramachandran,196549363651,EEUVV0179X,Delhi,Sales Executive,39,1161067,Hatchback,5,Heart Disease,21,1,0.15,18300,Low
+Gaurangi Kale,776990593367,RNXFV3253V,Jaipur,Software Engineer,31,1666399,Bike,9,Diabetes,13,1,0.3,24100,Medium
+Maanav Cheema,445744593573,LADJY8135S,Lucknow,Business Owner,54,1275336,Bike,4,Heart Disease,36,4,0.45,31400,Medium
+Hredhaan Bhagat,431128410640,KMCXD3675D,Bangalore,Software Engineer,56,2437088,Sedan,8,Heart Disease,38,3,0.6,33700,High
+Zayyan Lal,497671324587,HEXKT6980Q,Hyderabad,Business Owner,61,634050,Hatchback,11,Heart Disease,43,1,0.3,26100,Medium
+Zilmil Tata,400579864419,VGMUZ0374C,Pune,Teacher,46,2255337,Hatchback,10,Diabetes,28,0,0.3,21600,Medium
+Jacob Sawhney,623648365957,BUCIQ1834V,Mumbai,Business Owner,42,1981704,Hatchback,1,Heart Disease,24,3,0.45,24900,Medium
+Charles Bose,490906853589,HRZSI8397B,Mumbai,Sales Executive,63,2230925,Bike,6,BP,45,4,0.45,33400,Medium
+Forum Bahri,399048616989,ADUPM4184I,Delhi,Bank Employee,65,1478658,Bike,6,Diabetes,47,3,0.45,29900,Medium
+Daniel Atwal,825057848591,WOFTI2015V,Jaipur,Student,40,994378,Hatchback,8,None,22,2,0.45,28400,Medium
+Yahvi More,590268781220,GFUVZ9100A,Pune,Software Engineer,61,1332409,Sedan,9,BP,43,4,0.6,38200,High
+Dhruv Rege,474882912206,WGMAO3654Z,Lucknow,Business Owner,51,1393909,Sedan,1,Diabetes,33,3,0.45,24900,Medium
+Lakshit Raman,188724285761,CZQSP7088G,Pune,Driver,61,2131409,Sedan,2,Diabetes,43,3,0.45,25900,Medium
+Praneel Mital,275378111246,KNXRJ5860Z,Mumbai,Student,38,1326831,SUV,6,None,20,1,0.05,18100,Low
+Kiaan Konda,538763022215,QZWVA5298D,Delhi,Business Owner,23,556647,SUV,5,BP,5,3,0.7,31900,High
+Vasana Mutti,509032846638,AAJCP5511Z,Pune,Business Owner,59,823748,Sedan,9,None,41,2,0.45,29400,Medium
+Mekhala Lall,922624034642,CQVDJ0018L,Mumbai,Software Engineer,51,1271161,Sedan,4,BP,33,4,0.45,31400,Medium
+Avi Chawla,569761402796,ZZBEH9683A,Pune,Software Engineer,55,779355,Hatchback,2,Diabetes,37,0,0.15,11800,Low
+Kevin Sarin,251928803637,TVISN3823K,Pune,Business Owner,41,1428134,SUV,12,Heart Disease,23,1,0.35,27700,Medium
+Unni Chakraborty,414512960170,IFSYF5814B,Delhi,Teacher,31,902828,SUV,1,None,13,4,0.35,27200,Medium
+Ekansh Bhatia,209853831434,BCHFS5045M,Delhi,Driver,31,1999176,Sedan,8,None,13,4,0.45,35400,Medium
+Ekani Issac,080197883947,WLUUY2319B,Bangalore,Student,34,1599965,Sedan,12,BP,16,3,0.6,37700,High
+Upadhriti Ganesh,224226748086,BHQNY1126H,Pune,Bank Employee,59,2161961,Hatchback,2,Heart Disease,41,3,0.45,25900,Medium
+Megha Keer,632069621986,TQVKK9353Y,Hyderabad,Sales Executive,21,338416,Bike,12,Heart Disease,3,1,0.6,30700,High
+Gabriel Sankar,781249371320,SZDOW3207F,Bangalore,Doctor,37,2357470,SUV,4,BP,19,3,0.5,28500,High
+Bhanumati Nayak,177246770458,GPBSR0514X,Bangalore,Bank Employee,62,1295191,Bike,10,Diabetes,44,3,0.6,35700,High
+Jatin Babu,106737236880,OAESP9033Q,Jaipur,Doctor,51,1000094,Sedan,10,None,33,4,0.45,37400,Medium
+Mekhala Chaudhuri,794104676508,FLGVD4654U,Jaipur,Software Engineer,24,560804,Sedan,0,Heart Disease,6,2,0.65,22800,High
+Priya Mahajan,631257558046,FFYDT5850R,Bangalore,Student,37,739360,Hatchback,2,BP,19,3,0.45,25900,Medium
+Anamika Bath,585764570992,SUXRB2615D,Bangalore,Bank Employee,61,2315076,SUV,12,None,43,2,0.5,33000,High
+Anusha Upadhyay,590791828425,HGHBJ1875B,Delhi,Bank Employee,30,2167323,Sedan,4,BP,12,2,0.45,24400,Medium
+Elijah Soni,019140806834,RONIS8142K,Delhi,Bank Employee,25,447252,SUV,9,Diabetes,7,4,0.65,38800,High
+Pallavi Dutt,352635474045,PSSPW8684Y,Jaipur,Doctor,48,2327177,Sedan,4,Diabetes,30,0,0.15,13800,Low
+Qadim Bal,182343574789,YQADT1918N,Bangalore,Business Owner,53,855248,Bike,8,Heart Disease,35,3,0.6,33700,High
+Nikita Badal,115911674662,BLNYD9114Y,Jaipur,Sales Executive,47,1530996,Bike,10,None,29,1,0.15,23300,Low
+Yagnesh Shanker,594021770447,RISES4280O,Mumbai,Driver,50,2285106,Sedan,12,Heart Disease,32,0,0.3,23600,Medium
+Yachana Rattan,899798687476,NHHTO1241C,Mumbai,Business Owner,31,1051765,Hatchback,5,None,13,1,0.0,16500,Low
+Advik Sodhi,487731879632,FAJQF5510O,Pune,Student,37,2333166,Hatchback,0,Heart Disease,19,1,0.15,13300,Low
+Kalpit Hegde,820413866154,CUYIN2471R,Pune,Teacher,37,2293790,SUV,5,BP,19,3,0.5,29500,High
+Manthan Korpal,127835445656,FBMXI2575J,Hyderabad,Doctor,27,1803686,SUV,8,None,9,3,0.5,32500,High
+Yatin Vohra,782513158790,GGPVP1944K,Jaipur,Teacher,41,1650728,SUV,4,Diabetes,23,4,0.5,32000,High
+Manthan Mann,755197890212,PMAHL1007T,Jaipur,Business Owner,37,2165243,SUV,12,BP,19,3,0.65,38300,High
+Peter Shankar,988035600454,TIKHI9008J,Bangalore,Software Engineer,54,1586027,Sedan,10,Heart Disease,36,4,0.6,39200,High
+Dalbir Gala,654843630410,LEGHE4559J,Mumbai,Software Engineer,43,849200,SUV,3,Diabetes,25,4,0.5,31000,High
+Siddharth Nigam,798492852583,LEPMJ5025I,Pune,Student,60,1870299,Bike,3,Diabetes,42,1,0.15,16300,Low
+Theodore Ratta,182493877867,HJUIS0596Q,Mumbai,Teacher,33,1573948,Sedan,0,Diabetes,15,0,0.15,9800,Low
+Aditya Cherian,398137460737,GXDYF9430V,Pune,Teacher,63,275714,Sedan,11,None,45,0,0.25,22000,Medium
+Qushi Apte,168544336004,WSHVM7090W,Hyderabad,Student,62,2239467,Sedan,10,Diabetes,44,4,0.6,39200,High
+Anay Ramanathan,113863155086,SNHUV3411X,Jaipur,Driver,48,1873051,Bike,9,Heart Disease,30,3,0.6,34700,High
+Finn Patla,583773640137,GXTDL7721N,Mumbai,Doctor,65,1991602,Bike,12,BP,47,0,0.3,23600,Medium
+Amara Vaidya,372956719455,CRGYW2356U,Pune,Business Owner,32,2335600,SUV,12,None,14,3,0.5,36500,High
+Upadhriti Keer,457399156699,MHNKC5266C,Pune,Software Engineer,35,473566,SUV,11,BP,17,1,0.35,26700,Medium
+Nihal Chaudhari,124600821806,SABAA2689O,Pune,Doctor,58,2498292,Hatchback,10,Diabetes,40,4,0.6,39200,High
+Xiti Kapur,910465129718,YEWLY2481P,Chandigarh,Sales Executive,52,1242493,Sedan,5,Diabetes,34,4,0.45,32400,Medium
+Luke Ganesh,291853687921,DYWOZ7163J,Hyderabad,Teacher,64,1444975,Sedan,5,Diabetes,46,1,0.15,18300,Low
+Amaira Chacko,218048362420,UNVRH0938C,Chandigarh,Doctor,35,1609264,Sedan,10,None,17,1,0.15,23300,Low
+Viraj Bhandari,090848456651,SJLII8308A,Pune,Teacher,54,1896502,Bike,10,None,36,1,0.15,23300,Low
+Caleb Korpal,072236406503,BXHPD7952R,Bangalore,Business Owner,24,1645744,Sedan,2,Diabetes,6,2,0.65,24800,High
+Indali Parmar,875966242473,YICHN8355R,Chandigarh,Sales Executive,63,1830604,Sedan,4,BP,45,3,0.45,27900,Medium
+Ekani Oza,968425501986,KYLGB4707H,Chandigarh,Doctor,43,1698884,Hatchback,3,BP,25,3,0.45,26900,Medium
+Ayushman Swamy,208872447828,EJHAJ3859U,Mumbai,Doctor,64,1557073,Hatchback,11,BP,46,4,0.6,40200,High
+Akshay Kala,732388690227,PPCQL0644J,Jaipur,Teacher,45,2426585,Sedan,0,Heart Disease,27,0,0.15,9800,Low
+Ira Kakar,415983920341,ONYPV0373T,Hyderabad,Student,29,1489550,Bike,8,None,11,3,0.45,31900,Medium
+Veer Gara,445382952804,SBBUJ0873I,Mumbai,Software Engineer,39,638485,Bike,6,Diabetes,21,4,0.45,33400,Medium
+Yuvraj De,115583755588,ZVVMY3515H,Lucknow,Software Engineer,43,1033795,Sedan,11,None,25,0,0.15,20800,Low
+Jai Puri,081785278523,ELXHB2326T,Lucknow,Student,36,1142632,SUV,9,BP,18,4,0.65,38800,High
+Gaurav Palla,729886502475,CRVDH6101E,Lucknow,Driver,22,560818,Hatchback,9,BP,4,1,0.5,26500,High
+Sachi Chana,114342235437,MKYRV1772K,Lucknow,Driver,62,1139459,Sedan,10,Heart Disease,44,1,0.3,25100,Medium
+Fariq Warrior,754518981267,JMRPV4878U,Hyderabad,Driver,40,2439843,Sedan,0,Diabetes,22,3,0.45,23900,Medium
+Raagini Tailor,493741208196,PBKTA5336B,Hyderabad,Bank Employee,26,1316191,Bike,4,Heart Disease,8,4,0.45,31400,Medium
+Pallavi Talwar,803052249721,OAYOZ8610D,Mumbai,Student,63,1830815,SUV,7,Heart Disease,45,0,0.2,17400,Low
+Amara Kannan,112664736309,YOMZF3517L,Bangalore,Doctor,65,467991,Sedan,2,Diabetes,47,2,0.45,22400,Medium
+Nicholas Sheth,356050539023,DOKPQ8388X,Pune,Business Owner,24,1003198,Bike,8,None,6,3,0.65,34300,High
+Harinakshi Krishnamurthy,092093983488,LZXOJ0180M,Jaipur,Student,49,1426321,SUV,2,Heart Disease,31,0,0.2,12400,Low
+Turvi Goel,398353646294,TAXDC5037G,Pune,Doctor,49,1465253,Hatchback,5,BP,31,3,0.45,28900,Medium
+Yash Basu,516353167899,NTWST8779X,Chandigarh,Bank Employee,32,2002013,Hatchback,1,None,14,1,0.0,12500,Low
+Ryan Chakrabarti,286777585439,GUXEV3258W,Pune,Sales Executive,43,418640,Hatchback,6,None,25,0,0.0,14000,Low
+Agastya Kumer,739735970605,QYHHK4537B,Pune,Teacher,36,2091837,Sedan,10,Heart Disease,18,4,0.6,39200,High
+Priya Tripathi,986994126577,CQKKZ7449J,Lucknow,Bank Employee,47,665299,SUV,0,None,29,0,0.05,8600,Low
+Jagvi Lalla,724806904151,HRFLV3358B,Hyderabad,Sales Executive,29,385043,Bike,2,None,11,0,0.1,11200,Low
+Yochana Vora,979123031737,SMCWS1035K,Jaipur,Bank Employee,51,1019011,Hatchback,6,Heart Disease,33,3,0.45,29900,Medium
+Arjun Thaker,133213017441,WDTBO2300N,Bangalore,Bank Employee,43,2172948,Hatchback,2,Heart Disease,25,2,0.45,22400,Medium
+Hitesh Sabharwal,524730705702,AGVCA9866L,Jaipur,Student,49,868787,Bike,6,Heart Disease,31,1,0.15,19300,Low
+Udyati Taneja,362942106844,LDADJ5260S,Pune,Software Engineer,46,1258054,SUV,2,Heart Disease,28,3,0.5,26500,High
+Vritti Dewan,303924903954,BZMEE2731K,Delhi,Bank Employee,58,1687747,Hatchback,8,None,40,1,0.15,21300,Low
+Onveer Master,839399612277,RIUGG3466V,Lucknow,Bank Employee,54,1957958,Sedan,3,BP,36,4,0.45,30400,Medium
+Laban Om,010665612534,HRYQV9820Z,Mumbai,Sales Executive,52,331507,Hatchback,10,Diabetes,34,2,0.7,33400,High
+Jhalak Lall,243590908580,LYFKL9572G,Pune,Bank Employee,32,2181717,Bike,12,Heart Disease,14,0,0.3,23600,Medium
+Deepa Sura,102945917818,MCBQN1380J,Jaipur,Student,22,356288,Bike,1,None,4,3,0.6,26700,High
+Wyatt Mandal,672865563887,KYQGC0393V,Delhi,Teacher,31,1092356,SUV,2,None,13,1,0.05,14100,Low
+Harita Behl,622227480916,IHWES2472D,Bangalore,Business Owner,64,1688998,Bike,8,Heart Disease,46,4,0.6,37200,High
+Ubika Murthy,040907659286,VKQJF2915L,Mumbai,Teacher,24,1883768,Sedan,7,None,6,3,0.5,31500,High
+Hemang Kibe,415774929706,QJFFE8689O,Delhi,Driver,54,279671,Bike,2,BP,36,3,0.55,27100,High
+Luke Mahajan,220544384759,DZMET7125M,Hyderabad,Doctor,45,2356838,SUV,7,Heart Disease,27,1,0.2,20900,Low
+Nitara Maharaj,679554685413,JUKED5159Z,Chandigarh,Business Owner,41,1265923,Hatchback,8,Heart Disease,23,3,0.6,33700,High
+Tanveer Mishra,742981652655,OKFTV1257Y,Jaipur,Teacher,34,635423,Bike,1,Diabetes,16,2,0.45,21400,Medium
+Dev Sarkar,502117006711,DILEC7803B,Pune,Bank Employee,24,2156937,SUV,2,Diabetes,6,1,0.4,18300,Medium
+Neel Varughese,811848695014,PBFWL9707E,Jaipur,Business Owner,43,386141,Sedan,11,None,25,3,0.55,36100,High
+Nakul Sengupta,898120637482,DFQZY7668G,Delhi,Software Engineer,21,1374209,SUV,8,Diabetes,3,3,0.85,36700,High
+Gaurika Sibal,182152366971,STCSO8905U,Pune,Teacher,40,850070,Hatchback,4,Heart Disease,22,3,0.45,27900,Medium
+Manthan Naidu,733137766635,CWLIF2738P,Chandigarh,Bank Employee,65,1424359,SUV,10,Diabetes,47,2,0.65,32800,High
+Balhaar Ben,198989905599,UPEQG4300L,Lucknow,Software Engineer,32,1684987,Bike,9,Diabetes,14,3,0.6,34700,High
+Yoshita Warrior,095831095748,CVCBU3448H,Pune,Software Engineer,36,1433176,Sedan,5,Heart Disease,18,0,0.15,14800,Low
+Chaitanya Bath,251290290925,BVRSY3439R,Chandigarh,Doctor,60,1207229,SUV,9,Heart Disease,42,4,0.65,38800,High
+Oviya Nagi,859850792840,ZTAHX0564P,Lucknow,Student,52,1094448,Bike,10,Diabetes,34,1,0.3,25100,Medium
+Kalpit Choudhry,407067882185,LLTQP4676M,Hyderabad,Teacher,43,356566,Bike,6,Diabetes,25,4,0.55,34600,High
+Frederick Iyengar,415477317363,WMIHD2686Q,Jaipur,Business Owner,52,730104,SUV,1,None,34,0,0.05,9600,Low
+Siddharth Anne,406933243125,VZWSY4389Z,Lucknow,Driver,24,2393916,Hatchback,3,BP,6,2,0.65,25800,High
+Andrew Deshmukh,705302687736,JYJVS6422O,Hyderabad,Business Owner,63,321766,Bike,7,BP,45,1,0.25,21500,Medium
+Manthan Babu,059016749626,LHVZN7039I,Lucknow,Teacher,57,1997017,Sedan,6,BP,39,0,0.15,15800,Low
+Patrick Sem,772180731213,NRDWN3861L,Mumbai,Business Owner,30,884996,Hatchback,5,BP,12,1,0.15,18300,Low
+Bachittar Dhingra,424651869571,HFKJN0068L,Bangalore,Software Engineer,47,1162502,Bike,12,Diabetes,29,2,0.6,34200,High
+Kavya Dutt,325990564214,LGKGL7218T,Bangalore,Student,49,1173600,Bike,1,Diabetes,31,1,0.15,14300,Low
+Eiravati Borra,536484417123,ICYAO9400C,Jaipur,Teacher,54,274867,Bike,3,None,36,4,0.4,29800,Medium
+Lekha Lall,257751409008,GQSUZ5271L,Hyderabad,Teacher,58,2388477,Bike,10,Heart Disease,40,1,0.3,25100,Medium
+Madhavi Soni,088978561832,ENSCU3328A,Jaipur,Teacher,22,1737997,Sedan,5,Diabetes,4,3,0.65,31300,High
+Kalpit Barman,676122937352,UGRHW1742M,Chandigarh,Business Owner,28,2432102,Sedan,11,None,10,0,0.15,20800,Low
+Krish Yogi,287975023533,EEMOG8235N,Delhi,Software Engineer,48,2001153,Bike,10,Diabetes,30,3,0.6,35700,High
+Ayush Vora,248143183792,UWQGW9551W,Pune,Student,33,815763,Sedan,10,None,15,1,0.15,23300,Low
+William Contractor,030913170060,LSVVV7652D,Jaipur,Business Owner,61,535938,SUV,8,BP,43,2,0.65,30800,High
+Triya Sarin,176285939442,QVCKW1681Z,Mumbai,Teacher,56,1788238,Bike,11,None,38,1,0.15,24300,Low
+Isha Contractor,883577271052,JQROF9376X,Lucknow,Software Engineer,58,2136356,Sedan,11,Diabetes,40,1,0.3,26100,Medium
+Faqid Gera,194577362717,UYMCI0769N,Lucknow,Bank Employee,49,1783870,SUV,6,None,31,2,0.35,25200,Medium
+Nitara Chaudhuri,055857695684,QPOGO6507P,Lucknow,Doctor,62,2110337,Bike,2,None,44,1,0.0,13500,Low
+Jhalak Dar,739334583393,PJZBD4142A,Lucknow,Teacher,37,1033677,Sedan,0,BP,19,0,0.15,9800,Low
+Garima Mandal,876809791967,OSGZD4414X,Pune,Sales Executive,49,705309,Bike,5,Heart Disease,31,1,0.15,18300,Low
+Kabir Minhas,733898536828,QBASI8930D,Chandigarh,Sales Executive,46,402574,Hatchback,5,Diabetes,28,2,0.45,25400,Medium
+Kevin Khatri,678141872212,XUFMT6873K,Lucknow,Sales Executive,33,1371288,Sedan,10,Diabetes,15,4,0.6,39200,High
+Ranbir Kumar,256434229936,TAYCO3338B,Bangalore,Teacher,48,1029261,Sedan,11,Heart Disease,30,3,0.6,36700,High
+Gaurang Seshadri,143392223205,JBEBN5071N,Chandigarh,Sales Executive,63,776642,Sedan,3,Heart Disease,45,3,0.45,26900,Medium
